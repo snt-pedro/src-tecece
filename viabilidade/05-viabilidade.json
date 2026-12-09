@@ -1,0 +1,171 @@
+{
+ "artigo": "05",
+ "arquivo": "5-AI in the classroom Exploring students’ interaction with ChatGPT in programming learning.pdf",
+ "titulo": "AI in the classroom: Exploring students’ interaction with ChatGPT in programming learning",
+ "leitura": {
+  "paginas": 27,
+  "tabelas_ou_figuras_ilegiveis": []
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12681, Resumo",
+   "trecho": "students were allowed to use ChatGPT to complete programming tasks",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "estado": "AUSENTE",
+   "localizacao": "Busquei 'GPT-', 'version', 'GPT-3.5/4' no texto, Métodos (3.2-3.3), tabelas e figuras; só aparece 'ChatGPT' sem versão.",
+   "trecho": "",
+   "obs": "Fig. 2 mostra interface do ChatGPT sem indicar modelo."
+  },
+  "Tarefa pedagógica": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12688, Seção 3.3",
+   "trecho": "students were given the task of developing a Python program to compute the area of a triangle and a rectangle",
+   "obs": "Exercícios práticos de programação em aula com ChatGPT como ajuda."
+  },
+  "Nível de ensino": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12687, Seção 3.1",
+   "trecho": "an introductory programming course, a mandatory offering during the 2023–2024 Fall Semester",
+   "obs": "Educação Superior – graduação (freshmen e sophomores, departamentos de Estatística e Educação Computacional)."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12687, Seção 3.1",
+   "trecho": "introductory programming course",
+   "obs": "Python, 14 semanas, 158 estudantes."
+  },
+  "Benefícios reportados": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 12702, Conclusão",
+   "trecho": "Students who use ChatGPT for refining and improving their work, rather than solely for generation, tend to achieve better performance outcomes",
+   "obs": "Benefícios do uso de ChatGPT em si não são reportados claramente (sem grupo sem IA); benefícios ligados a perfis de uso e às intervenções."
+  },
+  "Limitações reportadas": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12702, Conclusão",
+   "trecho": "students might have used other resources without reporting them",
+   "obs": "Também: logs voluntários incompletos; amostra de uma só universidade."
+  },
+  "Avaliação de impacto": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 12697-12698, Seção 4.4, Tabela 5",
+   "trecho": "there was a significant difference in post-test scores across the different AI interaction profiles",
+   "obs": "Avalia associação perfil-desempenho, não impacto da LLM/intervenção na aprendizagem; sem grupo de controle nem pré/pós comparável."
+  },
+  "Método de avaliação": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12687-12689, Seção 3.2",
+   "trecho": "a post-session quiz to be completed without any external help, including ChatGPT",
+   "obs": "Quizzes de múltipla escolha (18, 20, 16 questões); ANOVA."
+  },
+  "Resultados reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12698, Tabela 5 e Seção 4.4",
+   "trecho": "AI-Assisted Code Refiners had significantly higher scores than AI-Reliant Code Generator & Refiners (p = .010)",
+   "obs": "Médias e DP por perfil e sessão; inconsistência: texto diz escore 'out of 2 points' e tamanhos de efeito (η²=0.87) incoerentes com F pequeno."
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12692, Tabela 1",
+   "trecho": "Asking for finding errors in their own code",
+   "obs": "Prompts: escrever, depurar, revisar, refinar, explicar código, esclarecer conceitos."
+  },
+  "Papel da LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12694, Tabela 2",
+   "trecho": "Students who first directly paste the entire or partial programming task instructions to ChatGPT to get a direct answer",
+   "obs": "Papéis: gerador de código, refinador/revisor, explicador, parceiro colaborativo."
+  },
+  "Grau de restrição": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12688-12689, Seção 3.3",
+   "trecho": "students were again allowed to use ChatGPT freely, this time they received a 20-minute training",
+   "obs": "Três condições: uso livre sem orientação; treinamento em prompting; guia de laboratório com prompts exemplo."
+  },
+  "Competência-alvo": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 12702, Conclusão",
+   "trecho": "guidance training about AI literacy and effective prompt writing skills",
+   "obs": "Habilidade de prompting/AI literacy aparece como foco das intervenções, mas não como competência-alvo declarada nem medida."
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "Busquei mudança no que é ensinado em Introdução, Métodos, Discussão e Conclusão; não há menção.",
+   "trecho": "",
+   "obs": ""
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "Busquei alteração do método de avaliação por causa da LLM em Métodos, Discussão e Conclusão; não há menção.",
+   "trecho": "",
+   "obs": ""
+  },
+  "Dependência investigada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12693, Seção 4.1.1",
+   "trecho": "This suggests a reliance on ChatGPT while solving programming tasks and the ease of copy-pasting task instructions",
+   "obs": "Perfis 'AI-Reliant' são resultado central (RQ1)."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12688, Seção 3.2",
+   "trecho": "students were notified about a post-session quiz to be completed without any external help, including ChatGPT",
+   "obs": "Quiz sem ChatGPT, mas imediato e não verificável; sem grupo de controle sem LLM."
+  },
+  "Retenção": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 12688, Seção 3.2",
+   "trecho": "assess individual student comprehension and retention of the concepts covered during the sessions",
+   "obs": "Quiz logo após cada sessão; não há follow-up tardio (p. 12702 cita impacto de longo prazo como trabalho futuro)."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12695-12696, Seção 4.3",
+   "trecho": "the impact of previous programming knowledge on students' AI interaction profiles",
+   "obs": "Conhecimento prévio (teste de 15 questões). Gênero coletado (p. 12687) mas não analisado."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12696-12697, Seção 4.3",
+   "trecho": "students with higher previous knowledge more tend to behave like AI-Assisted Code Refiners",
+   "obs": "ANOVA F(4,122)=3.35, p=.012; efeito sobre perfil de uso, não sobre ganhos."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "PARCIAL",
+   "justificativa": "ChatGPT identificado, mas versão não informada."
+  },
+  "QP2": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Tarefas de programação em aula e nível superior (graduação) claros."
+  },
+  "QP3": {
+   "veredito": "PARCIAL",
+   "justificativa": "Limitações explícitas; benefícios só indiretos e ligados a perfis de uso."
+  },
+  "QP4": {
+   "veredito": "PARCIAL",
+   "justificativa": "Há método e resultados (quizzes por perfil), mas o impacto na aprendizagem não é avaliado diretamente (sem controle)."
+  },
+  "QP5": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Atividades (Tabela 1), papéis (Tabela 2) e graus de restrição das três intervenções descritos."
+  },
+  "QP6": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Competência apenas implícita (prompting); sem mudanças de conteúdo ou avaliação."
+  },
+  "QP7": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Reliance analisada e quizzes sem ChatGPT; retenção tardia ausente (complementar)."
+  },
+  "QP8": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Conhecimento prévio analisado com efeito diferencial reportado sobre perfis de uso."
+  }
+ }
+}

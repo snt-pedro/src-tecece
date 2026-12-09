@@ -1,0 +1,149 @@
+{
+  "artigo": "24",
+  "arquivo": "24-DevCoach Supporting Students Learning the Software Development Life Cycle with a Generative AI powered Multi-Agent System.pdf",
+  "titulo": "DevCoach: Supporting Students Learning the Software Development Life Cycle with a Generative AI Powered Multi-Agent System",
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Figura 2 (p. 991): capturas da interface com texto muito pequeno; não é necessária para nenhum item"
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 989, Seção 3",
+      "trecho": "the generative AI agents built with the AutoGen [57] framework, powered by the gpt-4o model provided by the OpenAI API",
+      "obs": "Na condição baseline os participantes podiam usar ChatGPT livremente (p. 991, Seção 4.1), sem versão informada."
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 989, Seção 3",
+      "trecho": "powered by the gpt-4o model provided by the OpenAI API",
+      "obs": "Versão do DevCoach informada (gpt-4o, sem data de snapshot). O ChatGPT do baseline não tem versão."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 989, Seções 3 e 3.2",
+      "trecho": "Students can seek guidance, practice skills, ask questions, and receive real-time feedback",
+      "obs": "Agentes simulam papéis de uma equipe de desenvolvimento e orientam/dão feedback em tarefas das fases do SDLC (p. 987)."
+    },
+    "Nível de ensino": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 992, Seção 4.3; p. 996, Seção 7",
+      "trecho": "we evaluate DevCoach on a limited sample (n = 20) of university-level CS students from our institution",
+      "obs": "Educação Superior, mas não diz se graduação ou pós-graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 990, Seções 4 e 4.1",
+      "trecho": "we conducted a between-subject user study with 20 students in in-person sessions to compare the baseline and DevCoach",
+      "obs": "Estudo de laboratório fora de disciplina regular; conteúdo de Engenharia de Software (SDLC), projeto de backend de site de resenhas de filmes em Python."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 993, Seção 5.1; p. 995, Seção 5.3",
+      "trecho": "most believed that the multi-agent team provided \"helpful, immediate, context-relevant feedback\"",
+      "obs": "Também maior ganho de aprendizagem, taxas de conclusão e presença social."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 993, Seção 5.1; p. 996, Seções 6 e 7",
+      "trecho": "Participants (t3, t5) using DevCoach feel \"Some responses are lengthy, making them time-consuming to read and difficult to comprehend\"",
+      "obs": "Também risco de desinformação, excesso de confiança e limitações de validade (n=20, um único projeto)."
+    },
+    "Avaliação de impacto (sim/não)": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 992, Seção 4.4.1",
+      "trecho": "the quiz data was analyzed by calculating the average score improvements between pre-quiz and post-quiz results",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 990, Seção 4; p. 992, Seção 4.4",
+      "trecho": "conducting a Mann-Whitney U test to determine significant differences between the baseline and treatment groups",
+      "obs": "Entre-sujeitos (10 vs 10), pré/pós-quiz de 11 questões contrabalançado, rubrica de entregáveis, Likert e entrevistas."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 992-993, Seção 5.1, Tabela 1; p. 994, Tabela 2",
+      "trecho": "significant difference between the baseline and treatment groups' improvements (U = 22.0, p = 0.034)",
+      "obs": "Ganho médio 0,2 (baseline) vs 2,2 (DevCoach)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 990-991, Seção 4.1",
+      "trecho": "identifying both functional and non-functional requirements... create a UML class diagram... implemented one class... wrote unit tests",
+      "obs": "Requisitos, projeto (UML), escrita de código, testes e revisão/reflexão."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 989, Seção 3.1, Listing 1",
+      "trecho": "Your goal is to guide the novice student in finalizing the UML class diagram based on the functional requirements",
+      "obs": "Agentes como membros de equipe/mentores (Team Lead, Product Manager, Stakeholder, Architect, Senior Developer, QA)."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 989, Seção 3.2, Listing 2",
+      "trecho": "Do not simply provide the final deliverables outright. ... When the novice student struggles, give hints",
+      "obs": "Restrição via prompt de sistema; baseline com acesso livre a recursos online incluindo ChatGPT (p. 991)."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 988, RQ1; p. 989, Seção 3.2",
+      "trecho": "How effective is DevCoach in supporting students learning SDLC concepts?",
+      "obs": "Conceitos e práticas do SDLC (requisitos, UML, implementação, testes unitários); também pensamento crítico e colaboração/presença social."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Seções 3, 4, 6 e 7 menções a alteração do que é ensinado por causa da LLM; não há (estudo fora de disciplina)."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Seções 4, 6 e 7 mudanças no método de avaliar estudantes por causa da LLM; não há."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 993, Seção 5.1; p. 996, Seção 6",
+      "trecho": "it also risks overtrust and overreliance, as some students are inclined to accept feedback uncritically",
+      "obs": "Confiança dos alunos nos agentes é analisada nas entrevistas, mas overreliance só aparece como risco na Discussão; não é objeto de medição."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 991, Seção 4.2",
+      "trecho": "After completing the learning session, participants completed a 10-minute post-quiz to evaluate their learning gains",
+      "obs": "O pós-quiz parece feito sem a ferramenta, mas o texto não diz explicitamente; o baseline também tinha acesso ao ChatGPT, então não há grupo sem LLM."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 996, Seção 7",
+      "trecho": "Future work can explore longitudinal studies to understand the long term effects of DevCoach on learning",
+      "obs": "Valor negativo: só pós-quiz na mesma sessão, sem medida tardia."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 992, Seção 4.3",
+      "trecho": "a gender distribution of 60% male and 40% female, with an average of 2.125 years of Python experience",
+      "obs": "Gênero e experiência em Python apenas descritos; não são analisados como fatores."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nas Seções 5 e 6 e nas Tabelas 1-2 análises por gênero, experiência ou outro fator; não há. Só um relato isolado de aluno tímido (t7)."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "Informa o modelo gpt-4o via API da OpenAI com AutoGen."},
+    "QP2": {"veredito": "PARCIAL", "justificativa": "Tarefa e contexto são claros, mas o nível só diz 'university-level', sem indicar graduação ou pós-graduação."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios e limitações aparecem nos resultados qualitativos, na Discussão e nas Limitações."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Pré/pós-quiz com Mann-Whitney entre grupos e resultados numéricos na Tabela 1."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades por fase do SDLC, papéis dos agentes e restrição por prompt (dicas, sem entregar a solução) estão descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo clara (conceitos do SDLC); mudanças de conteúdo e de avaliação não são mencionadas (complementares)."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Overreliance só como risco na Discussão e não fica claro se o pós-quiz foi feito sem a ferramenta; o baseline também usava ChatGPT."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Gênero e experiência em Python só aparecem como descrição da amostra, sem análise de moderação."}
+  }
+}

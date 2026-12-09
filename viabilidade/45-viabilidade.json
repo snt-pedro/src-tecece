@@ -1,0 +1,173 @@
+{
+  "artigo": "45",
+  "arquivo": "45-Integrating-a-ChatGPT-enhanced-error-feedback-system-with-epistemic-network-analysis-to-explore.pdf",
+  "titulo": "Integrating a ChatGPT-enhanced error feedback system with epistemic network analysis to explore students' learning programming behaviors",
+  "leitura": {
+    "paginas": 22,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Tabela 6 (p. 15 do PDF / p. 4675): imagens do código dos alunos em resolução baixa, mas o conteúdo relevante está descrito em texto; não afeta a triagem"
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9 do PDF (p. 4669), Seção 3.4.1",
+      "trecho": "instructors utilize ChatGPT to transform technical compiler messages into student-friendly explanations",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 9 do PDF (p. 4669), Seção 3.4.1; também Resumo e Seção 3",
+      "trecho": "The mechanism utilized ChatGPT to improve compiler error messages",
+      "obs": "Só aparece 'ChatGPT'; busquei 'GPT-', 'version', 'model', 'API' em Métodos e Resultados sem achar versão."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9 do PDF (p. 4669), Seção 3.4.1; Figura 2",
+      "trecho": "Teachers input original compilation errors with corresponding error types, allowing ChatGPT to generate comprehensible feedback messages",
+      "obs": "Tarefa: feedback de erros de compilação (mensagens de erro aprimoradas) entregue via LINE Bot integrado a um Online Judge."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 do PDF (p. 4667), Seção 3.1",
+      "trecho": "recruit undergraduate students from two intact classes enrolled in a C/C++ programming course at a university in Taiwan",
+      "obs": "Educação Superior – graduação. Controle: 1º ano; experimental: 2º ano."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7–8 do PDF (p. 4667–4668), Seções 3.1 e 3.2",
+      "trecho": "two intact classes enrolled in a C/C++ programming course",
+      "obs": "Curso de C/C++ com estratégias de pensamento computacional, 7 semanas, aulas de 6 h."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "Resumo (p. 2 do PDF); p. 18 do PDF (p. 4678), Seção 5.3",
+      "trecho": "CEF significantly improved students' understanding of compiler error messages and the precision of their error correction",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 18 do PDF (p. 4678), Seção 5.3; p. 20 (p. 4680), Seção 6.5",
+      "trecho": "suggesting that CEF requires enhanced guidance in function usage and library reference domains",
+      "obs": "Limitações da ferramenta (erros persistentes Err2, Err6, Err11, Err13) e do estudo (efeito de coorte, equivalência dos testes)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 do PDF (p. 4667), Seções 2.5 e 3.1",
+      "trecho": "this study adopted a quasi-experimental design using two intact C/C++ programming classes from different academic years as the experimental and control groups",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 11 do PDF (p. 4671), Seções 3.5.2 e 4.1; p. 12 (p. 4672), Seção 4.3",
+      "trecho": "we conducted an independent samples t test on the total number of 10 types of compilation errors and three types of logical errors",
+      "obs": "Quase-experimento (49 controle x 45 experimental), contagem de erros dos logs, taxa de acerto nos exercícios, testes t e ENA. Obs.: os grupos são de anos letivos diferentes (confusão de coorte reconhecida pelos autores)."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12–13 do PDF (p. 4672–4673), Tabelas 3, 4 e 5; p. 11 (p. 4671), Tabela 2",
+      "trecho": "Compilation Errors ... 11.980 ... 7.378 ... t 2.418 p 0.018*",
+      "obs": "Resultados sobre erros e taxa de acerto estão completos. Porém as notas do teste prático da 7ª semana ('scored out of 100 points', p. 10) não são reportadas à parte, e há menção a 'pre- and posttests' (p. 7) sem resultados de pré-teste. Na p. 12 o texto diz 'no significant difference' no eixo Y com '(p < .001)', o que é contraditório."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9 do PDF (p. 4669), Seção 3.3, Step D",
+      "trecho": "if an error occurred, the programming assistance system analyzed the content of the error and organized the error messages. Students in the experimental group could use the system to check the error details",
+      "obs": "Depurar/corrigir erros de compilação."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9 do PDF (p. 4669), Seção 3.4.1",
+      "trecho": "After reviewing and editing the generated content, teachers save these enhanced messages to the system database.",
+      "obs": "ChatGPT atua como gerador/explicador de mensagens de erro, usado pelo professor; o aluno recebe mensagens pré-geradas pelo LINE Bot, sem interagir com o ChatGPT."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 9 do PDF (p. 4669), Seções 3.3 (Step C) e 3.4.1",
+      "trecho": "the system automatically categorizes compiler error messages and matches them with predefined error types",
+      "obs": "O desenho implica uso muito restrito (mensagens pré-definidas e revisadas pelo professor), mas o artigo não diz se os alunos podiam usar ChatGPT por conta própria; cita que consultavam 'online resources'."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8 do PDF (p. 4668), Seção 3.2; p. 6 (p. 4666), Seção 2.4",
+      "trecho": "The primary teaching objective was to develop students' computational thinking skills through foundational C/C++ knowledge",
+      "obs": "Também 'programming skills and error correction abilities' (p. 6)."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 do PDF (p. 4667), Seção 3.1",
+      "trecho": "both groups were taught by the same instructor using identical teaching materials, course content, and instructional schedule",
+      "obs": "Valor negativo: o conteúdo não mudou por causa da LLM (igual entre grupos)."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos (3.4.2), Discussão e Implicações; as alterações nos itens do teste foram feitas 'to maintain test security and prevent familiarity', não por causa da LLM; o artigo não declara mudança (nem ausência de mudança) na avaliação devida à LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'reliance', 'dependence', 'skill loss' em todo o texto, inclusive Limitações (6.5); o tema não aparece."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 8 do PDF (p. 4668), Seção 3.3 e Figura 1",
+      "trecho": "Both groups took a practical programming test in the 7th week.",
+      "obs": "O grupo controle nunca usou CEF, mas não fica claro se o grupo experimental fez o teste final com ou sem acesso ao CEF; e as notas do teste não são reportadas separadamente dos dados de erros."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8 do PDF (p. 4668), Seção 3.3 e Figura 1",
+      "trecho": "The experiment lasted for 7 weeks",
+      "obs": "Valor negativo: o procedimento termina com o teste da 7ª semana, sem pós-teste tardio; estudos longitudinais aparecem só como trabalho futuro (p. 20)."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 20 do PDF (p. 4680), Seção 6.5; p. 7 (p. 4667), Seção 3.1",
+      "trecho": "we acknowledge that unmeasured baseline differences may still exist",
+      "obs": "Nenhum fator do estudante é analisado como moderador; ano letivo/habilidade prévia aparecem só como confusão reconhecida. A p. 7 cita 'pre- and posttests', mas nenhum pré-teste é reportado."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei análises por subgrupo (proficiência, gênero, ano, experiência) em Resultados e Discussão; não há."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "PARCIAL",
+      "justificativa": "LLM identificada (ChatGPT), mas sem versão ou variante."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (feedback de erros de compilação), nível (graduação) e contexto (curso de C/C++) estão claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios e limitações da ferramenta e do estudo são reportados com clareza."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Quase-experimento com testes t e ENA e resultados numéricos; ressalvas: notas do teste final não reportadas e confusão de coorte."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Atividade (depuração) e papel (gerador de mensagens de erro mediado pelo professor) claros; grau de restrição só implícito."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competência-alvo (pensamento computacional, correção de erros) explícita; mudança de avaliação não declarada (complementar)."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência não investigada e não fica claro se houve medida de desempenho sem a ferramenta no grupo experimental."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Nenhum fator do estudante é analisado como moderador; só há menção a diferenças de base não medidas."
+    }
+  }
+}

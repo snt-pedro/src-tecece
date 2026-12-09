@@ -1,0 +1,209 @@
+{
+  "artigo": "63",
+  "arquivo": "63-The Impact of Generative AI on Grade 8 Student Engagement in Secondary Programming Education A Mixed-Methods Quasi-Experimental Study.pdf",
+  "campos": {
+    "Título": {
+      "valor": "The Impact of Generative AI on Grade 8 Student Engagement in Secondary Programming Education: A Mixed-Methods Quasi-Experimental Study",
+      "estado": "OK",
+      "evidencia": "p. 47, título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Ren, N.-L.; Tse, A. W. C.",
+      "estado": "OK",
+      "evidencia": "p. 47, cabeçalho: \"Nan-Lan Ren ... Alex W.C. Tse\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 47, ACM Reference Format: \"Nan-Lan Ren and Alex W.C. Tse. 2025.\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "2025 9th International Conference on Education and E-Learning (ICEEL 2025), Tokyo, Japan (ACM)",
+      "estado": "OK",
+      "evidencia": "p. 47: \"In 2025 9th International Conference on Education and E-Learning (ICEEL 2025), November 21–23, 2025, Tokyo, Japan. ACM\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 49, Seção 3.1: \"Due to school timetable constraints, intact classes were used rather than individual random assignment\"",
+      "obs": "Autores declaram 'mixed-methods quasi-experimental'. O desenho é quase-experimento (turmas intactas, EG n=35 × CG n=35, pré/pós-teste, ANCOVA) complementado por entrevistas semiestruturadas (6 alunos do EG + professor); também caberia 'métodos mistos'.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "quase-experimento"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O artigo não nomeia a ferramenta usada no estudo; ChatGPT e GitHub Copilot aparecem só na revisão de literatura (Seção 2.2).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "Ferramenta conversacional de IA generativa (nome não informado)"
+      }
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Nem a ferramenta nem versão/modelo são informados; busquei em Métodos (3.1–3.3) e Resultados."
+    },
+    "Tarefa pedagógica": {
+      "valor": "Assistência em tempo real à codificação; sugestões/apoio à depuração; geração de exemplos de código; explicações",
+      "estado": "OK",
+      "evidencia": "p. 49, Seção 3.2: \"used a conversational GenAI tool for real-time coding assistance, debugging suggestions, and example generation\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Ensino Fundamental – anos finais",
+      "estado": "OK",
+      "evidencia": "p. 49, Seção 3.1: \"This study involved 70 eighth-grade students (aged 13–14) from two intact programming classes at a public secondary school\"",
+      "obs": "Termo original: 'eighth-grade students (aged 13–14)', 'Grade 8', 'public secondary school' (China continental); 8ª série/13–14 anos mapeado para anos finais do Ensino Fundamental."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Aulas de Tecnologia da Informação (programação em Python), curso baseado em projetos (jogo de aventura em Python) em escola pública de China continental; N=70 (EG=35; CG=35); 4 semanas, uma aula de 45 min por semana",
+      "estado": "OK",
+      "evidencia": "p. 49, Seção 3.1: \"The intervention lasted four weeks during the spring 2025 semester, with one 45-minute programming lesson per week\"; Seção 3.2: \"Students developed a Python adventure game\"",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] aumento significativo do engajamento cognitivo (F=14.826, p<.001) e emocional (F=9.637, p=.003) e do engajamento geral (F=9.168, p=.003) em relação ao controle; [percebido] redução da ansiedade de programação e mais confiança; [percebido] mais colaboração entre pares e depuração independente; [percebido] foco em pensamento de ordem superior (mecânica do jogo) em vez de sintaxe; [percebido] maior capacidade de análise crítica e eficiência de aprendizagem",
+      "estado": "OK",
+      "evidencia": "p. 51, Seção 4.4: \"cognitive engagement (F = 14.826, p < .001) and emotional engagement (F = 9.637, p = .003) both showed significant improvements in the EG\"; p. 51, 4.4.2: \"students reporting reduced programming anxiety and increased confidence\"; 4.4.3: \"Students focused on game mechanics rather than syntax\"",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "valor": "[estudantes] preocupações com dependência excessiva da IA e ansiedade sobre desempenho independente, especialmente em avaliações; [estudo] intervenção de quatro semanas pode refletir efeito novidade; [estudo] escola urbana única limita generalização; [estudo] instrumentos quantitativos (SEI) não captam comportamentos mediados por IA (depuração colaborativa, discussão entre pares); [estudo] engajamento comportamental sem diferença significativa, possivelmente por curta duração",
+      "estado": "OK",
+      "evidencia": "p. 51, 4.3: \"Dependency Challenges reflected student concerns about over-reliance on AI assistance and anxiety about independent performance, particularly during assessments\"; p. 52, 6.2: \"The four-week intervention may reflect novelty effects rather than sustained patterns, and the single urban school setting limits broader applicability\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Não — o estudo avaliou engajamento (cognitivo, emocional, comportamental), não aprendizagem",
+      "estado": "OK",
+      "evidencia": "p. 49, Seção 3.3: \"Student engagement was measured using an adapted version of the Student Engagement Instrument (SEI)\"",
+      "obs": "Avaliado apenas engajamento autodeclarado (SEI, 15 itens Likert, pré/pós, ANCOVA) e entrevistas. Resultados de engajamento: OE F=9.168 p=.003; CE F=14.826 p<.001; EE F=9.637 p=.003; BE F=1.394 p=.242 (n.s.). Médias EG OE 62.91→67.31; CG 61.03→61.03 (Tabelas 2 e 3)."
+    },
+    "Método de avaliação": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Não houve avaliação de aprendizagem; o engajamento foi medido com SEI pré/pós (EG × CG, ANCOVA com pré-teste como covariável) e entrevistas com análise temática."
+    },
+    "Resultados reportados": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Ver obs de 'Avaliação de impacto' para os resultados de engajamento."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "escrita de código; depuração; explicação/compreensão de código",
+      "estado": "OK",
+      "evidencia": "p. 49, Seção 3.1: \"could generate code examples, provide explanations, and offer real-time debugging assistance\"; p. 51, 4.4.1: \"S2 described refining AI-generated code\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "Assistente/tutor conversacional de programação (gera exemplos de código, explica e dá sugestões de depuração)",
+      "estado": "OK",
+      "evidencia": "p. 49, Seção 3.2: \"used a conversational GenAI tool for real-time coding assistance, debugging suggestions, and example generation\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "orientado",
+      "estado": "OK",
+      "evidencia": "p. 49, Figura 1: \"GenAI-Assisted + Teacher Guidance\"; Seção 3.1: \"the experimental group (EG) using GenAI-assisted instruction\"",
+      "obs": "O uso foi combinado com orientação do professor, mas o artigo não descreve regras, roteiro de prompts nem configuração da ferramenta. O que restou ao aluno: desenvolver o projeto do jogo em Python (problematização, planejamento, colaboração, apresentação, reflexão), usando a IA para exemplos, explicações e sugestões de depuração; alunos relatam refinar código gerado pela IA.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "orientado"
+      }
+    },
+    "Competência-alvo": {
+      "valor": "Engajamento do estudante (cognitivo, emocional e comportamental) na aprendizagem de programação",
+      "estado": "OK",
+      "evidencia": "p. 47-48, RQ1/RQ2: \"how does GenAI influence eighth-grade students' cognitive, emotional, and behavioral dimensions of engagement in programming education?\"",
+      "obs": "O desenho e a avaliação perseguem engajamento, não uma habilidade de programação específica; a introdução cita colaboração, persistência e pensamento crítico como metas mais amplas de STEM."
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Ambos os grupos seguiram o mesmo currículo e tarefas (p. 49, 3.2). O professor relata que os alunos passaram a focar 'game mechanics rather than syntax' (p. 51), mas isso é mudança no foco dos alunos, não mudança de conteúdo ensinado declarada."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores recomendam 'AI-specific engagement indicators in educational assessment' (p. 47, 52), mas referem-se a medir engajamento em pesquisa, não a mudar a avaliação dos estudantes."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [analisada] — surgiu como tema ('Dependency Challenges') na análise temática das entrevistas",
+      "estado": "OK",
+      "evidencia": "p. 51, 4.3: \"3) Dependency Challenges reflected student concerns about over-reliance on AI assistance and anxiety about independent performance\"; p. 52, 5.2: \"dependency concerns emerged among half the interviewed students\"",
+      "obs": "Não foi objetivo, hipótese nem medida planejada; emergiu na análise temática das entrevistas (6 alunos do EG). Achado: metade dos entrevistados expressou preocupação com dependência e ansiedade em avaliações (S1: \"I worry if I wrote it myself\"). Também é citado como risco no referencial (2.4) e nos trabalhos futuros (6.2).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — surgiu como tema ('Dependency Challenges') na análise temática das entrevistas",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 49, Seção 3.3: \"Student engagement was measured using an adapted version of the Student Engagement Instrument (SEI)\"",
+      "obs": "Não há medida de desempenho; apenas engajamento autodeclarado e entrevistas."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 49, Figura 1: \"Post-test ... Week 4\"; \"Semi-Structured Interview ... Week 5\"",
+      "obs": "Pós-teste imediato ao fim da intervenção (semana 4) e entrevistas na semana 5; sem medida tardia. Autores recomendam estudos mais longos (6.2)."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Engajamento prévio (pré-teste SEI) usado como covariável no ANCOVA; nível de engajamento pós-teste usado para estratificar entrevistados",
+      "estado": "OK",
+      "evidencia": "p. 50, 3.4: \"Quantitative data were analyzed using ANCOVA with pre-test scores as covariates\"; p. 49-50: \"Students were stratified by post-test SEI total scores\"",
+      "obs": "O pré-teste é a linha de base do próprio desfecho; gênero e idade (Tabela 1) e experiência prévia em Python apenas descrevem a amostra/equivalência dos grupos. A estratificação por engajamento usou o pós-teste (não característica prévia).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+        "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Engajamento prévio (pré-teste SEI) usado como covariável no ANCOVA; nível de engajamento pós-teste usado para estratificar entrevistados"
+      }
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os resultados qualitativos não são comparados entre os níveis de engajamento (alto/médio/baixo) de forma sistemática; os autores só especulam diferenças entre ensino fundamental e superior e efeitos culturais (5.1, 5.2), não entre participantes.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+        "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "Nenhum efeito diferencial por característica do estudante reportado"
+      }
+    }
+  },
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

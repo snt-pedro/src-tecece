@@ -1,0 +1,223 @@
+{
+  "artigo": "57",
+  "arquivo": "57-Novice Learners of Programming and Generative AI - Prior Knowledge Matters.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Novice Learners of Programming and Generative AI - Prior Knowledge Matters",
+      "estado": "OK",
+      "evidencia": "p. 1, título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Kiesler, N.; Scholz, I.; Albrecht, J.; Stappert, F.; Wienkop, U.",
+      "estado": "OK",
+      "evidencia": "p. 1, cabeçalho",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2024",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Koli Calling '24, November 12–17, 2024, Koli, Finland\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "24th Koli Calling International Conference on Computing Education Research (Koli Calling '24)",
+      "estado": "OK",
+      "evidencia": "p. 1, ACM Reference Format: \"In 24th Koli Calling International Conference on Computing Education Research (Koli Calling '24)\"",
+      "obs": "Artigo curto de 2 páginas (pôster/resumo estendido)."
+    },
+    "Tipo de estudo": {
+      "valor": "survey",
+      "estado": "OK",
+      "evidencia": "p. 1, Seção 2: \"we designed a survey in March 2024 comprising 7 questions on students' use of GenAI tools\"; p. 2: \"We correlated these use patterns with exam results and prior knowledge.\"",
+      "obs": "Estudo piloto: survey de autorrelato cruzado com resultados do exame final; sem intervenção nem grupo controle."
+    },
+    "LLM utilizada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O artigo não informa quais ferramentas os estudantes efetivamente usaram nem a distribuição de uso por ferramenta; ChatGPT e Copilot aparecem apenas como exemplos.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "Ferramentas de GenAI em geral (exemplos citados no survey: ChatGPT; Copilot)"
+      }
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Só aparecem 'GenAI tools', 'ChatGPT' e 'Copilot', sem versão; verificado nas 2 páginas."
+    },
+    "Tarefa pedagógica": {
+      "valor": "geração de soluções para exercícios; feedback sobre soluções e completação de código; respostas a perguntas sobre conceitos",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"(1) generating solutions without tracing them; (2) generating solutions and tracing them; (3) developing solutions and asking GenAI for feedback or completion; (4) asking GenAI questions about concepts\"",
+      "obs": "Uso espontâneo pelos estudantes em exercícios semanais; não há intervenção pedagógica desenhada. Os autores também levantam a hipótese de uso de GenAI para gerar feedback aos colegas na revisão por pares (p. 1)."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 1, Seção 1: \"During their first semester, novices have to pass the 'Procedural Programming' course in C#\"; \"students of several study programs (e.g., CS, Media Informatics (MI), Business Informatics (BI), Applied Math and Physics (AMP))\"",
+      "obs": "Termos originais: 'first semester', 'study programs', Nuremberg Tech. Não aparece a palavra 'undergraduate', mas é curso de primeiro semestre de programas de estudo em instituição de ensino superior."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Programação introdutória (\"Procedural Programming\", C#, 1º semestre, Nuremberg Tech, inverno 2023/24); N=166 respostas (de ca. 350 estudantes; 59 BI, 45 MI, 51 CS, 11 AMP); survey em março de 2024",
+      "estado": "OK",
+      "evidencia": "p. 1, Seção 2: \"It was distributed to all students of the class (ca. 350)\"; p. 2, Seção 3: \"We received 166 full responses to the survey\"",
+      "obs": "Disciplina com 4 h de aulas e 2 h de exercícios por semana, tarefas semanais submetidas via Moodle com revisão por pares. Não há duração de intervenção (estudo observacional de um semestre)."
+    },
+    "Benefícios reportados": {
+      "valor": "[percebido pelos autores] a maioria das tarefas pode ser resolvida pelo ChatGPT e o feedback gerado para erros é excelente; [medido, associação] estudantes que usaram GenAI rastreando soluções, pedindo feedback ou perguntando sobre conceitos (padrões 2–4) — 30 de 127 passaram com boa nota",
+      "estado": "OK",
+      "evidencia": "p. 1, Seção 2: \"most tasks can be solved by ChatGPT, and the generated feedback for errors is excellent\"; p. 2, Seção 3: \"30 of the 127 students applying use pattern (2), (3), and (4) also passed with a good grade\"",
+      "obs": "O artigo não apresenta benefícios pedagógicos de forma explícita; os resultados são majoritariamente de preocupação. O dado medido é associação, não efeito causal.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "[percebido pelos autores] a maioria das tarefas pode ser resolvida pelo ChatGPT e o feedback gerado para erros é excelente; [medido, associação] estudantes que usaram GenAI rastreando soluções, pedindo feedback ou perguntando sobre conceitos (padrões 2–4) — 30 de 127 passaram com boa nota"
+      }
+    },
+    "Limitações reportadas": {
+      "valor": "[estudantes] possível uso de GenAI para gerar soluções completas e feedback aos colegas, associado ao aumento das taxas de reprovação para ~50% (28%–57%) e à queda de frequência nas tutorias; [estudantes] iniciantes sem conhecimento prévio tiveram pior desempenho ao usar GenAI (ex.: só 5 de 23 que pediram feedback/completação passaram); [estudantes] risco de dependência excessiva, uso acrítico e autoavaliação irrealista; [estudo] estudo piloto, a ser ampliado no inverno 2024/25",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"we observed the doubling of failure rates to approximately 50%\"; p. 1, Seção 2: \"some students may have used GenAI tools, e.g., to generate complete solutions and feedback for their peers\"; p. 2, Seção 3: \"guardrails for students to avoid over-reliance, uncritical use, and unrealistic self-assessment\"; p. 1, Abstract: \"We will therefore extend the investigation in winter term 2024/25.\"",
+      "obs": "Os autores não discutem explicitamente limitações metodológicas (autorrelato, ausência de controle); o caráter piloto é declarado."
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — associação entre padrões de uso de GenAI, conhecimento prévio e resultado no exame final",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"We correlated these use patterns with exam results and prior knowledge.\"",
+      "obs": "Não há intervenção nem desenho causal: o estudo cruza o autorrelato de uso com aprovação/nota no exame. Pode ser lido como avaliação de desempenho (Sim) ou como estudo apenas observacional de uso (Não).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — associação entre padrões de uso de GenAI, conhecimento prévio e resultado no exame final"
+      }
+    },
+    "Método de avaliação": {
+      "valor": "Survey de autorrelato (7 questões: uso de GenAI, colaboração, curso, experiência prévia, resultado no exame) cruzado com resultados do exame final (aprovado com boa nota, aprovado por pouco, reprovado, não participou)",
+      "estado": "OK",
+      "evidencia": "p. 1–2, Seção 2: \"It included questions regarding students' collaboration during assignments, their course of studies, prior experience in programming, and exam results.\"",
+      "obs": "Resultado do exame parece ser autorrelatado no survey; contagens descritivas, sem teste estatístico."
+    },
+    "Resultados reportados": {
+      "valor": "Direção: NÃO INFORMADO (os autores não rotulam a direção) — Padrão (1) gerar soluções sem rastrear: 2 estudantes, nenhum aprovado; (5) não usar GenAI: 37 estudantes, 23 aprovados com boa nota, 5 por pouco; (2)–(4): 127 estudantes, 30 aprovados com boa nota, 34 por pouco, 47 reprovados, 16 não participaram. Sem conhecimento prévio (n=53): (2) 8 → 1 aprovado por pouco; (3) 23 → 5 aprovados, 4 por pouco; (4) 13 → 7 aprovados (3 boa nota, 4 por pouco); (5) 7 → 2 aprovados com boa nota. Com conhecimento prévio (n=113): nenhum usou (1); (2)–(4) 83 → 50 aprovados, 26 reprovados, 7 não participaram; (5) 30 → 21 boa nota, 5 por pouco, 4 reprovados",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"37 students did not use GenAI tools (5); 23 of them passed the exam with a good grade, 5 barely passed\"; \"GenAI tools seem to particularly impact novices without prior knowledge and experience\"",
+      "obs": "Os autores não rotulam a direção do efeito; descrevem 'significant differences' (Abstract) conforme o conhecimento prévio e impacto particular sobre iniciantes sem conhecimento prévio. Direção 'negativo/misto' é a leitura mais provável. Contagens descritivas, sem p-valores.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "negativo/misto — Padrão (1) gerar soluções sem rastrear: 2 estudantes, nenhum aprovado; (5) não usar GenAI: 37 estudantes, 23 aprovados com boa nota, 5 por pouco; (2)–(4): 127 estudantes, 30 aprovados com boa nota, 34 por pouco, 47 reprovados, 16 não participaram. Sem conhecimento prévio (n=53): (2) 8 → 1 aprovado por pouco; (3) 23 → 5 aprovados, 4 por pouco; (4) 13 → 7 aprovados (3 boa nota, 4 por pouco); (5) 7 → 2 aprovados com boa nota. Com conhecimento prévio (n=113): nenhum usou (1); (2)–(4) 83 → 50 aprovados, 26 reprovados, 7 não participaram; (5) 30 → 21 boa nota, 5 por pouco, 4 reprovados"
+      }
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "escrita de código; explicação/compreensão de código; revisão/refatoração; outra: perguntas sobre conceitos",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"(1) generating solutions without tracing them; (2) generating solutions and tracing them; (3) developing solutions and asking GenAI for feedback or completion; (4) asking GenAI questions about concepts\"",
+      "obs": "Rastrear (tracing) soluções geradas foi mapeado para explicação/compreensão de código; feedback/completação para revisão e escrita de código."
+    },
+    "Papel da LLM": {
+      "valor": "gerador de código; avaliador/feedback; tutor (respostas sobre conceitos)",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"generating solutions ... asking GenAI for feedback or completion; (4) asking GenAI questions about concepts\"",
+      "obs": "Papéis descritos a partir dos padrões de uso relatados pelos estudantes, não de um desenho de intervenção."
+    },
+    "Grau de restrição": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo não forneceu nem configurou ferramenta; investiga uso espontâneo dos estudantes. O artigo não descreve regras ou orientações sobre uso de GenAI na disciplina. O que resta ao aluno varia: no padrão (1) a LLM gera a solução e o aluno não a rastreia; em (3) o aluno escreve o código e pede feedback/completação.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "livre"
+      }
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo não visa desenvolver competência específica com a LLM; investiga uso e fatores de influência no sucesso no exame.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Recomendação genérica sobre instrução; não especifica conteúdo que passa a ser ou deixa de ser ensinado.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[recomendada] desenhar novas formas de instrução e guardrails para evitar dependência excessiva, uso acrítico e autoavaliação irrealista"
+      }
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há menção a mudanças no método de avaliar os estudantes."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada como risco nas conclusões; o padrão de uso 'gerar soluções sem rastreá-las' foi registrado",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"guardrails for students to avoid over-reliance, uncritical use, and unrealistic self-assessment\"",
+      "obs": "Dependência excessiva não é objetivo nem medida explícita; aparece na conclusão. Contudo, o survey identificou o padrão (1) 'generating solutions without tracing them' (2 estudantes, ambos sem conhecimento prévio, nenhum aprovado), que se aproxima de atalho cognitivo — daí o estado AMBÍGUO.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Não — mencionada como risco nas conclusões; o padrão de uso 'gerar soluções sem rastreá-las' foi registrado",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O exame final é usado como medida, mas o artigo não informa se ele foi realizado sem acesso a GenAI."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"We correlated these use patterns with exam results and prior knowledge.\"",
+      "obs": "Única medida de desempenho é o exame final da disciplina; não há follow-up nem medida posterior."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "conhecimento/experiência prévia em programação (a: nenhuma; b: educação formal em CS na escola; c: projetos pessoais; d: experiência no trabalho)",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"53 respondents had (a) no prior programming knowledge, 65 received (b) formal CS education in school, 38 had (c) ... and 10 had (d) prior on-the-job experience\"",
+      "obs": "Programa de estudo (BI, MI, CS, AMP) foi coletado, mas usado apenas para descrever a amostra."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "Sim — iniciantes sem conhecimento prévio tiveram pior desempenho ao usar GenAI: dos 53 sem conhecimento prévio, os 2 do padrão (1) reprovaram, só 1 de 8 do padrão (2) passou, 5 de 23 do padrão (3) passaram; entre os 113 com conhecimento prévio, nenhum usou o padrão (1) e 50 de 83 dos padrões (2)–(4) passaram. Os autores concluem que GenAI parece impactar particularmente iniciantes sem conhecimento e experiência prévios",
+      "estado": "OK",
+      "evidencia": "p. 2, Seção 3: \"GenAI tools seem to particularly impact novices without prior knowledge and experience\"; Abstract: \"The results imply significant differences of students' use of GenAI tools depending on their prior programming education and experience.\"",
+      "obs": "'Significant' não é acompanhado de teste estatístico; diferenças são descritivas."
+    }
+  },
+  "leitura": {
+    "paginas": 2,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

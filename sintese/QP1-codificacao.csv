@@ -1,0 +1,228 @@
+artigo;campo;valor_original;categoria
+01;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+01;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+01;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+02;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+02;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+02;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;NI - Não dá para saber como a LLM chegou ao aluno | grau da condição: orientado
+03;LLM utilizada;Dou Bao LLM (via plataforma Coze), em dois agentes: Conbot (todos os grupos) e Xiaotongbao (grupo AMS);Chinês [Doubao]
+03;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+03;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+04;LLM utilizada;LLaMA 3 (8B), implantada localmente;Meta [Llama 3 8B]
+04;Versão ou variante;Llama 3 8B (8 bilhões de parâmetros);B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B)
+04;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+05;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+05;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+05;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"livre (sessão 1); orientado (sessões 2 e 3)";IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+05;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"livre (sessão 1); orientado (sessões 2 e 3)";IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+06;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+06;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+06;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);livre;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+07;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+07;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+07;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"orientado (grupo experimental); livre (grupo controle)";IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+07;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"orientado (grupo experimental); livre (grupo controle)";IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+08;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+08;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+08;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;NI - Não dá para saber como a LLM chegou ao aluno | grau da condição: NÃO INFORMADO
+09;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+09;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+09;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;"Bast - Bastidores: professor/equipe usa a LLM para gerar material ou feedback; aluno não interage | grau da condição: NÃO INFORMADO"
+09;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: NÃO INFORMADO
+12;LLM utilizada;ChatGPT;OpenAI [GPT-3.5]
+12;Versão ou variante;GPT-3.5;C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+12;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+13;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+13;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+13;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: NÃO INFORMADO
+14;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+14;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+14;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"orientado (Estudo 1); livre (Estudo 2)";IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+14;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"orientado (Estudo 1); livre (Estudo 2)";IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+15;LLM utilizada;ChatGPT;OpenAI [GPT-4 (ChatGPT-4)]
+15;Versão ou variante;ChatGPT-4 (GPT-4, via portal web);C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+15;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+16;LLM utilizada;ChatGPT;OpenAI [GPT-3.5 (ChatGPT 3.5)]
+16;Versão ou variante;ChatGPT 3.5 (versão gratuita);C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+16;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);livre;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+17;LLM utilizada;GPT-4 (OpenAI);OpenAI [GPT-4]
+17;Versão ou variante;GPT-4;C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+17;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+18;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+18;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+18;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+19;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+19;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+19;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;"Bast - Bastidores: professor/equipe usa a LLM para gerar material ou feedback; aluno não interage | grau da condição: restrito"
+20;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+20;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+20;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+21;LLM utilizada;ChatGPT;OpenAI [GPT-3.5]
+21;Versão ou variante;GPT-3.5;C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+21;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);livre;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+22;LLM utilizada;"GPT-4o (backend do DBox); ChatGPT, GitHub Copilot (ferramentas livres na condição baseline)";OpenAI [GPT-4o]
+22;LLM utilizada;"GPT-4o (backend do DBox); ChatGPT, GitHub Copilot (ferramentas livres na condição baseline)";OpenAI [ChatGPT]
+22;LLM utilizada;"GPT-4o (backend do DBox); ChatGPT, GitHub Copilot (ferramentas livres na condição baseline)";Copilot [Copilot]
+22;Versão ou variante;"GPT-4o (DBox; temperatura 0.8); ChatGPT e Copilot (baseline): NÃO INFORMADO";B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B) (versão parcial)
+22;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+22;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: livre
+23;LLM utilizada;Modelo próprio (modelo de compreensão de código baseado em Transformer e modelo de linguagem pré-treinado para geração de feedback);Próprio [modelo Transformer próprio]
+23;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+23;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+24;LLM utilizada;"GPT-4o (via API da OpenAI, no DevCoach); ChatGPT (permitido como recurso na condição baseline)";OpenAI [GPT-4o]
+24;LLM utilizada;"GPT-4o (via API da OpenAI, no DevCoach); ChatGPT (permitido como recurso na condição baseline)";OpenAI [ChatGPT]
+24;Versão ou variante;"gpt-4o (DevCoach); ChatGPT (baseline): NÃO INFORMADO";B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B) (versão parcial)
+24;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+24;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: livre
+25;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+25;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+25;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: orientado
+26;LLM utilizada;ChatGPT (integrado à plataforma CodewithAI);OpenAI [gpt-3.5-turbo]
+26;Versão ou variante;gpt-3.5-turbo;B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B)
+26;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+27;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+27;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+27;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"orientado (G3); livre (G2)";IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+27;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"orientado (G3); livre (G2)";IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+28;LLM utilizada;ChatGPT;OpenAI [ChatGPT 4.0 Mini]
+28;Versão ou variante;ChatGPT 4.0 Mini;C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+28;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+29;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+29;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+29;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;"Bast - Bastidores: professor/equipe usa a LLM para gerar material ou feedback; aluno não interage | grau da condição: restrito"
+31;LLM utilizada;GPT-4 (via API, em arquitetura RAG com LangChain e grafo de conhecimento, integrado ao sistema ADVENTURE);OpenAI [GPT-4]
+31;Versão ou variante;GPT-4;C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+31;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+32;LLM utilizada;ChatGPT (via OpenAI API);OpenAI [ChatGPT (API)]
+32;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+32;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;"Bast - Bastidores: professor/equipe usa a LLM para gerar material ou feedback; aluno não interage | grau da condição: restrito"
+33;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+33;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+33;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+34;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+34;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+34;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+35;LLM utilizada;ChatGPT;OpenAI [gpt-3.5-turbo]
+35;Versão ou variante;GPT-3.5-turbo;B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B)
+35;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);livre;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+36;LLM utilizada;Tongyi Qianwen (chatbot GenAI ajustado com RAG, integrado à plataforma);Chinês [Qwen (qwen-plus)]
+36;Versão ou variante;qwen-plus;B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B)
+36;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+37;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+37;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+37;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;NI - Não dá para saber como a LLM chegou ao aluno | grau da condição: NÃO INFORMADO
+38;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+38;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+38;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: orientado
+39;LLM utilizada;"DeepSeek; ChatGPT; Ernie; Qwen; Dola (Doubao); outros (não especificados)";Chinês [DeepSeek]
+39;LLM utilizada;"DeepSeek; ChatGPT; Ernie; Qwen; Dola (Doubao); outros (não especificados)";OpenAI [ChatGPT]
+39;LLM utilizada;"DeepSeek; ChatGPT; Ernie; Qwen; Dola (Doubao); outros (não especificados)";Chinês [Ernie]
+39;LLM utilizada;"DeepSeek; ChatGPT; Ernie; Qwen; Dola (Doubao); outros (não especificados)";Chinês [Qwen]
+39;LLM utilizada;"DeepSeek; ChatGPT; Ernie; Qwen; Dola (Doubao); outros (não especificados)";Chinês [Doubao]
+39;LLM utilizada;"DeepSeek; ChatGPT; Ernie; Qwen; Dola (Doubao); outros (não especificados)";Outro [outros não especificados]
+39;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+39;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: NÃO INFORMADO
+40;LLM utilizada;Gemini 2.5 Flash (Google);Google [gemini-2.5-flash]
+40;Versão ou variante;gemini-2.5-flash (via API, temperature = 0.7);B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B)
+40;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+41;LLM utilizada;Gemma 3 (27B);Google [gemma3:27b]
+41;Versão ou variante;gemma3:27b (temperatura 0,5, via Ollama);B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B)
+41;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+42;LLM utilizada;"GPT-4.1; GPT-5; Gemini-2.5-Pro";OpenAI [GPT-4.1]
+42;LLM utilizada;"GPT-4.1; GPT-5; Gemini-2.5-Pro";OpenAI [GPT-5]
+42;LLM utilizada;"GPT-4.1; GPT-5; Gemini-2.5-Pro";Google [Gemini-2.5-Pro]
+42;Versão ou variante;"GPT-4.1; GPT-5; Gemini-2.5-Pro";B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B)
+42;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO SE APLICA;"Bast - Bastidores: professor/equipe usa a LLM para gerar material ou feedback; aluno não interage | grau da condição: NÃO SE APLICA"
+43;LLM utilizada;Chatbot de GenAI próprio baseado em GPT-4 (via API da OpenAI);OpenAI [GPT-4]
+43;Versão ou variante;GPT-4;C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+43;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+44;LLM utilizada;Microsoft Copilot;Copilot [Microsoft Copilot]
+44;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+44;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+45;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+45;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+45;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;"Bast - Bastidores: professor/equipe usa a LLM para gerar material ou feedback; aluno não interage | grau da condição: restrito"
+46;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+46;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+46;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"restrito (Grupo B); orientado (Grupo A)";Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+46;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);"restrito (Grupo B); orientado (Grupo A)";Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: orientado
+47;LLM utilizada;ChatGPT;OpenAI [GPT-3.5 (ChatGPT 3.5)]
+47;Versão ou variante;ChatGPT 3.5;C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+47;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+48;LLM utilizada;GPT-4o (no sistema GBPLS);OpenAI [GPT-4o]
+48;Versão ou variante;GPT-4o;B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B)
+48;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+49;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+49;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+49;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;"Bast - Bastidores: professor/equipe usa a LLM para gerar material ou feedback; aluno não interage | grau da condição: NÃO INFORMADO"
+49;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: NÃO INFORMADO
+50;LLM utilizada;Chat GLM;Chinês [ChatGLM]
+50;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+50;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+51;LLM utilizada;ChatGPT (via API OpenAI), integrado na ferramenta KOGI;OpenAI [GPT-3.5]
+51;Versão ou variante;GPT-3.5;C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+51;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+52;LLM utilizada;ChatGPT;OpenAI [gpt-4]
+52;Versão ou variante;"GPT-4 (""gpt-4"")";C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito')
+52;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+53;LLM utilizada;"ChatGPT-4; Microsoft Copilot";OpenAI [GPT-4 (ChatGPT-4)]
+53;LLM utilizada;"ChatGPT-4; Microsoft Copilot";Copilot [Microsoft Copilot]
+53;Versão ou variante;"ChatGPT-4 (GPT-4); Microsoft Copilot: NÃO INFORMADO";C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito') (versão parcial)
+53;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+54;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+54;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+54;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+55;LLM utilizada;"ChatGPT (condição “Freeform”, Tabela 2); modelo do GAIDCS: NÃO INFORMADO (GPT-4 citado só como exemplo)";OpenAI [ChatGPT (controle)]
+55;LLM utilizada;"ChatGPT (condição “Freeform”, Tabela 2); modelo do GAIDCS: NÃO INFORMADO (GPT-4 citado só como exemplo)";NÃO INFORMADO [modelo do GAIDCS]
+55;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+55;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+55;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+56;LLM utilizada;"GPT-4; GPT-3.5-turbo (ajustado/fine-tuned)";OpenAI [gpt-4-0613]
+56;LLM utilizada;"GPT-4; GPT-3.5-turbo (ajustado/fine-tuned)";OpenAI [GPT-3.5-turbo fine-tuned]
+56;Versão ou variante;"gpt-4-0613 (GPT-4-0613 via ChatCompletion API); GPT-3.5-turbo com fine-tuning em 98 exemplos de código Scratch";A - Snapshot datado (ex.: gpt-4-0613)
+56;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+57;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+57;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+57;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: NÃO INFORMADO
+58;LLM utilizada;"GPT-5-mini (roteamento de persona); GPT-5 (geração das explicações); ChatGPT (condição baseline)";OpenAI [gpt-5-mini]
+58;LLM utilizada;"GPT-5-mini (roteamento de persona); GPT-5 (geração das explicações); ChatGPT (condição baseline)";OpenAI [gpt-5]
+58;LLM utilizada;"GPT-5-mini (roteamento de persona); GPT-5 (geração das explicações); ChatGPT (condição baseline)";OpenAI [ChatGPT (baseline)]
+58;Versão ou variante;"gpt-5-mini; gpt-5; ChatGPT (baseline): NÃO INFORMADO";B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B) (versão parcial)
+58;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+58;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+59;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+59;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+59;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);livre;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: livre
+60;LLM utilizada;"ChatGPT; Copilot; Bard";OpenAI [GPT-3.5 (ChatGPT gratuito)]
+60;LLM utilizada;"ChatGPT; Copilot; Bard";Copilot [Copilot]
+60;LLM utilizada;"ChatGPT; Copilot; Bard";Google [Bard]
+60;Versão ou variante;"ChatGPT: versão gratuita (3.5); Copilot e Bard: NÃO INFORMADO";C - Só geração/produto (ex.: GPT-4, GPT-3.5, 'ChatGPT 3.5 gratuito') (versão parcial)
+60;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+60;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: orientado
+61;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+61;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+61;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+62;LLM utilizada;Modelo GPT ajustado (fine-tuned) integrado ao LPLE (LLM-based programming learning environment, ambiente próprio de Choi et al., 2023b);OpenAI [GPT fine-tuned]
+62;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+62;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+63;LLM utilizada;NÃO INFORMADO;NÃO INFORMADO [-]
+63;Versão ou variante;NÃO INFORMADO;E - Nem a ferramenta é nomeada
+63;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;NI - Não dá para saber como a LLM chegou ao aluno | grau da condição: orientado
+64;LLM utilizada;"ChatGPT; GitHub Copilot; Gemini; Codeium";OpenAI [ChatGPT]
+64;LLM utilizada;"ChatGPT; GitHub Copilot; Gemini; Codeium";Copilot [GitHub Copilot]
+64;LLM utilizada;"ChatGPT; GitHub Copilot; Gemini; Codeium";Google [Gemini]
+64;LLM utilizada;"ChatGPT; GitHub Copilot; Gemini; Codeium";Outro [Codeium]
+64;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+64;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;IntAluno - Interface pronta de escolha do aluno (uso espontâneo, levantado por survey/log) | grau da condição: NÃO INFORMADO
+65;LLM utilizada;GitHub Copilot;Copilot [GitHub Copilot]
+65;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+65;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);orientado;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: orientado
+66;LLM utilizada;"GPT-3.5 Turbo; GPT-4; ChatGPT (grupo controle)";OpenAI [GPT-3.5 Turbo fine-tuned]
+66;LLM utilizada;"GPT-3.5 Turbo; GPT-4; ChatGPT (grupo controle)";OpenAI [GPT-4]
+66;LLM utilizada;"GPT-3.5 Turbo; GPT-4; ChatGPT (grupo controle)";OpenAI [ChatGPT (controle)]
+66;Versão ou variante;"GPT-3.5 Turbo (com fine-tuning); GPT-4; LLM do grupo controle: NÃO INFORMADO";B - Identificador de modelo sem data (ex.: gpt-4o, gpt-3.5-turbo, gemini-2.5-flash, Llama 3 8B) (versão parcial)
+66;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;Ferr - Ferramenta dos autores com a LLM via API ou modelo local, usada pelo aluno | grau da condição: restrito
+66;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);restrito;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: NÃO INFORMADO
+67;LLM utilizada;ChatGPT;OpenAI [ChatGPT]
+67;Versão ou variante;NÃO INFORMADO;D - Ferramenta nomeada, sem versão (ex.: 'ChatGPT', 'Copilot', 'Doubao')
+67;Modo de acesso (derivado de LLM, Grau de restrição e Tarefa);NÃO INFORMADO;IntDef - Interface pronta indicada pelo estudo (ex.: ChatGPT na web, Copilot na IDE) | grau da condição: NÃO INFORMADO

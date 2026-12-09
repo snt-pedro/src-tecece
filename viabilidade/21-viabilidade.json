@@ -1,0 +1,42 @@
+{
+  "artigo": "21",
+  "arquivo": "21-Computer_Science_Education_in_ChatGPT_Era_Experien.pdf",
+  "titulo": "Computer Science Education in ChatGPT Era: Experiences from an Experiment in a Programming Course for Novice Programmers",
+  "leitura": {
+    "paginas": 22,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {"estado": "SUFICIENTE", "localizacao": "p. 3, Seção 2 (Background)", "trecho": "During our experiment (from February till June 2023), we used ChatGPT with GPT-3.5", "obs": ""},
+    "Versão ou variante": {"estado": "AMBIGUO", "localizacao": "p. 3, Seção 2; p. 16, Seção 6.1", "trecho": "in spite of our recommendation of GPT-3.5, some participants may have acquired GPT-4", "obs": "Versão recomendada/usada é GPT-3.5, mas os autores admitem que não controlaram se alunos usaram GPT-4."},
+    "Tarefa pedagógica": {"estado": "SUFICIENTE", "localizacao": "p. 14, Seção 5.3.5 e Fig. 6; p. 6, Seção 4.2", "trecho": "participants of Group I were using it more for code optimization and comparison with their code than code generation", "obs": "Apoio a tarefas práticas semanais de programação OO em C++; usos: geração, otimização, comparação, explicação."},
+    "Nível de ensino": {"estado": "SUFICIENTE", "localizacao": "p. 5, Seção 4.1", "trecho": "participants in our study were first-year undergraduate students in the Computer Science program", "obs": "Educação Superior – graduação."},
+    "Disciplina ou contexto": {"estado": "SUFICIENTE", "localizacao": "p. 5, Seção 4.1", "trecho": "the course Programming II is the first on object-oriented programming", "obs": "Universidade de Maribor, C++, 15 semanas."},
+    "Benefícios reportados": {"estado": "SUFICIENTE", "localizacao": "p. 13, Fig. 5; p. 14, Fig. 7; p. 18, Seção 7", "trecho": "participants believe ChatGPT impacted the final grade positively (Figure 5)", "obs": "Benefícios percebidos (44/69 impacto positivo; código compreensível; intenção de uso futuro); ganho de desempenho objetivo não confirmado."},
+    "Limitações reportadas": {"estado": "SUFICIENTE", "localizacao": "p. 2, Introdução; p. 16-17, Seção 6", "trecho": "Had the tool been employed in conjunction with training, the learning outcomes could have potentially differed", "obs": "Limitações do estudo e riscos da ferramenta (respostas imprecisas, dificuldade de prompts por novatos, uso infrequente)."},
+    "Avaliação de impacto": {"estado": "SUFICIENTE", "localizacao": "p. 10, Seção 4.5 (H1-H3); p. 12, Tabela 6", "trecho": "no statistically significant difference between the overall success of Group I and Group II", "obs": "Sim, experimento controlado com dois grupos."},
+    "Método de avaliação": {"estado": "SUFICIENTE", "localizacao": "p. 5, Seção 4.1; p. 10, Seção 5", "trecho": "All the observations were tested statistically with α = 0.05 ... Mann–Whitney test for two independent samples", "obs": "Estudo entre sujeitos, 182 alunos (99/99 iniciais), notas de laboratório, duas provas em papel e nota final."},
+    "Resultados reportados": {"estado": "SUFICIENTE", "localizacao": "p. 11-12, Tabelas 4-6", "trecho": "Group I's average score of overall success was 65.93%. In contrast, Group II achieved a slightly higher average score of 66.61%", "obs": "Médias, DP e p-valores (0.760, 0.856, 0.730). Ns variam entre tabelas por evasão, explicado no texto."},
+    "Atividade do aprendiz mediada": {"estado": "SUFICIENTE", "localizacao": "p. 14, Seção 5.3.5, Fig. 6", "trecho": "ChatGPT for a wide variety of purposes, such as code generation, optimization, comparison, and explanation", "obs": "Escrever código, otimizar, comparar e entender/explicar código nas tarefas práticas."},
+    "Papel da LLM": {"estado": "INCOMPLETO", "localizacao": "p. 18, Seção 7; p. 14, Seção 5.3.5", "trecho": "allows using ChatGPT as an additional learning aid", "obs": "Descrito genericamente como auxílio/assistente; papel pedagógico (tutor, par etc.) não especificado nem analisado."},
+    "Grau de restrição": {"estado": "SUFICIENTE", "localizacao": "p. 8, Seção 4.3.2; p. 17, Seção 6.1", "trecho": "During this session, participants were not allowed to receive assistance from ChatGPT or similar means", "obs": "Grupo I livre/incentivado a usar em casa, com tarefas desenhadas para evitar resposta direta; sem treinamento de uso; Grupo II instruído a não usar."},
+    "Competência-alvo": {"estado": "INCOMPLETO", "localizacao": "p. 9, Seção 4.3.3", "trecho": "essential for developing different programming skills (e.g., code refactoring) and general skills (e.g., critical thinking)", "obs": "Foco é desempenho em programação OO; competências aparecem só como justificativa da defesa, não como alvo do uso de LLM nem medidas."},
+    "Mudança de conteúdo declarada": {"estado": "AUSENTE", "localizacao": "Seções 4.3 e 7", "trecho": "", "obs": "Busquei mudanças no conteúdo ensinado (Tabela 1, Seção 4.3, Conclusões); só há adaptações de tarefas e avaliação, não do conteúdo."},
+    "Mudança de avaliação declarada": {"estado": "SUFICIENTE", "localizacao": "p. 7-9, Seção 4.3", "trecho": "grades were given in the lab session based on an extended version of the assignment, through an interactive defense process", "obs": "Tarefas redesenhadas, tarefa estendida sem ChatGPT, defesa oral e provas em papel."},
+    "Dependência investigada": {"estado": "AMBIGUO", "localizacao": "p. 2, Introdução; p. 18, Seção 7", "trecho": "ChatGPT may help participants blindly without learning. Our results confirm that our efforts were successful.", "obs": "Preocupação com uso cego é motivação e é testada indiretamente via desempenho em provas em papel; não há medida direta de dependência/perda de habilidade."},
+    "Desempenho medido sem LLM": {"estado": "SUFICIENTE", "localizacao": "p. 9, Seção 4.3.4; p. 11, Tabela 5", "trecho": "we decided to use paper-based midterm exams for all participants. Neither group was using computers or IDEs.", "obs": "Provas em papel sem LLM comparam Grupo I (ChatGPT) e Grupo II (sem)."},
+    "Retenção": {"estado": "AUSENTE", "localizacao": "Seções 4.4, 5 e 7", "trecho": "", "obs": "Busquei pós-teste tardio/follow-up; só há provas intrasemestre (semanas 6 e 15) e nota final."},
+    "Fatores do estudante analisados": {"estado": "INCOMPLETO", "localizacao": "p. 9, Seção 4.4; p. 10-11, Seção 5.1, Tabela 3", "trecho": "demographic data (age, gender, etc.) and measure their prior experience with the programming language C++, ChatGPT", "obs": "Coletados, mas só o conhecimento de ChatGPT foi comparado entre grupos (checagem de balanceamento), não como moderador."},
+    "Efeito diferencial reportado": {"estado": "SUFICIENTE", "localizacao": "p. 17-18, Seção 6.3", "trecho": "It would be interesting to see whether results may differ for sub-categories of students ... significant prior programming experiences", "obs": "Valor negativo: não analisado, deixado como trabalho futuro."}
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "ChatGPT claramente identificado; versão (GPT-3.5) ambígua mas é item complementar."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefas (geração, otimização, comparação, explicação de código), nível (graduação, 1º ano) e disciplina informados."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios percebidos e limitações do estudo e da ferramenta reportados."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Experimento controlado com método estatístico e resultados completos em tabelas."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Atividades e grau de restrição claros; papel da LLM descrito só como auxílio genérico."},
+    "QP6": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Competência-alvo só mencionada de passagem; sem mudança de conteúdo; mudança de avaliação bem descrita (complementar)."},
+    "QP7": {"veredito": "PARCIAL", "justificativa": "Há desempenho sem LLM (provas em papel), mas dependência não é medida diretamente e não há retenção."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dados de fundo coletados, mas nenhum fator analisado como moderador; efeito diferencial deixado para trabalho futuro."}
+  }
+}

@@ -1,0 +1,171 @@
+{
+ "artigo": "06",
+ "arquivo": "6-An Australian cross-sectional study exploring the potential role of generative AI in high school computer programming education.pdf",
+ "titulo": "An Australian cross-sectional study exploring the potential role of generative AI in high school computer programming education",
+ "leitura": {
+  "paginas": 22,
+  "tabelas_ou_figuras_ilegiveis": []
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3, Methods; p. 4",
+   "trecho": "\"complete programming activities using Generative AI and Internet resources, particularly ChatGPT\"",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei 'GPT-', 'version', '3.5', '4' nos Métodos e na Discussão; só aparece 'ChatGPT' sem versão. Também não informa se foi interface web."
+  },
+  "Tarefa pedagógica": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4, Data collection procedure",
+   "trecho": "\"participants were provided seven online programming-related tasks to complete using ChatGPT and Internet sources\"",
+   "obs": "Resolução de tarefas de programação avaliativas (geração/correção de código) com apoio de ChatGPT."
+  },
+  "Nível de ensino": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 3, Study design and participants",
+   "trecho": "\"High school students from grades 9 to 11, aged 13 to 18 years\"",
+   "obs": "Séries 9-11 australianas abrangem Fundamental II e Médio na LDB; mapeamento não é unívoco."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3-4",
+   "trecho": "\"undertaking a computing subject at the school, which primarily uses Python\"",
+   "obs": "Escola privada masculina em Sydney; sessão de laboratório de 50 min."
+  },
+  "Benefícios reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 14, Discussion; p. 18 Conclusion",
+   "trecho": "\"ChatGPT may help high school students in independently completing programming activities, even when they have lower interest\"",
+   "obs": ""
+  },
+  "Limitações reportadas": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 15-16; p. 18, Strengths and limitations",
+   "trecho": "\"its utility decreased as the complexity of the tasks increased\"",
+   "obs": "Limitações da ferramenta e do estudo (escola única, subamostra de 7 prompts, sem experiência prévia)."
+  },
+  "Avaliação de impacto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3 e p. 18",
+   "trecho": "\"cross-sectional study ... provides only a snapshot of student motivation and performance at a single point in time\"",
+   "obs": "Valor negativo: mede desempenho nas tarefas com ChatGPT, sem pré/pós-teste nem medida de aprendizagem; futuro: avaliar 'potential impact' antes e depois."
+  },
+  "Método de avaliação": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Não se aplica: sem avaliação de impacto na aprendizagem. Existe apenas pontuação automática de casos de teste (Tabela 1) como desempenho com a ferramenta."
+  },
+  "Resultados reportados": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Não se aplica à aprendizagem; resultados de desempenho com ChatGPT (média 29,86/100) estão na Tabela 2, sem comparação com baseline."
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 12-13, Textual analysis of the prompts",
+   "trecho": "\"students primarily used ChatGPT to fix code\"",
+   "obs": "Corrigir/gerar código e, em menor grau, pedir explicações de conceitos; baseado em apenas 7 participantes."
+  },
+  "Papel da LLM": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 5; p. 12",
+   "trecho": "\"ChatGPT plays the role of that 'more knowledgeable other'\"",
+   "obs": "Enquadramento ZPD (par mais capaz), mas na prática usada como gerador de código; papel não definido de forma unívoca."
+  },
+  "Grau de restrição": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 16, Prompting behaviour",
+   "trecho": "\"without any specific instructions on utilising generative AI in relation to the complexity of the tasks\"",
+   "obs": "Uso livre de ChatGPT e Internet, sem orientação estruturada."
+  },
+  "Competência-alvo": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 4; p. 16-17",
+   "trecho": "\"evaluated each participant's interest and attitude towards programming and the level of computational thinking\"",
+   "obs": "Estudo não busca desenvolver competência; pensamento crítico/resolução de problemas citados só como implicações."
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei nas Implicações (p. 17) e na Conclusão; apenas recomendações ('Explicitly teach AI-supported programming skills'), sem mudança de conteúdo efetivamente declarada."
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 17, Implications",
+   "trecho": "\"Shift some assessment emphasis from 'final code' to 'process evidence'\"",
+   "obs": "Apenas recomendação; as tarefas avaliativas do estudo não foram alteradas por causa da LLM."
+  },
+  "Dependência investigada": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 16, Prompting behaviour and potential overreliance",
+   "trecho": "\"An essential observation was the over-reliance on generative AI for code generation\"",
+   "obs": "Seção própria, mas baseada em subamostra de 7 prompts e inferência; não é objetivo medido."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4",
+   "trecho": "\"provided seven online programming-related tasks to complete using ChatGPT and Internet sources\"",
+   "obs": "Valor negativo: todas as tarefas foram feitas com ChatGPT; sem condição sem LLM."
+  },
+  "Retenção": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 18, Limitations",
+   "trecho": "\"relies on cross-sectional data, which provides only a snapshot\"",
+   "obs": "Valor negativo: sessão única, sem follow-up."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3-4; Tabela 4",
+   "trecho": "\"relationships between high school students' interest and attitude towards programming, their foundational mathematical knowledge\"",
+   "obs": "Interesse/atitude (Kong et al.) e nota de matemática; experiência prévia não coletada (p. 4, 18)."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 10-11, Tabela 4",
+   "trecho": "\"no statistically significant differences in the assessment score, test cases completed ... across groups with high, moderate and low interest\"",
+   "obs": "Sem diferença por interesse (p=0,803) nem nota de matemática (p=0,972); n=5 no grupo 'baixo'."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "ChatGPT identificado claramente; versão não informada, mas é item complementar."
+  },
+  "QP2": {
+   "veredito": "PARCIAL",
+   "justificativa": "Tarefa pedagógica clara; nível (séries 9-11, 13-18 anos) não mapeia de forma unívoca nas categorias da LDB."
+  },
+  "QP3": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Benefícios e limitações explicitamente reportados na Discussão."
+  },
+  "QP4": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Estudo transversal sem avaliação de impacto na aprendizagem; resposta negativa clara."
+  },
+  "QP5": {
+   "veredito": "PARCIAL",
+   "justificativa": "Atividade e grau de restrição claros; papel da LLM ambíguo; análise de prompts só com 7 alunos."
+  },
+  "QP6": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Competência-alvo ambígua e mudanças de conteúdo/avaliação aparecem só como recomendações."
+  },
+  "QP7": {
+   "veredito": "PARCIAL",
+   "justificativa": "Desempenho sem LLM e retenção claramente não medidos; overreliance discutido mas só inferido de subamostra."
+  },
+  "QP8": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Interesse/atitude e nota de matemática analisados, com ausência de efeito diferencial reportada com estatísticas."
+  }
+ }
+}

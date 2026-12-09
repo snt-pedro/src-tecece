@@ -1,0 +1,147 @@
+{
+  "artigo": "47",
+  "arquivo": "47-Integrating Conversational Large Language Models into Student Learning A Case Study of ChatGPT in Software Engineering Education.pdf",
+  "titulo": "Integrating Conversational Large Language Models into Student Learning: A Case Study of ChatGPT in Software Engineering Education",
+  "leitura": {
+    "paginas": 8,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III (The Design of the Study)",
+      "trecho": "The students were encouraged to use ChatGPT 3.5 to enhance their understanding of the problem, refine their model, and get assistance with debugging.",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III; p. 7, Seção V-B",
+      "trecho": "encouraged to use ChatGPT 3.5",
+      "obs": "Versão informada como 'ChatGPT 3.5'; na Seção V-B o autor também se refere a 'GPT 3.5'."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III; p. 3, lista de orientações",
+      "trecho": "students were assigned a small project to use ChatGPT as a tool for problem clarification, modeling assistance, system design feedback, and implementation support.",
+      "obs": "Projeto opcional com créditos bônus (modelagem FSP e implementação concorrente em Java)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III",
+      "trecho": "a total of 27 students participated, including 13 undergraduates and 14 graduates.",
+      "obs": "Turma mista: Educação Superior – graduação e pós-graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III",
+      "trecho": "the experiment was conducted in the CIS 461 Formal Methods for Software Engineering class ... at the University of Massachusetts Dartmouth in Fall 2023.",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção V-A; p. 6, Seção IV-C (Q8–Q11)",
+      "trecho": "the majority of the students agreed that ChatGPT provided helpful assistance in question clarifications, modeling, reviewing the system design, and providing feedback on implementations.",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção V-B (observações 1–3); p. 3, Seção IV-A; p. 7, Seção VI",
+      "trecho": "The majority of the students (15 out of 24 in answering Q5) stated that they did not adopt ChatGPT's suggestions ... ChatGPT was not good at FSP modeling.",
+      "obs": "Também: modelo sugerido idêntico ao original (Fig. 2), confusão com prompts longos, ausência de grupo de controle."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Seção I (R1); p. 6, Seção V-A",
+      "trecho": "R1: Does the integration of ChatGPT, have a noticeable impact on student learning outcomes in a software engineering class",
+      "obs": "Sim — avaliação de impacto declarada como objetivo (R1), porém sem grupo de controle (Seção VI)."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção IV-B; p. 4, Seção IV-C",
+      "trecho": "Satisfactory performance was defined as 80% of students achieving a score of 80/100 or higher in both modeling and implementing the project problem.",
+      "obs": "Notas do projeto (critério ABET) + questionário com 7 Likert e 4 abertas. Pequena inconsistência: a Seção III fala em 'survey of 10 questions', mas a Seção IV-C lista 11."
+    },
+    "Resultados reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3–4, Seção IV-B, Figs. 4–5; p. 4–6, Seção IV-C, Fig. 6",
+      "trecho": "21 students (67%) scored 90/100 or higher, and 1 student (19%) scored between 80 and 90. Similarly, 81% of students achieved a score of 80/100 or higher.",
+      "obs": "Resultados existem, mas há contradições internas: 21/27 não é 67% e 1 aluno não é 19%; 19/27 é rotulado 67%. No Q4/Q6 o texto fala em 'very helpful or helpful', mas a Fig. 6 usa 'Very Helpful/Somewhat Helpful'. O valor agregado de 81% bate com as figuras."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2–3, Seção III (guidance)",
+      "trecho": "Implementation assistant: for example, share a snippet of your Java code and ask ChatGPT for feedback; or ask ChatGPT for assistance in debugging.",
+      "obs": "Compreender o problema, modelar/projetar, revisar código Java e depurar."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2–3, Seção III",
+      "trecho": "System design: share system design with ChatGPT and ask for feedback.",
+      "obs": "Papel de assistente/revisor que esclarece o problema e dá feedback; geração de código direta proibida."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção III",
+      "trecho": "Students should not seek direct implementation from ChatGPT. Students should use critical thinking skills to evaluate the feedback from ChatGPT.",
+      "obs": "Uso guiado por orientações por etapa, mas sem prompts-modelo (p. 7, Seção V-B)."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III",
+      "trecho": "(1) apply formal model-based methods in software development, (2) analyze problems and model solutions with Finite State Machines [9], and (3) implement models using concurrent Java programming.",
+      "obs": "Competências são os objetivos de aprendizagem da disciplina, apoiados pelo ChatGPT; o pensamento crítico aparece como regra de uso."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Procurei nas Seções III, V e VII mudanças no conteúdo da disciplina por causa da LLM; só há um projeto bônus adicional, sem declaração de mudança de conteúdo."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3, Seção III (Deliverables)",
+      "trecho": "The students were required to submit the designed FSP model ..., the Java source code ..., the chat record with ChatGPT, and a completed survey of 10 questions.",
+      "obs": "A entrega do histórico do chat é exigida, mas o artigo não diz se ela entra na nota nem declara alteração no método de avaliação da disciplina."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'reliant', 'dependence' no texto todo; só aparecem na Introdução e nos Trabalhos Relacionados (p. 1–2), sem análise própria do estudo."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção VI (Limitation)",
+      "trecho": "a limitation of this study is the absence of a control group ... Without such a comparison group, it is difficult to determine whether the performance with the assistance of ChatGPT is better",
+      "obs": "Valor negativo: não houve medida de desempenho sem a LLM."
+    },
+    "Retenção": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Procurei pós-teste tardio ou follow-up em Métodos, Resultados e Limitações; a avaliação ocorre só na entrega do projeto."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "O artigo informa 13 alunos de graduação e 14 de pós (p. 2), mas não analisa resultados por nível, experiência ou outro fator; busquei nas Seções IV e V."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Nenhum resultado é separado por grupo de estudante (Seções IV–V, Figs. 4–6)."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "LLM (ChatGPT) e versão (3.5) informadas claramente."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefas (esclarecimento, modelagem, feedback de design e implementação), nível (graduação e pós) e disciplina estão explícitos."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios e limitações reportados com base nas respostas dos alunos e na análise dos chats."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Há avaliação de impacto e método claro, mas os resultados têm percentuais contraditórios entre texto e figuras."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades mediadas, papel da LLM e regras de uso (proibição de implementação direta) estão descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competências-alvo listadas como objetivos da disciplina; mudanças de conteúdo e avaliação (complementares) não são declaradas ou são ambíguas."},
+    "QP7": {"veredito": "PARCIAL", "justificativa": "Fica claro que não houve medida sem LLM (sem grupo de controle), mas dependência não é examinada pelo estudo."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Nenhum fator do estudante é analisado como moderador do uso ou dos ganhos."}
+  }
+}

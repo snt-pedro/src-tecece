@@ -1,0 +1,147 @@
+{
+  "artigo": "39",
+  "arquivo": "39-Generative AI in Programming Education An Empirical Analysis of Student Performance and Assessment Challenges in the LLM Era.pdf",
+  "titulo": "Generative AI in Programming Education: An Empirical Analysis of Student Performance and Assessment Challenges in the LLM Era",
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 29, Seção 4.1.2 e Figura 2",
+      "trecho": "DeepSeek captured 40.19% of the total user base, followed closely by Dola (Doubao, 29.28%) ... while ChatGPT usage dropped to negligible levels.",
+      "obs": "Figura 2 também lista Ernie, Qwen e 'Others'. Uso naturalístico, levantado por questionário e observação em laboratório."
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 28, Seção 3.3; p. 29, Seção 4.1.2 e Figura 2",
+      "trecho": "Distribution of LLM types used (e.g., DeepSeek, ChatGPT, etc)",
+      "obs": "Só nomes de ferramentas/famílias (DeepSeek, ChatGPT, Doubao, Qwen, Ernie); nenhuma versão ou variante de modelo é informada."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 29, Seção 4.2.1",
+      "trecho": "submissions where the student clearly leveraged the LLM for full code generation (\"Applied in Programming\")",
+      "obs": "Não é intervenção desenhada: é o uso espontâneo de LLMs pelos estudantes nas tarefas de programação (assignments) dos cursos."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 26, Abstract",
+      "trecho": "This study presents a longitudinal analysis of 412 undergraduate students across three semesters",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 28, Seção 3.1 e Tabela 1",
+      "trecho": "institutional learning management systems used for the author's taught courses: NLP, Data Mining, and Python Programming.",
+      "obs": "Suzhou City University, China; três semestres (24-25 e 25-26)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 29, Seção 4.2.1 e Tabela 2; p. 29-30, Seção 4.2.2",
+      "trecho": "The aggregated MSR for AI-Generated code was 0.803 (SD = 0.094) ... substantially higher than the MSR of 0.644 (SD = 0.179) for Self-Written code",
+      "obs": "Também: quase eliminação de erros de sintaxe (Type S 0,7%)."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 30, Seção 4.4; p. 31, Seção 4.5.1",
+      "trecho": "Students who relied heavily on LLMs for generative coding tasks achieved high marks on assignments, but those gains did not translate into better fundamental problem-solving skills",
+      "obs": "Também: erros de API (55,9%) e lógica (43,4%) no código gerado; ganho de tempo marginal (Seção 4.3). O artigo não tem seção de limitações do próprio estudo."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 28, Seção 3.3 (Examination Performance); p. 30, Seção 4.4",
+      "trecho": "Longitudinal comparison of pure ability scores to determine if reliance on LLMs in assignments correlates with degradation in fundamental programming skills.",
+      "obs": "Sim: compara MSR em provas sem ferramenta entre grupos Self-Sufficient e AI-Reliant."
+    },
+    "Método de avaliação": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 30, Seção 4.4 e Tabela 4; p. 28, Tabela 1",
+      "trecho": "We compare the average MSR achieved in examinations of Self-Sufficient students against AI-Reliant students, aggregating data across both the Pre- and Post-Watershed cohorts.",
+      "obs": "Não se explica como cada estudante foi alocado em Self-Sufficient/AI-Reliant. Os N (89 e 129) coincidem com a coorte Pré-Watershed (NLP, 89) e a soma das turmas Pós de NLP e Python (69+60), sugerindo comparação entre coortes, não por nível individual de uso. Também usa 't-test' para comparar proporções de uso (p. 28)."
+    },
+    "Resultados reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 30, Seção 4.4 (texto) e Tabela 4",
+      "trecho": "the AI-Reliant group scored MSR = 0.630 (SD = 0.167) while the Self-Sufficient group scored MSR = 0.632 (SD = 0.171).",
+      "obs": "Médias coincidem, mas os desvios-padrão divergem entre texto e Tabela 4 (tabela: 0.131 para Self-Sufficient e 0.109 para AI-Reliant). Nenhum teste estatístico é reportado para a diferença em prova ('statistically negligible')."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 30, Seção 4.2.2; p. 31, Seção 4.5.2",
+      "trecho": "Students are no longer struggling to write valid Python code; instead, they are struggling to verify whether the AI-generated API calls are valid",
+      "obs": "A LLM intervém na escrita de código; ao aluno restam verificação, integração e depuração."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 29, Seção 4.2.1; p. 31, Seção 4.5.1",
+      "trecho": "the student clearly leveraged the LLM for full code generation",
+      "obs": "Gerador de código; os autores também a descrevem como 'cognitive prosthetic' e 'external scaffolding'."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 28, Seções 3.1 e 3.3; p. 31, Seção 4.5.1",
+      "trecho": "In the open assignment environment, AI-Reliant students appeared to be super-performers.",
+      "obs": "Nas provas o uso era proibido ('access to any external tool, including LLMs, was strictly prohibited'); nos assignments, apenas a declaração de uso era obrigatória no Pós-Watershed. Não fica explícito se o uso nos assignments era livre ou guiado; 'open' admite mais de uma leitura."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 27, Seção 1",
+      "trecho": "it investigates the extent to which the democratization of powerful coding assistants aids or impedes the development of computational thinking",
+      "obs": "O estudo não busca desenvolver uma competência com a LLM; examina o efeito do uso sobre 'computational thinking' / 'fundamental programming skills', medidos só por MSR em prova."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 31, Seção 4.5.3",
+      "trecho": "courses should adopt a 3-layer structure: Layer 1 (The Foundation): Strict \"No-AI\" zones for the first 4-6 weeks",
+      "obs": "É proposta/recomendação dos autores, não mudança implementada nos cursos estudados."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 31, Seção 4.5.3; p. 28, Seção 3.1",
+      "trecho": "The curriculum must shift towards process-oriented assessment: Oral Code Defense ... Git-based Process Tracking",
+      "obs": "Propostas não implementadas. A única mudança efetiva citada é que declarar o uso de IA virou parte obrigatória da submissão no Pós-Watershed ('reporting the use of generative AI was made a mandatory component')."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 30, Seção 4.4; p. 31, Seção 4.5.1",
+      "trecho": "This phenomenon confirms the hypothesis of potential competency hollowing for the AI-Reliant group.",
+      "obs": "A dependência ('infrastructure dependency', 'competency hollowing') é objeto de análise explícita."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 28, Seção 3.3; p. 30, Seção 4.4 e Tabela 4",
+      "trecho": "MSR obtained exclusively from the programming-specific questions in high-stakes, invigilated examinations where access to any external tool, including LLMs, was strictly prohibited.",
+      "obs": "Ressalva: ver ambiguidades em 'Método de avaliação' e 'Resultados reportados'."
+    },
+    "Retenção": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 30, Seção 4.4",
+      "trecho": "revealing the degree to which generative AI use during assignments contributes to (or detracts from) core knowledge retention",
+      "obs": "Fala em 'retention', mas a medida é a prova do curso; não há pós-teste tardio nem follow-up após intervalo definido."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei proficiência prévia, experiência, gênero, idade, confiança/autorregulação em Métodos (Seção 3), Resultados (Seção 4) e Tabelas 1-4; os grupos são definidos só por coorte e por uso de IA, nenhuma característica prévia do estudante é analisada."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei análises por subgrupos de estudantes nas Seções 4.1-4.5 e Tabelas 2-4; não há análise de moderação por características do estudante."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "As LLMs usadas (DeepSeek, Doubao, ChatGPT, Qwen, Ernie) são identificadas com proporções; versões não informadas (item complementar)."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Uso para geração de código em tarefas de programação na graduação, em NLP, Data Mining e Python Programming."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefício (maior MSR nas tarefas) e limitações (sem ganho em prova, erros de API/lógica, pouco ganho de tempo) são reportados com dados."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Há avaliação de impacto via prova sem LLM, mas a formação dos grupos não é explicada e os desvios-padrão divergem entre texto e Tabela 4."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Atividade (escrita de código) e papel (gerador de código) claros; grau de restrição nos assignments não é explícito."},
+    "QP6": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Não há competência-alvo desenvolvida com a LLM; mudanças de conteúdo e avaliação são só propostas."},
+    "QP7": {"veredito": "RESPONDIVEL", "justificativa": "Dependência é analisada explicitamente e há desempenho medido em provas sem LLM; retenção tardia não é medida (complementar)."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Nenhuma característica prévia dos estudantes é analisada."}
+  }
+}

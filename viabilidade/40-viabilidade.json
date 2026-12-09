@@ -1,0 +1,149 @@
+{
+  "artigo": "40",
+  "arquivo": "40-Help-Seeking in LLM-Assisted Learning Behavioral Pathways and Their Limited Association with Subsequent Coding Process Efficiency.pdf",
+  "titulo": "Help-Seeking in LLM-Assisted Learning: Behavioral Pathways and Their Limited Association with Subsequent Coding Process Efficiency",
+  "leitura": {
+    "paginas": 23,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Figura 2 (p. 6): capturas de tela das interfaces em resolução baixa e com texto em chinês; o conteúdo relevante está descrito no texto, sem prejuízo para a triagem"
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 3.1",
+      "trecho": "The underlying LLM powering all generation and clarification components was Google's Gemini 2.5 Flash (gemini-2.5-flash), accessed via API",
+      "obs": "Menções a ChatGPT (GPT-5.4) e Claude Code nos Agradecimentos (p. 21) referem-se só à revisão de linguagem do manuscrito, não à intervenção."
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 3.1",
+      "trecho": "Gemini 2.5 Flash (gemini-2.5-flash), accessed via API with temperature = 0.7 and no custom system-level constraints on response length",
+      "obs": ""
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 4–6, Seção 3.1; Figura 1",
+      "trecho": "students have access to an LLM-powered clarification interface, in which they can submit free-text questions or select predefined clarification buttons to request concept explanations",
+      "obs": "A LLM também gera as MCQs (com regeneração orientada aos erros), gera desafios de código personalizados e faz a primeira avaliação do código submetido."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 3.2",
+      "trecho": "Data were collected from a required introductory programming course for first-year undergraduate students from non-computer-science disciplines",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seções 3.1–3.2",
+      "trecho": "The system was deployed in a university-level introductory programming course during the Fall 2025 semester.",
+      "obs": "Curso introdutório obrigatório para não-majors de computação, Feng Chia University (Taiwan), sistema DialoguEDU com mastery learning (MCQ + desafio de código)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 19, Seção 5.3; p. 1, Abstract",
+      "trecho": "the clearest observable value of the clarification function appears to lie in a shorter remediation process, rather than in directly improving subsequent task efficiency",
+      "obs": "Benefício apresentado como associação correlacional e, no contraste imediato vs. tardio, parcialmente definicional (p. 17)."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 16–20, Seções 5.1, 5.2 e 5.4",
+      "trecho": "78.0% of remediation episodes involved no clarification behavior",
+      "obs": "Também: nenhuma associação com eficiência no desafio de código seguinte (p. 17), assimetria de custo da interface favorecendo retestar (p. 5), dependência do modelo único (p. 6), qualidade das respostas da LLM não analisada (p. 20)."
+    },
+    "Avaliação de impacto": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 2, RQ2; p. 20, Seção 5.4",
+      "trecho": "Active time and number of code snapshots as proxy indicators of process efficiency have limited ecological validity: higher efficiency does not necessarily mean deeper learning",
+      "obs": "O estudo avalia a associação das trajetórias de clarificação com eficiência de processo na tarefa seguinte (e reporta taxa de aprovação), mas os próprios autores dizem que isso não mede aprendizagem; não há pré/pós-teste nem grupo sem LLM. Dá para ler como 'sim' (proxy) ou 'não' (aprendizagem)."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 8–9, Seções 3.7–3.8",
+      "trecho": "Mixed-effect linear models (MixedLM, REML estimation; statsmodels) were fitted for RQ2, with pathway_type (reference: pure_retesting) and assignment_id as fixed effects",
+      "obs": "Estudo observacional com logs (732 episódios, 366 estudantes, 43 tarefas); Cliff's delta com IC bootstrap; análise de subgrupos e sensibilidade."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 13–15, Seção 4.2; Tabelas 5–8",
+      "trecho": "after controlling for individual student differences and assignment difficulty, none of the pathway coefficients reached statistical significance (p > 0.05)",
+      "obs": "Taxa de aprovação de 97,3% (efeito teto); resultados nulos com tamanhos de efeito desprezíveis."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.1; p. 6",
+      "trecho": "predefined clarification buttons (e.g., \"Explain this concept,\" \"Why was my answer wrong?\") and a free-text input field",
+      "obs": "Atividade mediada: compreender conceitos e entender o erro na avaliação conceitual (MCQ) antes de refazer. O artigo não diz se a LLM estava disponível durante o desafio de código."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 4–6, Seção 3.1",
+      "trecho": "a system prompt that instructed it to provide conceptual explanations without revealing MCQ answers",
+      "obs": "Papéis: tutor/explicador conceitual; gerador de questões e de desafios de código; avaliador inicial do código (\"the LLM first evaluated the submitted code\", p. 5)."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 3.1; p. 5",
+      "trecho": "both channels were routed to the same LLM with a system prompt that instructed it to provide conceptual explanations without revealing MCQ answers",
+      "obs": "Uso guiado: disponível só no ramo de remediação, com botões predefinidos e texto livre, proibição de revelar respostas; sem limite de tamanho de resposta."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3.1; p. 1, Abstract",
+      "trecho": "a mastery learning two-stage architecture [8] designed to enforce conceptual understanding before procedural application",
+      "obs": "Competência genérica: compreensão conceitual de programação antes da aplicação procedimental; help-seeking/autorregulação aparecem como comportamento estudado, não como competência desenvolvida."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos (3.1–3.2), Discussão e Conclusões menções a conteúdo acrescentado ou retirado por causa da LLM; nada encontrado."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "pp. 4–5, Seção 3.1",
+      "trecho": "Submitted solutions were assessed in two stages: the LLM first evaluated the submitted code, and a teaching assistant then manually verified its correctness.",
+      "obs": "A avaliação do curso usa MCQs geradas pela LLM com gate de domínio (80%) e correção do código pela LLM + monitor, mas o artigo não a apresenta como mudança em relação a um método anterior."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'over-relying', 'dependence' em todo o texto; só aparece 'over-relying' na revisão (p. 4, Seção 2.3). O estudo examina evitação de ajuda (help avoidance), não dependência ou perda de habilidade, e não declara explicitamente que não a investigou."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 13, Seção 4.2.1; p. 9, Seção 3.8",
+      "trecho": "to assess sensitivity to possible external AI-assistance behavior",
+      "obs": "Desempenho no desafio de código é medido, mas o artigo não diz se a interface LLM estava acessível nessa fase; a análise de variabilidade sugere possível uso de IA externa. Não há grupo sem LLM."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 20, Seção 5.4",
+      "trecho": "Using only the immediately subsequent coding challenge as the primary RQ2 indicator prevents us from capturing possible effects of remediation behavior on multiple subsequent tasks",
+      "obs": "Valor negativo: não houve medição tardia; longitudinal fica para trabalhos futuros (p. 21)."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 20, Seção 5.4",
+      "trecho": "no measure of students' prior knowledge, ability, or motivation was available",
+      "obs": "Valor negativo: nenhuma característica prévia analisada; diferenças individuais só como intercepto aleatório no modelo misto."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AMBIGUO",
+      "localizacao": "pp. 15–16, Seção 4.2.4; Tabela 8",
+      "trecho": "To examine whether learner heterogeneity moderates pathway effects, we applied two criteria ... to partition episodes into a stable group",
+      "obs": "Há análise de subgrupo por variabilidade do código (comportamento no episódio, não característica prévia), com efeitos pequenos e ICs cruzando zero; não é efeito diferencial por fator do estudante."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "Modelo e variante explícitos (Gemini 2.5 Flash, gemini-2.5-flash)."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefas (clarificação conceitual, geração de MCQs e desafios, avaliação de código) e nível (graduação, 1º ano) claros."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefício (remediação mais curta, correlacional) e várias limitações reportados."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Método e resultados claros, mas o que se avalia é eficiência de processo, que os autores dizem não equivaler a aprendizagem; se houve 'avaliação de impacto' é ambíguo."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividade (compreensão conceitual na remediação), papel (tutor/gerador/avaliador) e restrição (prompt sem revelar respostas, só no ramo de remediação) descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo (compreensão conceitual via mastery learning) declarada; mudanças de conteúdo ausentes e de avaliação ambíguas são complementares."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência não investigada nem declarada como não investigada; desempenho sem LLM não fica claro. Só a retenção (não houve) é clara."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "O artigo declara que não havia medida de conhecimento prévio, habilidade ou motivação (valor negativo); a análise por variabilidade de código não é fator prévio."}
+  }
+}

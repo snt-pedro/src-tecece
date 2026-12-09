@@ -1,0 +1,171 @@
+{
+ "artigo": "08",
+ "arquivo": "8-Analyzing_the_Learning_Effectiveness_of_Generative_AI_for_Software_Development_for_Undergraduates_in_Sri_Lanka.pdf",
+ "titulo": "Analyzing the Learning Effectiveness of Generative AI for Software Development for Undergraduates in Sri Lanka",
+ "leitura": {
+  "paginas": 7,
+  "tabelas_ou_figuras_ilegiveis": []
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 3, Methodology",
+   "trecho": "By introducing Generative AI tools, the mid-test ... participants were encouraged to use these tools",
+   "obs": "Apenas 'Generative AI tools' genérico; ChatGPT só aparece na revisão de literatura (p. 2), não como ferramenta do estudo."
+  },
+  "Versão ou variante": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei 'version', 'GPT-', nome de ferramenta nos Métodos (p. 3-4), Análise (p. 4-5) e Conclusão; nenhuma ferramenta/versão do estudo é informada."
+  },
+  "Tarefa pedagógica": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 3-4, Methodology",
+   "trecho": "participants were encouraged to use these tools, which offered a distinctive viewpoint on how human judgment and AI support interact in an OOP setting",
+   "obs": "Tarefa inferida: resolver questões de OOP (mid-test) com GenAI; não detalha o que os alunos fizeram com a ferramenta."
+  },
+  "Nível de ensino": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4, IV.A",
+   "trecho": "57 individuals selected from the undergraduate population of the Department of Industrial Management",
+   "obs": "Educação Superior - graduação (Levels 01, 02 e 04)."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3, Methodology",
+   "trecho": "The assessment design prioritizes a comprehensive evaluation of participants' understanding of object-oriented programming (OOP) principles",
+   "obs": "Programação orientada a objetos, linguagem à escolha do participante; Departamento de Industrial Management, Univ. de Kelaniya."
+  },
+  "Benefícios reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4-5, IV.B-C",
+   "trecho": "a significant improvement emerged, showcasing an average score of 14.49",
+   "obs": "Ganho de nota pré->mid; N-Gain 0.33; 66,7% com ganho."
+  },
+  "Limitações reportadas": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 6, V.B",
+   "trecho": "The sample dataset, constrained to the department, poses a limitation on the diversity of participants.",
+   "obs": "São limitações do estudo (amostra, variáveis, avaliação), não limitações da abordagem com LLM."
+  },
+  "Avaliação de impacto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1, Abstract; p. 3",
+   "trecho": "The study employs pre-, mid-, and post-tests to measure coding skills",
+   "obs": "Há avaliação de impacto, sem grupo de controle."
+  },
+  "Método de avaliação": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3, Methodology",
+   "trecho": "The pre-assessment establishes a baseline ... mid-assessment involves participants using Generative AI ... post-assessment",
+   "obs": "Pré/mid/pós-teste, 18 critérios de revisão manual, N-Gain. Obs: fórmula do N-Gain no texto está invertida; pós-teste não diz se GenAI era permitida."
+  },
+  "Resultados reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4-6, Fig. 2-4, Tabela I",
+   "trecho": "average score of 11.54 ... 14.49 ... 13.66",
+   "obs": "N-Gain 0.33; médias por teste e por subgrupo. Rótulo 'Score 24.6%' na Fig. 3 pouco claro."
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 3-4, Methodology",
+   "trecho": "In order to improve their problem-solving skills, participants were encouraged to use these tools",
+   "obs": "Fala em resolução de problemas/qualidade da solução; atividade específica (escrever, depurar) não é descrita."
+  },
+  "Papel da LLM": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei 'tutor', 'role', 'assistant', 'pair' nos Métodos e Análise; o papel da ferramenta no estudo não é descrito (só descrições genéricas na Introdução)."
+  },
+  "Grau de restrição": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 3, Methodology",
+   "trecho": "participants were encouraged to use these tools",
+   "obs": "Uso incentivado, sem informar instruções, limites ou orientação de uso."
+  },
+  "Competência-alvo": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1, Abstract; p. 3",
+   "trecho": "enhancing coding proficiency",
+   "obs": "Proficiência em programação/compreensão de princípios OOP e resolução de problemas; sem competência específica (ex.: depuração)."
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei menções a alteração de currículo/conteúdo ensinado em Métodos, Discussão e Trabalhos Futuros; não há."
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei menção a mudança no método de avaliar os alunos por causa da LLM; os testes são o instrumento do estudo, não uma mudança declarada."
+  },
+  "Dependência investigada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei 'overreliance', 'dependence', 'misuse' em todo o texto; só aparece 'misuse' em revisão de literatura, sem investigação."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 3, Methodology",
+   "trecho": "The pre-assessment establishes a baseline by measuring participants' proficiency without Generative AI",
+   "obs": "Pré-teste sem GenAI, mas é linha de base; o pós-teste não informa se foi sem GenAI."
+  },
+  "Retenção": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 3, Methodology",
+   "trecho": "evaluates participants' skills, testing retention and understanding post-Generative AI intervention",
+   "obs": "Pós-teste chamado de retenção, mas intervalo de tempo não informado."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5-6, Tabela I",
+   "trecho": "gender, age, academic level, A/L stream, A/L district, and preferred programming language",
+   "obs": "Experiência prévia declarada como não analisada (p. 6)."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5-6, Tabela I e IV.D",
+   "trecho": "Gender-wise, both males and females experienced a mid-level gain. District-wise, Galle and Gampaha ... mid-level gain, while Colombo and Kandy showed a low gain",
+   "obs": "N-Gain por subgrupo; sem testes estatísticos, subgrupos pequenos."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Ferramenta genérica ('Generative AI tools'), sem nome nem versão."
+  },
+  "QP2": {
+   "veredito": "PARCIAL",
+   "justificativa": "Nível (graduação) e contexto (OOP) claros; tarefa pedagógica pouco especificada."
+  },
+  "QP3": {
+   "veredito": "PARCIAL",
+   "justificativa": "Benefícios claros; limitações são do estudo, não da abordagem com LLM."
+  },
+  "QP4": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Pré/mid/pós-teste com N-Gain e resultados por subgrupo; sem grupo de controle."
+  },
+  "QP5": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Atividade, papel e restrição de uso não descritos de forma específica."
+  },
+  "QP6": {
+   "veredito": "PARCIAL",
+   "justificativa": "Competência-alvo é proficiência em programação/OOP; nada sobre mudanças de conteúdo ou avaliação."
+  },
+  "QP7": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Dependência não investigada; desempenho sem LLM e retenção ambíguos/incompletos."
+  },
+  "QP8": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Seis fatores demográficos com N-Gain por subgrupo."
+  }
+ }
+}

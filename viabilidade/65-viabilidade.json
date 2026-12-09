@@ -1,0 +1,171 @@
+{
+  "artigo": "65",
+  "arquivo": "65-Uma análise do uso de ferramentas de geração de código por alunos de computação.pdf",
+  "titulo": "Uma análise do uso de ferramentas de geração de código por alunos de computação",
+  "leitura": {
+    "paginas": 9,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 66 (PDF p. 4), Seção 4 Método; p. 65, Seção 3.5",
+      "trecho": "Três desses problemas foram resolvidos com o auxilio do GitHub Copilot e os outros três foram resolvidos sem esse auxilio.",
+      "obs": "Ferramenta: GitHub Copilot; o artigo diz que ele usa como base o Codex."
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 65 (PDF p. 3), Seção 3.5 GitHub Copilot",
+      "trecho": "o GitHub Copilot [7] é uma ferramenta que auxilia desenvolvedores [...] Para isso ele utiliza como base o Codex [2]",
+      "obs": "Só informa que o Copilot se baseia no Codex (no referencial teórico); não informa versão do Copilot/modelo nem data de uso."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 63 (PDF p. 1), Seção 1 Introdução",
+      "trecho": "O objetivo central deste trabalho é avaliar o quanto a ferramenta Copilot consegue ajudar estudantes de programação, em início de curso, a resolver problemas simples.",
+      "obs": "Apoio à resolução de problemas de programação (HumanEval traduzidos, em Java) em experimento controlado."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 69 (PDF p. 7), Seção 6.1 Limitações; p. 67, Seção 4.2",
+      "trecho": "a quantidade de participantes, que foram 20 alunos do terceiro semestre do curso de ciência da computação.",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 67 (PDF p. 5), Seção 4.2 Participantes",
+      "trecho": "Os participantes desse experimento eram alunos do curso de ciência da computação que estavam cursando a disciplina de programação orientada a objetos.",
+      "obs": "Experimento remoto (Google Meet), linguagem Java; não fica claro se foi parte das atividades da disciplina."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 69 (PDF p. 7), Seção 6 Discussão",
+      "trecho": "65% delas estavam corretas para os envios feitos pelos participantes que tiveram auxilio, enquanto que apenas 43% das respostas enviadas pelos participantes que não tiveram",
+      "obs": "Também redução do tempo médio (Tabela 4) e percepção positiva (100% acharam as dicas úteis)."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 69 (PDF p. 7), Seção 5 Resultados (questionário); p. 68, Figura 4",
+      "trecho": "Dois deles relataram que o GitHub Copilot tem dificuldades em sugerir respostas corretas para problemas mais complexos.",
+      "obs": "Limitações da ferramenta vêm de relatos de 6 participantes e da queda de acertos com Copilot no Problema 4; a Seção 6.1 trata das limitações do estudo (amostra, Java, problemas simples)."
+    },
+    "Avaliação de impacto": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 63 (PDF p. 1), Resumo; p. 68-69, Seção 5",
+      "trecho": "para, assim, avaliar o impacto de ferramentas desse tipo no processo de ensino/aprendizado.",
+      "obs": "O artigo diz avaliar impacto no ensino/aprendizagem, mas mede acertos e tempo na tarefa durante o uso da ferramenta (desempenho assistido), não aprendizagem."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 67 (PDF p. 5), Seções 4.2-4.4 e Tabela 1; p. 69, Seção 5",
+      "trecho": "Foi utilizado o teste não paramétrico de Qui Quadrado (X2 = 34,36, df = 1, p < 0,05).",
+      "obs": "Experimento com 2 grupos em desenho cruzado (3 problemas com e 3 sem Copilot), testes unitários, registro de tempo por formulário, questionário de satisfação e qui-quadrado."
+    },
+    "Resultados reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 68 (PDF p. 6), Tabelas 2 e 3; p. 69, Tabela 4",
+      "trecho": "Esperava-se uma constância maior nos números obtidos. Pois, foram 20 participantes que tiveram de responder a seis problemas cada, o que faz um total de 120 soluções",
+      "obs": "Resultados numéricos estão reportados, mas há inconsistência interna: Tabela 2 soma 117 respostas e a distribuição por problema (ex.: 13 com vs 7 sem Copilot) contraria o desenho 10/10; os autores supõem erro no preenchimento do formulário. Texto atribui à Tabela 2 os tempos que estão na Tabela 4."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 68 (PDF p. 6), Seção 5 Resultados; p. 69, Seção 5",
+      "trecho": "É importante ressaltar que os participantes tinham liberdade para fazer alterações nos códigos, até mesmo nos códigos gerados pelo GitHub Copilot caso desejassem.",
+      "obs": "Escrita de código (resolução de problemas); também ajuste do código gerado (5 participantes precisaram ajustar)."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 67 (PDF p. 5), Seção 4.3",
+      "trecho": "destacando sua capacidade de sugerir trechos de código com base no contexto atual ou no prompt informado.",
+      "obs": "Gerador/sugestor de código integrado à IDE."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 67 (PDF p. 5), Seção 4.3 Organização do Experimento",
+      "trecho": "os participantes receberam um treinamento que abordou assuntos relacionado à Inteligência Artificial (IA), Large Language Models (LLMs), além de uma apresentação com orientações sobre instalação e uso",
+      "obs": "Uso proibido em 3 problemas e permitido nos outros 3, com treinamento e demonstração; não explicita se o uso com Copilot era livre ou se havia regras (ex.: só sugestões, proibição de código pronto)."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 70 (PDF p. 8), Seção 7 Considerações Finais",
+      "trecho": "auxiliando alunos a não só obter respostas, mas entender melhor a linguagem de programação por meio da visualização de maneiras variadas de resolver o mesmo problema.",
+      "obs": "Não declara competência-alvo; o foco é resolver problemas simples. A menção a 'entender melhor a linguagem' aparece só como crença na conclusão, sem ser objeto do estudo."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Introdução, Método, Discussão e Considerações Finais menções a mudança no que é ensinado por causa da LLM; nada encontrado."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em todo o texto menções a alteração no método de avaliar estudantes por causa da LLM; não há."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 63 (PDF p. 1), Seção 1 Introdução",
+      "trecho": "é importante avaliar o quanto esses geradores de códigos podem ajudar, ou se na verdade estão prejudicando o seu aprendizado.",
+      "obs": "A preocupação aparece na motivação e nos trabalhos relacionados, mas o estudo não examina dependência, atalhos ou perda de habilidade; tende a 'não investigou', sem que o artigo o declare."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 68 (PDF p. 6), Tabelas 2 e 3",
+      "trecho": "Sem Copilot 57 25 25 7",
+      "obs": "Cada aluno resolveu 3 problemas sem Copilot na mesma sessão (condição intra-sujeito), não uma avaliação final sem ferramenta."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 68 (PDF p. 6), Seção 4.4",
+      "trecho": "O experimento teve uma duração total de quatro horas, com início às 08:00 horas e finalização às 12:00 horas.",
+      "obs": "Valor negativo: sessão única de 4 horas, sem pós-teste tardio ou follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 67 (PDF p. 5), Seção 4.2 Participantes",
+      "trecho": "a maioria possui entre 19 e 25 anos, dos quais apenas dois deles eram do sexo feminino e o restante era do sexo masculino.",
+      "obs": "Idade, gênero e experiência (1 a 3 anos) só descrevem a amostra; não são usados como variáveis de análise."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Resultados, Tabelas 2-4 e Discussão análise por idade, gênero ou experiência; não há. A única análise individual cruza percepção de qualidade com acertos, não característica prévia."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "O item-chave (GitHub Copilot) está claro; a versão é complementar e está incompleta (só 'baseado no Codex')."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (resolver problemas de programação com apoio do Copilot) e nível (graduação, 3º semestre, POO) estão explícitos."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios (mais acertos, menos tempo, percepção positiva) e limitações da ferramenta (problemas complexos, sugestões erradas) são reportados."
+    },
+    "QP4": {
+      "veredito": "PARCIAL",
+      "justificativa": "Método está claro, mas o que se chama de impacto no aprendizado é desempenho assistido na tarefa e os dados têm inconsistências internas reconhecidas pelos autores."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Atividade (escrever/ajustar código) e papel (gerador de código) estão claros; o grau de restrição dentro da condição com Copilot não é explicitado."
+    },
+    "QP6": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Não há competência-alvo declarada nem mudanças de conteúdo ou avaliação."
+    },
+    "QP7": {
+      "veredito": "PARCIAL",
+      "justificativa": "Há desempenho sem Copilot (condição do experimento) e ausência de retenção é clara, mas dependência não é investigada, só citada na motivação."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Características dos alunos só descrevem a amostra; nenhum fator é analisado como moderador."
+    }
+  }
+}

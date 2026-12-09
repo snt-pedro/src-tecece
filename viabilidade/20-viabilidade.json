@@ -1,0 +1,172 @@
+{
+ "artigo": "20",
+ "arquivo": "20-Comparing the Impact of Individual- and Team-Based ChatGPT Collaborationon High School Students' Cognitive Competencies in Programming Education.pdf",
+ "titulo": "Comparing the Impact of Individual- and Team-Based ChatGPT Collaboration on High School Students' Cognitive Competencies in Programming Education",
+ "leitura": {
+  "paginas": 16,
+  "tabelas_ou_figuras_ilegiveis": [],
+  "obs": "Inconsistência: Figura 1 rotula o questionário da semana 6 como 'pre-questionnaire' (deve ser pós)."
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 7, Seção 4.2.3",
+   "trecho": "the students favoured ChatGPT",
+   "obs": "Escolheram entre ChatGPT, Gemini, Claude, Deepseek; preferiram ChatGPT."
+  },
+  "Versão ou variante": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 7, Seção 4.2.3",
+   "trecho": "OpenAI's ChatGPT",
+   "obs": "Busquei 'GPT-', 'version', '3.5', '4' em Métodos e Resultados; só 'ChatGPT' sem versão."
+  },
+  "Tarefa pedagógica": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5-6, Seção 4.1 e Tabela 2",
+   "trecho": "the students carried out their proposed plan",
+   "obs": "Projeto guiado de desenvolvimento de site com modelo ChatGPT-CIDI; ChatGPT apoia planejamento, avaliação de planos, trechos de código e depuração."
+  },
+  "Nível de ensino": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5, Seção 4.2.1",
+   "trecho": "Sixty-one 12th grade students, drawn from two classes of an all-girls High School in Benghazi, Libya",
+   "obs": "Ensino Médio."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5-7, Seções 4.1 e 4.2.3",
+   "trecho": "a unit on the topic of web development",
+   "obs": "Curso de programação do ensino médio, 3 semanas, 5 sessões de 60 min (40 min convencional + 20 min com ChatGPT)."
+  },
+  "Benefícios reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 9, Seção 5.3 e Tabela 6",
+   "trecho": "the students in Group One ... significantly outperformed their peers in Group Two",
+   "obs": "Ganho em pensamento crítico no grupo individual (Tabela 7 pré/pós significativo)."
+  },
+  "Limitações reportadas": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 11, Seção 8",
+   "trecho": "The sample was small and drawn from a single school in one country.",
+   "obs": "Também: curto prazo, apenas questionários autorrelatados; Discussão (p. 10) cita que chatbots podem impedir colaboração autêntica."
+  },
+  "Avaliação de impacto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4-5, Seção 3 e Figura 1",
+   "trecho": "quasi-experimental research was performed to compare the proposed ChatGPT-CIDI approach in different collaborative programming modes",
+   "obs": "Sim, mas compara dois modos de colaboração com ChatGPT, sem grupo sem ChatGPT."
+  },
+  "Método de avaliação": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5, 7, Seções 4.2.2 e 5.2; Figura 1",
+   "trecho": "the measuring tools used were four questionnaires to assess students' 4C skills",
+   "obs": "Questionários Likert de 5 pontos pré/pós; ANCOVA e teste t pareado."
+  },
+  "Resultados reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8-10, Tabelas 4-11",
+   "trecho": "no significant difference between the two Groups (F = 1.59, p > 0.05)",
+   "obs": "Resultados com N, médias, DP, F e t para as quatro competências; apenas pensamento crítico significativo (F=4.63, p<0.05)."
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 6, Tabela 2",
+   "trecho": "Break the project down into smaller components, design each component's layout, write the code",
+   "obs": "Esclarecer o problema, idear, desenvolver (planejar, codificar, depurar) e implementar."
+  },
+  "Papel da LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 6, Tabela 2",
+   "trecho": "Assist students by providing code segments, explaining programming concepts, or debugging errors.",
+   "obs": "Papel de apoio/par/feedback e questionador; descrito por estágio."
+  },
+  "Grau de restrição": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 5-7, Seção 4.1, Tabela 2, Seção 4.2.3",
+   "trecho": "the CIDI approach was embedded into ChatGPT",
+   "obs": "O uso é estruturado pelo modelo CIDI, mas não há detalhe de prompts/restrições (ex.: proibição de código pronto); obs sobre nível de liberdade não explícita."
+  },
+  "Competência-alvo": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1, Resumo; p. 2, Introdução",
+   "trecho": "critical thinking, complex problem-solving, creativity, and communication skills—commonly known as the '4Cs'",
+   "obs": ""
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "Texto completo",
+   "trecho": "",
+   "obs": "Busquei 'content', 'curriculum', 'no longer taught' nos Métodos, Discussão e Implicações; não há menção a mudança de conteúdo causada pela LLM."
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "Texto completo",
+   "trecho": "",
+   "obs": "Busquei mudanças no método de avaliar estudantes nas Implicações e Limitações; só sugestão de testes objetivos futuros, sem mudança declarada."
+  },
+  "Dependência investigada": {
+   "estado": "AUSENTE",
+   "localizacao": "Texto completo",
+   "trecho": "",
+   "obs": "Busquei 'overreliance', 'dependence', 'shortcut', 'skill loss' em Métodos, Resultados, Discussão e Limitações; não examinado. Apenas especulação sobre chatbots limitando comunicação."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "AUSENTE",
+   "localizacao": "Seções 4.2.2, 5 e 8",
+   "trecho": "",
+   "obs": "Ambos os grupos usam ChatGPT; medidas são questionários autorrelatados; não há prova sem ferramenta nem controle sem LLM, nem declaração explícita disso."
+  },
+  "Retenção": {
+   "estado": "AUSENTE",
+   "localizacao": "Figura 1, Seção 4.2.3",
+   "trecho": "",
+   "obs": "Só pós-questionário na semana 6, logo após a intervenção; não há follow-up."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 8-10, Seção 5.2 e Discussão",
+   "trecho": "using the pre-questionnaire score as the covariate",
+   "obs": "Pré-teste usado só como covariável; gênero (turmas só de meninas) e experiência discutidos, mas não analisados como fatores."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "AUSENTE",
+   "localizacao": "Seções 5 e 6",
+   "trecho": "",
+   "obs": "Busquei análises por gênero, proficiência ou experiência nos Resultados; nenhuma reportada (diferença entre grupos é de modo de colaboração, não de característica prévia)."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "PARCIAL",
+   "justificativa": "ChatGPT claramente identificado, mas sem versão."
+  },
+  "QP2": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Tarefa (projeto web guiado por CIDI), nível (12º ano, Ensino Médio) e contexto claros."
+  },
+  "QP3": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Benefícios (pensamento crítico no grupo individual) e limitações (seção 8) reportados."
+  },
+  "QP4": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Avaliação de impacto feita, com método (questionários pré/pós, ANCOVA, t pareado) e resultados completos; mas sem grupo sem ChatGPT."
+  },
+  "QP5": {
+   "veredito": "PARCIAL",
+   "justificativa": "Atividades e papel descritos na Tabela 2; grau de restrição do uso de ChatGPT ambíguo."
+  },
+  "QP6": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Competências-alvo (4Cs) claras; mudanças de conteúdo/avaliação não mencionadas (complementares)."
+  },
+  "QP7": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Não examina dependência, não mede desempenho sem LLM nem retenção."
+  },
+  "QP8": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Nenhum fator prévio analisado como moderador; apenas pré-teste como covariável."
+  }
+ }
+}

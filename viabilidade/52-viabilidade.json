@@ -1,0 +1,150 @@
+{
+  "artigo": "52",
+  "arquivo": "52-Learning by teaching with ChatGPT The effect of teachable ChatGPT agent on programming education.pdf",
+  "titulo": "Learning by teaching with ChatGPT: The effect of teachable ChatGPT agent on programming education",
+  "leitura": {
+    "paginas": 22,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Nenhuma página ilegível. Observação: o Appendix citado no texto (prompt usado no ChatGPT e logs das conversas) não está no PDF; consta como 'Supporting Information' online (p. 184).",
+      "Tabela 3 (p. 175) tem rótulo duplicado: a terceira dimensão aparece como 'Clearness' em vez de 'Readability'; os marcadores de significância da tabela (***) também divergem do texto (p < 0.01)."
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 170, Method – Learning materials and intervention design",
+      "trecho": "we used the better version of ChatGPT, that is, gpt-4, for our experiment",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 170, Method – Learning materials and intervention design",
+      "trecho": "we used the better version of ChatGPT, that is, gpt-4",
+      "obs": "Informa 'gpt-4', sem snapshot/data específica; o artigo acrescenta que usou 'the original ChatGPT without other augmented techniques'."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 169–170, Method – Learning materials and intervention design",
+      "trecho": "participants in the EG learned to solve the 'N Queens' puzzle with a teachable agent we designed",
+      "obs": "Aprendizagem por ensino (learning by teaching): o aluno ensina o ChatGPT configurado como aluno virtual."
+    },
+    "Nível de ensino": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 169, Method – Participants",
+      "trecho": "we specifically recruited students from the Department of Computer Science and Technology in the university ... between the ages of 18 and 27",
+      "obs": "Claramente Educação Superior, mas não diz se são estudantes de graduação ou de pós-graduação (faixa 18–27 anos admite ambos)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 169, Method – Learning materials and intervention design",
+      "trecho": "the 'N queens' puzzle of AI algorithm learning, which includes algorithm knowledge learning and C++ programming learning",
+      "obs": "Experimento online fora de disciplina regular (julho–agosto de 2024), sobre backtracking/recursão em C++."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 163, Abstract; p. 174–176, Results",
+      "trecho": "Findings indicate that teaching ChatGPT improved students' knowledge gains and programming abilities, particularly in writing readable and logically sound code",
+      "obs": "Também ganhos em autoeficácia e estratégias cognitivas (SRL)."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 177, Discussion; p. 179, Implications; p. 180, Conclusions",
+      "trecho": "teaching ChatGPT did not significantly help students develop error-correction skills",
+      "obs": "Também: erros do ChatGPT aleatórios e pouco representativos (p. 177), inconsistência das saídas e dificuldade de novatos avaliarem as respostas (p. 179), além das limitações do estudo (p. 180)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 168, RQ1–RQ3; p. 171–174, Procedure and Measurements",
+      "trecho": "RQ1: What impact does the Teachable ChatGPT Agent have on learners' knowledge gains?",
+      "obs": "Sim: avaliação de conhecimento, habilidade de programação (pseudocódigo) e SRL."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 169 Participants; p. 171–174 Procedure/Measurements; Figura 3",
+      "trecho": "all the students were required to finish a pretest online questionnaire, including a knowledge test and an SRL test",
+      "obs": "Quase-experimento pré/pós com GE (N=20) e GC (N=21), alocação não randomizada por mês de inscrição; teste de conhecimento (15 questões), teste de pseudocódigo com rubrica e MSLQ adaptado; análise por ANCOVA."
+    },
+    "Resultados reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 174–176, Results; Tabelas 2, 3 e 4",
+      "trecho": "scored significantly higher in code clearness and readability compared with the CG ... (F=7.39, p<0.01, η2 =0.37)",
+      "obs": "Resultados de conhecimento (Tabela 2) e SRL (Tabela 4) são claros. Na Tabela 3 a linha de legibilidade está rotulada como 'Clearness' (duplicada), o texto cita um só F para clareza e legibilidade e a significância diverge (texto p<0.01; tabela ***p<0.001)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 169, Method – Learning materials and intervention design",
+      "trecho": "Explain the backtracking algorithm's working principles; Guide ChatGPT in implementing checking functions; Teach how to construct the recursive structure",
+      "obs": "O aluno explica, decompõe e orienta; quem escreve o código é o ChatGPT, e o aluno valida a solução no juiz online."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 170, Method – Learning materials and intervention design",
+      "trecho": "To better design ChatGPT to act as a real student seeking help from teachers (participants), we adopted the theoretical help-seeking process model",
+      "obs": "Agente ensinável (aluno virtual) que também gera o código a partir das instruções."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 170 Method; p. 172 Procedure",
+      "trecho": "participants were required to share their screens via online meeting software, with one of the authors supervising to ensure they followed the video instructions",
+      "obs": "Uso guiado: ChatGPT configurado por prompt como aluno que pede ajuda (prompt no Appendix, ausente do PDF); tarefa limitada a 1 h; proibido buscar soluções online."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 165, Introduction; p. 168, RQs",
+      "trecho": "examined learners' knowledge gains, programming skills and self-regulated learning (SRL) abilities",
+      "obs": ""
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Method, Discussion, Implications e Conclusions alguma mudança no conteúdo ensinado por causa da LLM; o conteúdo (N-queens/backtracking) é o mesmo nos dois grupos e não há declaração de mudança curricular."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Method/Measurements e Implications alguma alteração na forma de avaliar alunos por causa da LLM; os instrumentos são de pesquisa (pré/pós) e o juiz online vale para ambos os grupos. Nenhuma mudança declarada."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "'over-reliance' só aparece em Implications (p. 179) como preocupação geral, citando literatura; não há objetivo nem análise de dependência ou perda de habilidade no estudo."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 172, Procedure and data collection; Figura 3",
+      "trecho": "Finally, all the participants were required to finish a posttest with a knowledge test and an SRL test.",
+      "obs": "O pós-teste (conhecimento e pseudocódigo) é separado da intervenção e o GC nunca usou LLM, mas o artigo não afirma explicitamente que o GE fez o pós-teste sem acesso ao ChatGPT. O texto cita só 'knowledge test and an SRL test', enquanto a Figura 3 inclui o teste de pseudocódigo."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 180, Conclusions – limitations",
+      "trecho": "the study primarily focused on short-term learning outcomes without considering the long-term retention of knowledge and skills",
+      "obs": "Valor negativo: não houve medida de retenção."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 180, Conclusions – limitations",
+      "trecho": "the study did not differentiate between various student demographics, such as age, educational background and gender",
+      "obs": "Valor negativo. O pré-teste só entra como covariável na ANCOVA (controle), não como moderador."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 180, Conclusions – limitations",
+      "trecho": "Future studies should consider these variables to better understand the differential impacts of AI TAs across diverse learner groups",
+      "obs": "Valor negativo: nenhum efeito diferencial analisado."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "Informa ChatGPT na versão gpt-4."},
+    "QP2": {"veredito": "PARCIAL", "justificativa": "Tarefa (learning by teaching com agente ensinável) é clara, mas o nível de ensino não distingue graduação de pós-graduação."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios e limitações são reportados de forma explícita em Results, Discussion e Implications."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Avaliação de impacto e método são claros; os resultados de programação têm inconsistências entre a Tabela 3 e o texto."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades do aluno, papel do ChatGPT como aluno virtual e o uso guiado/supervisionado estão descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competências-alvo (conhecimento, programação, SRL) são explícitas; não há mudanças de conteúdo ou de avaliação declaradas (itens complementares)."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência não foi investigada nem declarada como não investigada, e não está explícito que o pós-teste do GE foi feito sem a LLM."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "O artigo declara nas limitações que não analisou fatores do estudante nem efeitos diferenciais (resposta negativa)."}
+  }
+}

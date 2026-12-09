@@ -1,0 +1,147 @@
+{
+  "artigo": "32",
+  "arquivo": "32-Evaluating ChatGPT-driven Automated Test Generation for Personalized Programming Education.pdf",
+  "titulo": "Evaluating ChatGPT-driven Automated Test Generation for Personalized Programming Education",
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 194 (1), Resumo e Seção I",
+      "trecho": "This paper covers the integration of ChatGPT into existing eLearning platforms toward supporting Java programming education.",
+      "obs": "Acesso via OpenAI API (p. 196, Seção IV)."
+    },
+    "Versão ou variante": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 196 (3), Seção IV, trecho de código",
+      "trecho": "The following is a Python code snippet to demonstrate how one might use the OpenAI API ... engine=\"text-davinci-004\"",
+      "obs": "O único modelo nomeado aparece num código apresentado como ilustração ('how one might use'); o texto chama a ferramenta só de 'ChatGPT'. Não fica claro se foi o modelo de fato usado no sistema avaliado."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 194 (1), Resumo",
+      "trecho": "our software enables instructors to generate individual module assessments tailored to a student's profile with unprecedented ease.",
+      "obs": "Geração automática de testes/avaliações (múltipla escolha, V/F, problemas de código) para instrutores."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 197 (4), Seção V",
+      "trecho": "three instructors teaching Java programming courses, and seventy postgraduate students studying them.",
+      "obs": "Educação Superior – pós-graduação. Atenção: o número de estudantes é inconsistente (70 na p. 197, '140 postgraduate students' na avaliação de desempenho; 20 instrutores entrevistados de 'universities and coding boot camps' na p. 195, mas 3 instrutores na avaliação)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 197 (4), Seção V",
+      "trecho": "Evaluation of the e-learning system integrating ChatGPT has considered feedback from three instructors teaching Java programming courses",
+      "obs": "Cursos de programação Java em plataforma de eLearning."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 197 (4), Tabela I e texto; p. 198 (5), Tabela III",
+      "trecho": "90% agreeing that it was user-friendly. This high satisfaction rate was complemented by the significant time savings that were reported by 85% of instructors",
+      "obs": "Também: notas médias maiores (85% vs 70%) e menor tempo de prova."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 197 (4), Tabela I e texto; p. 198 (5), Seção VI",
+      "trecho": "60% of instructors reported that the generated questions sometimes were inaccurate ... 70% would like more support for complicated question types",
+      "obs": "Limitações da ferramenta; o artigo não tem seção de limitações do estudo."
+    },
+    "Avaliação de impacto": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 197 (4), Seção V",
+      "trecho": "Further proof of the positive effect of ChatGPT-generated tests on learning was given by student feedback.",
+      "obs": "O artigo afirma efeito sobre a aprendizagem, mas o que mede são notas em provas diferentes (geradas por ChatGPT vs manuais) e percepção. Não há pré-teste; não fica claro se é impacto na aprendizagem ou diferença de dificuldade entre os instrumentos."
+    },
+    "Método de avaliação": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 197-198 (4-5), Seção V",
+      "trecho": "70 students did their tests on the ChatGPT-created category and, 70 students did tests in the manually created category.",
+      "obs": "Descreve dois grupos e as métricas (média, desvio-padrão, tempo), mas não informa como os grupos foram formados, se as provas cobriam o mesmo conteúdo, nem teste estatístico. Total de 140 contradiz os 'seventy postgraduate students' citados antes."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 198 (5), Tabela III",
+      "trecho": "It scored an average of 85% for ChatGPT tests, outperforming the 70% scored on manually curated tests.",
+      "obs": "Médias, desvios (10 vs 15 pontos) e tempo (40 vs 50 min) reportados; sem significância estatística."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 195 (2), Seção III; p. 196 (3), Seção IV",
+      "trecho": "a clean intuitive interface for the student to take tests and get feedback.",
+      "obs": "A LLM é usada pelo instrutor para gerar provas; o aluno apenas responde aos testes, sem interagir com a LLM. A mediação de atividades do processo de programar é indireta (avaliação), o que admite mais de uma leitura."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 196 (3), Seção IV",
+      "trecho": "ChatGPT has to be plugged into the eLearning portal. This will give support to the instructor, via a systemic process, in generating tests.",
+      "obs": "Gerador de questões/avaliações para o instrutor."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 196 (3), Seção IV",
+      "trecho": "an instructor is allowed to review and fine-tune them through an intuitive interface.",
+      "obs": "Há controle do instrutor (parâmetros de tópico, dificuldade, tipo e revisão das questões), mas o artigo não diz explicitamente se os alunos tinham ou não acesso a LLM; isso só se infere da arquitetura."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 197 (4), Seção V; p. 198 (5), Seção VI",
+      "trecho": "the capability of the system to quite accurately determine the understanding of Java programming concepts.",
+      "obs": "Só há referência genérica a conhecimento/compreensão de conceitos de Java; nenhuma competência-alvo é definida."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Introdução, Metodologia, Avaliação e Conclusões menções a mudança no que é ensinado por causa da LLM; o artigo trata só de avaliação."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 196 (3), Seção IV; p. 198 (5), Seção VI",
+      "trecho": "All questions generated are placed in a pool within the database from which tests may be assembled ... allow randomizations of questions and answers",
+      "obs": "A avaliação passa a usar provas personalizadas geradas por ChatGPT, revisadas pelo instrutor e com randomização."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'dependence', 'reliance', 'skill' em todo o texto; não há menção. Os alunos nem usam a LLM diretamente."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 197-198 (4-5), Seção V, Tabela III",
+      "trecho": "Students who took the ChatGPT generated tests performed better than students who took the manually curated tests.",
+      "obs": "Os alunos fazem provas (aparentemente sem acesso à LLM), mas a comparação é entre provas geradas por LLM e manuais, não entre alunos com e sem LLM. O artigo não declara as condições de acesso durante a prova."
+    },
+    "Retenção": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei pós-teste tardio ou follow-up na Seção V; o único período ('one month') refere-se ao teste de carga do sistema, não aos alunos."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei proficiência, experiência, gênero, idade nos Métodos e Tabelas II-III; o artigo fala em 'student's profile' para personalização, mas não analisa nenhum fator do estudante."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Nenhuma análise por subgrupo de estudantes nas Tabelas II-III ou no texto da Seção V."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "ChatGPT é claramente identificado; a versão só aparece num código ilustrativo ('text-davinci-004'), o que é ambíguo, mas não é item-chave."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (geração automática de testes) e nível (pós-graduação, cursos de Java) estão explícitos, apesar da inconsistência no número de participantes."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios (facilidade de uso, economia de tempo, notas) e limitações (imprecisões, pouco suporte a questões complexas) são reportados com números."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Há resultados numéricos (Tabela III), mas se trata de impacto na aprendizagem é ambíguo e o método não descreve a formação dos grupos; número de alunos contraditório."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Papel da LLM (geradora de testes para o instrutor) é claro; atividade do aprendiz e grau de restrição são só inferíveis."},
+    "QP6": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Competência-alvo é genérica ('understanding of Java programming concepts'); só a mudança de avaliação é declarada, e ela é complementar."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência não é investigada e a comparação é entre tipos de prova, não entre uso e não uso da LLM; sem retenção."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Nenhum fator prévio do estudante é analisado."}
+  }
+}

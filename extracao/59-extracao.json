@@ -1,0 +1,228 @@
+{
+  "artigo": "59",
+  "arquivo": "59-Programming education with ChatGPT outcomes for beginners and intermediate students.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Programming education with ChatGPT: outcomes for beginners and intermediate students",
+      "estado": "OK",
+      "evidencia": "p. 1 (19511), título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Suh, J.; Lee, K.; Lee, J.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Jihae Suh · Kyuhan Lee · Jaehwan Lee\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Received: 13 May 2024 / Accepted: 18 March 2025 / Published online: 10 April 2025\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "Education and Information Technologies (Springer), v. 30, p. 19511–19536",
+      "estado": "OK",
+      "evidencia": "p. 1, cabeçalho: \"Education and Information Technologies (2025) 30:19511–19536\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "experimento",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.1: \"This research is based on an experimental cross-sectional design\"; \"The 80 participants were individually randomized into two groups\"",
+      "obs": "Grupos com ChatGPT permitido × proibido com atribuição aleatória em cada curso; complementado por avaliação de especialistas e survey de percepção (só com o grupo que usou ChatGPT). A comparação iniciantes × intermediários não é randomizada (dois cursos distintos)."
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 2.2: \"ChatGPT is much more popular with over 180.5 million users by the end of 2023, so ChatGPT was used in the study\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Só aparece 'ChatGPT'; busquei em Métodos (Seção 3), Resultados e apêndice; nenhuma versão/modelo informado."
+    },
+    "Tarefa pedagógica": {
+      "valor": "Apoio de uso livre às tarefas de casa de programação (tarefas específicas não informadas)",
+      "estado": "OK",
+      "evidencia": "p. 8, Seção 3.2.2: \"either by asking it questions in natural language or by writing code hastily and then using ChatGPT to identify and fix bugs\"; p. 26: \"intermediate level students preferred examples and applications, and debugging and feedback\"",
+      "obs": "O estudo não define uma tarefa pedagógica específica para a LLM: o grupo experimental apenas podia usar ChatGPT nas tarefas de casa. Os autores admitem que não analisaram como os alunos usaram (p. 31). Tarefas listadas a partir das descrições de uso possível e das respostas do survey.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "apoio à resolução de tarefas de programação (assistente de uso livre); explicação de código; apoio à depuração e feedback; respostas a perguntas sobre programação"
+      }
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação; Educação Superior – pós-graduação",
+      "estado": "OK",
+      "evidencia": "p. 5: \"Introductory Programming and Practice is designed for first-year students\"; p. 6: \"Understanding Machine Learning and Deep Learning is designed for graduate students in Electrical Information or Computer Engineering departments\"",
+      "obs": "Termos originais: 'four-year university', 'first-year students' (iniciantes → graduação, claro) e 'graduate students' (intermediários). Na Seção 5.3 os autores falam em 'university students, categorized as either beginner or intermediate'; não fica claro se o curso intermediário é de pós-graduação ou de graduação avançada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mapeamento do nível de ensino",
+        "regra": "Mapeamento pela série/idade (LDB); “university” → graduação; sem série nem idade: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Educação Superior – graduação; Educação Superior – pós-graduação"
+      }
+    },
+    "Disciplina ou contexto": {
+      "valor": "Duas disciplinas de Python numa universidade da Coreia do Sul, semestre de outono de 2023 (4 set.–16 dez.; 15 semanas): (1) Introductory Programming and Practice (iniciantes, CS1); N=80 (40 com ChatGPT, 40 sem); (2) Understanding Machine Learning and Deep Learning (intermediários); N=60 (30 com ChatGPT, 30 sem); 4 tarefas de casa, prova intermediária e final",
+      "estado": "OK",
+      "evidencia": "p. 5: \"conducted at a four-year university in South Korea during the fall semester of 2023, from September 4 to December 16\"; p. 6: \"out of over 60 enrolled students, thirty randomly selected students were allowed to use ChatGPT\"; Tabela 3: n=40/40/30/30",
+      "obs": "Para o curso intermediário o texto diz 'over 60 enrolled students' e só 30 foram sorteados para usar ChatGPT; a nota da Tabela 3 informa n=30 no grupo proibido, totalizando 60 analisados.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Contexto incompleto (duração, N por fase) ou com números divergentes",
+        "regra": "Partes ausentes ficam como NÃO INFORMADO no próprio valor; divergências do artigo ficam em obs.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "Duas disciplinas de Python numa universidade da Coreia do Sul, semestre de outono de 2023 (4 set.–16 dez.; 15 semanas): (1) Introductory Programming and Practice (iniciantes, CS1); N=80 (40 com ChatGPT, 40 sem); (2) Understanding Machine Learning and Deep Learning (intermediários); N=60 (30 com ChatGPT, 30 sem); 4 tarefas de casa, prova intermediária e final"
+      }
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] iniciantes com ChatGPT usaram nomes de variáveis mais adequados, típicos de desenvolvedores (avaliação de especialistas); [medido] intermediários com ChatGPT tiveram, nas provas, código com legibilidade e criatividade ligeiramente maiores (avaliação de especialistas, sem teste estatístico); [medido] tarefas de casa dos intermediários com ChatGPT avaliadas como praticamente impecáveis; [percebido] ambos os grupos concordaram com vantagens do ChatGPT (médias < 3,0) — iniciantes: custo, facilidade de uso, economia de tempo, resposta rápida e confiança; intermediários: precisão, exemplos e aplicações, depuração e feedback, soluções alternativas",
+      "estado": "OK",
+      "evidencia": "p. 13: \"students who used ChatGPT set up their variables in a way like lcm_num_1\"; p. 15: \"Exams from the group that used ChatGPT showed slightly higher readability and creativity in their code\"; p. 18: \"Both beginner and intermediate level students generally agreed on the positive aspects of ChatGPT (M < 3.0)\"",
+      "obs": "Os autores concluem que o ChatGPT parece ajudar intermediários, mas as diferenças nas provas dos intermediários não foram estatisticamente significativas (Tabela 3)."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] pode produzir respostas incorretas/alucinações e fazer suposições sobre o que o usuário quer; [LLM] oferece soluções além do conteúdo ensinado em aula; [estudantes] iniciantes com ChatGPT tiveram desempenho pior nas provas supervisionadas; [estudantes] iniciantes incluíram nas tarefas conteúdos não ensinados, sugerindo que o ChatGPT não melhorou suas habilidades; [estudantes] iniciantes podem aceitar passivamente as saídas da IA, prejudicando aprendizagem profunda; [estudantes] iniciantes percebem mais efeitos negativos (passividade, falta de proficiência real, menor autonomia, impacto na carreira); [estudantes] super-implementação no código dos intermediários; [estudo] restrito a Python; [estudo] não considerou diferenças culturais, de sistemas educacionais e características individuais; [estudo] supôs que todos os alunos usariam o ChatGPT sem resistência; [estudo] amostra pequena (40 iniciantes e 30 intermediários no survey); [estudo] não analisou como os alunos usaram o ChatGPT (prompts)",
+      "estado": "OK",
+      "evidencia": "p. 5: \"provide answers that seem credible but are actually incorrect or meaningless\"; p. 19: \"suggesting that ChatGPT did not contribute significantly to improving their programming skills\"; p. 21, Seção 5.3: \"this study did not address how students used ChatGPT\"; \"small sample size of forty beginner and thirty intermediate users\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim",
+      "estado": "OK",
+      "evidencia": "p. 10, Seção 4.1: \"Learning outcomes were measured in two ways: assignments and exams\"",
+      "obs": "Também houve avaliação qualitativa por especialistas e survey de percepção."
+    },
+    "Método de avaliação": {
+      "valor": "Grupo experimental (ChatGPT permitido) × controle (ChatGPT proibido), com atribuição aleatória, em cada nível; notas de 4 tarefas de casa (agrupadas 1&2 e 3&4) e de provas intermediária e final supervisionadas, sem ChatGPT e com monitoramento de teclas; testes t e d de Cohen; avaliação de especialistas (3 professores) com rubrica de precisão, legibilidade, qualidade, criatividade e reflexão; survey de percepção (Likert 5 pontos) só com o grupo que usou ChatGPT",
+      "estado": "OK",
+      "evidencia": "p. 8, Seção 3.2.2: \"It is forbidden to use ChatGPT during the exams. Before the exam, a monitoring program was installed to record students' keystrokes\"; p. 10: \"Three professors ... reviewed assignments and exams ... based on the criteria in Table 2\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "Iniciantes: negativo nas provas — intermediária 5,950 (DP 3,457) com ChatGPT × 8,333 (DP 2,916) sem; t=−3,333; p=0,001; d=0,745; final 5,610 (DP 2,399) × 6,660 (DP 2,220); t=−2,030; p=0,046; d=0,454; sem diferença nas tarefas (1&2: 9,575 × 9,588, p=0,735; 3&4: 9,700 × 9,588, p=0,492). Intermediários: sem diferença significativa em tarefas e provas (intermediária 7,950 × 8,333, p=0,436; final 7,942 × 8,708, p=0,078). Escala de 10 pontos. Direção geral: misto (negativo para iniciantes; sem diferença para intermediários, embora os autores interpretem o ChatGPT como útil para intermediários com base na avaliação de especialistas)",
+      "estado": "OK",
+      "evidencia": "Tabela 3, p. 12; p. 10: \"The t-test results showed a significant difference in performance on the midterm exam ... in a group of beginner level students (t =− 3.333, p < 0.01)\"; p. 19: \"for intermediate learners, ChatGPT seems to be helpful ... but it does not appear to be as beneficial for beginners\"",
+      "obs": "Ambíguo porque a conclusão dos autores (ChatGPT útil para intermediários) não é sustentada por diferença estatística nas notas dos intermediários; apoia-se na avaliação qualitativa dos especialistas. Tabela 3 imprime p=0,735 para t=−0,050 nas tarefas 1&2 dos iniciantes, copiado como está.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Iniciantes: negativo nas provas — intermediária 5,950 (DP 3,457) com ChatGPT × 8,333 (DP 2,916) sem; t=−3,333; p=0,001; d=0,745; final 5,610 (DP 2,399) × 6,660 (DP 2,220); t=−2,030; p=0,046; d=0,454; sem diferença nas tarefas (1&2: 9,575 × 9,588, p=0,735; 3&4: 9,700 × 9,588, p=0,492). Intermediários: sem diferença significativa em tarefas e provas (intermediária 7,950 × 8,333, p=0,436; final 7,942 × 8,708, p=0,078). Escala de 10 pontos. Direção geral: misto (negativo para iniciantes; sem diferença para intermediários, embora os autores interpretem o ChatGPT como útil para intermediários com base na avaliação de especialistas)"
+      }
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Uso livre nas tarefas de casa; o estudo não registrou como os alunos usaram a ferramenta (p. 31). Atividades inferidas das descrições dos autores e das opções do survey.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "escrita de código; depuração; explicação/compreensão de código; compreensão do problema"
+      }
+    },
+    "Papel da LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O desenho não atribui papel específico; a menção a 'real-time tutor' está na revisão de literatura, não no desenho.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "assistente de programação de uso geral (responde perguntas, gera e corrige código, explica)"
+      }
+    },
+    "Grau de restrição": {
+      "valor": "livre",
+      "estado": "OK",
+      "evidencia": "p. 5: \"40 students were allowed to use ChatGPT and the other group was not allowed to use ChatGPT\"; p. 21: \"this study did not address how students used ChatGPT\"",
+      "obs": "Nenhuma orientação ou configuração do ChatGPT é descrita; o grupo experimental podia usá-lo nas tarefas de casa. Ao aluno restava resolver as tarefas (com ou sem delegar ao ChatGPT) e fazer as provas sozinho, sem ChatGPT. Os autores sugerem como trabalho futuro instruções de uso/prompts."
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "A avaliação mede desempenho geral em programação (notas) e, na avaliação de especialistas, precisão, legibilidade, qualidade, criatividade e reflexão do código.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação (habilidades de programação em Python)"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "[recomendada] ensinar sintaxe e lógica básicas antes de permitir o uso de IA; desenvolver letramento em IA (avaliar criticamente conteúdo gerado, reconhecer imprecisões); oferecer andaimes com prompts que incentivem a análise crítica das saídas",
+      "estado": "OK",
+      "evidencia": "p. 20–21, Seção 5.2: \"this might include teaching basic syntax and logic before allowing students to use AI for programming assistance. And developing students'AI literacy is critical as well\"",
+      "obs": "Apenas recomendações; nenhuma mudança de conteúdo foi efetivada no estudo (os cursos seguiram a programação da Tabela 1)."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Ambíguo porque o controle das provas é apresentado como instrumento de medida da pesquisa, e não explicitamente como mudança do método de avaliação da disciplina motivada pela LLM. Não há recomendação explícita de mudança de avaliação.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[efetivada] provas presenciais supervisionadas sem ChatGPT, com programa de monitoramento de teclas (copiar/colar, prompts), usadas como medida mais confiável que as tarefas de casa"
+      }
+    },
+    "Dependência investigada": {
+      "valor": "Sim [analisada] — provas sem ChatGPT desenhadas para revelar dependência e itens de survey sobre efeitos negativos",
+      "estado": "OK",
+      "evidencia": "p. 8: \"If the group using ChatGPT relied on it to do their assignments ... they would have found the exams extremely challenging\"; Apêndice D02: \"ChatGPT causes lack of a real programming proficiency\"",
+      "obs": "Investigada indiretamente: (1) comparação de notas em provas supervisionadas sem ChatGPT — iniciantes com ChatGPT foram pior, sem diferença nas tarefas, sugerindo que 'do not improve their programming skills well, but they do become more proficient at problem solving with ChatGPT' (p. 10); (2) survey de percepção (D01 abordagem relaxada, D02 falta de proficiência real, D03 habilidades analíticas, D05 autonomia, D10 passividade): iniciantes concordaram mais com os efeitos negativos que intermediários (p<0,05 em todos menos D10). Não há medida direta de comportamento de dependência.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Sim — provas sem ChatGPT desenhadas para revelar dependência e itens de survey sobre efeitos negativos",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — provas intermediária e final supervisionadas, sem ChatGPT e com monitoramento de teclas; iniciantes que usaram ChatGPT tiveram notas significativamente menores (intermediária 5,950 × 8,333, p=0,001; final 5,610 × 6,660, p=0,046); intermediários sem diferença significativa (p=0,436 e p=0,078)",
+      "estado": "OK",
+      "evidencia": "p. 8: \"It is forbidden to use ChatGPT during the exams\"; Tabela 3, p. 12",
+      "obs": ""
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "Tabela 1, p. 6: provas nas semanas 8 e 15; Seção 3",
+      "obs": "As provas ocorreram durante o semestre da intervenção (semanas 8 e 15); não há pós-teste tardio nem acompanhamento posterior."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "proficiência/experiência prévia em programação (iniciantes × intermediários)",
+      "estado": "OK",
+      "evidencia": "p. 10: \"The scores of each group, based on their prior knowledge level and whether they used ChatGPT or not, are shown in Table 3\"",
+      "obs": "Nível de conhecimento prévio é o fator central (teoria de ativação de conhecimento prévio). Gênero, escolaridade e frequência de uso foram coletados no questionário (Q1–Q3), mas não são usados na análise. Os autores admitem não ter considerado outras características individuais (p. 21)."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "Sim: o efeito do ChatGPT variou com o conhecimento prévio — iniciantes que usaram ChatGPT tiveram desempenho pior nas provas sem ChatGPT e incluíram conteúdo não ensinado nas tarefas; intermediários não tiveram diferença significativa nas notas, mas, segundo os especialistas, mostraram código mais legível e criativo nas provas. Na percepção, intermediários avaliaram mais positivamente cinco vantagens (A06, A07, A08, A09, A12; p<0,05) e iniciantes foram mais negativos em nove das dez desvantagens; iniciantes valorizaram custo, facilidade e rapidez, intermediários precisão, exemplos e depuração",
+      "estado": "OK",
+      "evidencia": "p. 19: \"for intermediate learners, ChatGPT seems to be helpful in improving programming skills, but it does not appear to be as beneficial for beginners\"; p. 18: \"beginner level students have a more negative perception of nine questions, except D10 (p < 0.05)\"",
+      "obs": "A comparação entre níveis não é randomizada (cursos e conteúdos diferentes) e não foi testada estatisticamente como interação."
+    }
+  },
+  "leitura": {
+    "paginas": 26,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

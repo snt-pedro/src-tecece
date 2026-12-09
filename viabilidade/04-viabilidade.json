@@ -1,0 +1,42 @@
+{
+  "artigo": "04",
+  "arquivo": "4-Advancing_Robotics_Programming_Education_With_AI_Virtual_Simulation_and_LLM-Assisted_Learning.pdf",
+  "titulo": "Advancing Robotics Programming Education With AI: Virtual Simulation and LLM-Assisted Learning",
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {"estado": "SUFICIENTE", "localizacao": "p. 205, Seção IV-A", "trecho": "Llama 3 is selected as the primary LLM backend to serve as the AI assistant within the virtual simulation platform.", "obs": ""},
+    "Versão ou variante": {"estado": "SUFICIENTE", "localizacao": "p. 205, Seção IV-A", "trecho": "the 8-billion parameter version of Llama 3 (Llama 3 8B) is implemented in the latest update", "obs": "Implantação local em servidor com duas RTX 4090; sem detalhar se é versão instruct."},
+    "Tarefa pedagógica": {"estado": "SUFICIENTE", "localizacao": "p. 205, Seção IV", "trecho": "identifying syntax and logic errors, suggesting code corrections, and providing conceptual explanations of robotics principles and algorithms", "obs": ""},
+    "Nível de ensino": {"estado": "SUFICIENTE", "localizacao": "p. 207, Seção V; p. 203, Seção III", "trecho": "Participants are third-year engineering students.", "obs": "Educação Superior – graduação."},
+    "Disciplina ou contexto": {"estado": "SUFICIENTE", "localizacao": "p. 203, Seção III; p. 207, Seção V-A", "trecho": "undergraduate students in China enrolled in the compulsory course, artificial intelligence technology", "obs": "Curso de robótica inteligente com PBL em simulação de UAV."},
+    "Benefícios reportados": {"estado": "SUFICIENTE", "localizacao": "p. 208, Seção V-B; p. 210, Seção VI-A", "trecho": "revealing positive effects on both average performance and score stability", "obs": "Também engajamento (96% interagem) e aceitação via TAM."},
+    "Limitações reportadas": {"estado": "SUFICIENTE", "localizacao": "p. 210-211, Seção VI-C", "trecho": "the LLM assistant currently lacks visual perception, restricting its ability to interpret dynamic simulation scenes.", "obs": "Também dificuldade com algoritmos avançados e contexto de simulação."},
+    "Avaliação de impacto": {"estado": "SUFICIENTE", "localizacao": "p. 207-208, Seção V-B", "trecho": "the experimental group, which is allowed to use the platform's built-in LLM assistant, and the control group", "obs": "Sim: grupo experimental (101) vs controle (101) em 2025, mais coortes anteriores 2021-2024."},
+    "Método de avaliação": {"estado": "AMBIGUO", "localizacao": "p. 207, Seção V-B; Resumo p. 201", "trecho": "In the '25 teaching cycle, students are divided into two groups", "obs": "Resumo diz 'randomized experimental and control groups', mas o texto não descreve a randomização. Não está claro se a nota da simulação foi obtida com ou sem o assistente (a avaliação final é descrita com a IA desativada)."},
+    "Resultados reportados": {"estado": "SUFICIENTE", "localizacao": "p. 208, Tabela I e Fig. 3", "trecho": "yielding a value of d = 0.6207 over '25 experimental group to '25 control group", "obs": "Tabela I: 96.60±6.15 (exp) vs 83.79±28.39 (controle). Sem teste de significância reportado; apenas Cohen's d."},
+    "Atividade do aprendiz mediada": {"estado": "SUFICIENTE", "localizacao": "p. 205, Seção IV", "trecho": "support to students as they debug code and refine implementations", "obs": "Depuração, escrita/refino de código, compreensão de conceitos."},
+    "Papel da LLM": {"estado": "SUFICIENTE", "localizacao": "p. 206, Seção IV-B", "trecho": "As an intelligent teaching assistant for college courses focusing on the field of robotics science", "obs": "Assistente de ensino/tutor no prompt de papel (tradução do chinês)."},
+    "Grau de restrição": {"estado": "SUFICIENTE", "localizacao": "p. 206, Seção IV-B; p. 207, Seção V-A", "trecho": "The scope of your services is strictly limited to teaching related technical areas", "obs": "Também 'step-by-step guided pedagogical approach' e IA desativada na avaliação final."},
+    "Competência-alvo": {"estado": "SUFICIENTE", "localizacao": "p. 207, Seção V", "trecho": "students' competence in designing, implementing, and debugging executable code that governs robot behavior in simulated environments", "obs": "Habilidades de programação em robótica."},
+    "Mudança de conteúdo declarada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei mudanças de currículo/conteúdo por causa da LLM nas Seções III, V e VI; o artigo diz que o conteúdo do curso foi mantido estável (p. 207) e não declara mudança."},
+    "Mudança de avaliação declarada": {"estado": "AMBIGUO", "localizacao": "p. 207, Seção V-A", "trecho": "the AI assistant is disabled to ensure independent problem-solving", "obs": "A desativação da IA na avaliação final é descrita como parte do desenho, não declarada explicitamente como mudança causada pela LLM."},
+    "Dependência investigada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei 'over-reliance', dependência e perda de habilidade em Métodos, Resultados e Discussão; só aparece na revisão (p. 203) e como 'reducing reliance on instructors' (p. 205)."},
+    "Desempenho medido sem LLM": {"estado": "AMBIGUO", "localizacao": "p. 207, Seção V-A", "trecho": "At the end of the instructional cycle, a comprehensive assessment is conducted, during which the AI assistant is disabled", "obs": "Não fica claro se os escores da Tabela I/Fig. 3 vêm dessa avaliação sem IA ou da prática com IA."},
+    "Retenção": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei pós-teste tardio/follow-up nas Seções V e VI; não há medição após intervalo."},
+    "Fatores do estudante analisados": {"estado": "SUFICIENTE", "localizacao": "p. 209, Fig. 4 e texto da Seção V-C", "trecho": "students with extensive prior experience in simulation and programming tend to recognize greater value in the learning support", "obs": "Experiência com simulação e proficiência em programação, via questionário."},
+    "Efeito diferencial reportado": {"estado": "INCOMPLETO", "localizacao": "p. 209, Fig. 4(b)", "trecho": "distributions reveal clear positive correlations, indicating that students with extensive prior experience", "obs": "Efeito só sobre utilidade percebida (descritivo), não sobre uso ou ganho de desempenho."}
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "Llama 3 8B, implantada localmente, está claramente informada."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Depuração, correção e explicação de código em graduação (3º ano), curso de robótica/UAV."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios e limitações são descritos em Resultados e Discussão."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Há avaliação de impacto com grupo controle e resultados (Tabela I, Cohen's d), mas o método é ambíguo (randomização, condição de medição)."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Depuração/escrita de código, papel de assistente de ensino e restrições por prompt e desativação final estão descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo definida (projetar, implementar, depurar código); mudanças de conteúdo ausentes e de avaliação ambíguas, mas são complementares."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência excessiva não é investigada; desempenho sem LLM é ambíguo; sem retenção."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "Experiência prévia analisada (Fig. 4), embora o efeito reportado se limite à utilidade percebida."}
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "artigo": "12",
+  "arquivo": "12-Challenging_the_Confirmation_Bias_Using_ChatGPT_as_a_Virtual_Peer_for_Peer_Instruction_in_Computer_Programming_Education.pdf",
+  "titulo": "Challenging the Confirmation Bias: Using ChatGPT as a Virtual Peer for Peer Instruction in Computer Programming Education",
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção III.C",
+      "trecho": "the chosen study peer was ChatGPT (p. 3, III.A)",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção III.C",
+      "trecho": "The specific version utilized during the experiment was GPT-3.5.",
+      "obs": ""
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1 (Resumo) e p. 3-4, III.A-B",
+      "trecho": "ChatGPT as a virtual peer for peer instruction in computer programming courses",
+      "obs": "Par virtual de estudo/peer instruction e fonte de informação."
+    },
+    "Nível de ensino": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3, III.A; p. 4, III.F",
+      "trecho": "four initial Computer Science classes, each with 40 students",
+      "obs": "Nível superior apenas inferido (universidade, Ethical Concil); não declarado explicitamente nem se é graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 3, III.A; p. 5, III.G",
+      "trecho": "four initial Computer Science classes",
+      "obs": "Disciplina de programação introdutória não nomeada com precisão; turmas CC1Ma-d."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção V",
+      "trecho": "higher levels of engagement, satisfaction, and perceived learning outcomes",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção V",
+      "trecho": "the AI either failed or was misinterpreted, necessitating the teacher's moderation",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, III.D",
+      "trecho": "pre-test and post-test to measure their programming skills and conceptual understanding",
+      "obs": ""
+    },
+    "Método de avaliação": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 4, III.E; p. 5, IV.A",
+      "trecho": "Statistical tests, such as t-tests or ANOVA, were employed",
+      "obs": "Texto diz 't-tests or ANOVA' sem especificar; resultados citam qui-quadrado e p-valores. Quasi-experimento com 4 turmas."
+    },
+    "Resultados reportados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 5, IV.A, Fig. 3",
+      "trecho": "post-test scores of classes CC1Mb and CC1Md were higher than those of Group A (p <=0.01)",
+      "obs": "Médias de notas na Fig. 3 (6.98, 7.21 vs 6.54, 6.57); não há médias de pré/pós-teste nem tamanhos de efeito; 'Group A' não definido."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 3, III.A; p. 4, III.B",
+      "trecho": "students could support each other, but the chosen study peer was ChatGPT",
+      "obs": "Atividade específica do processo de programar (escrever, depurar etc.) não detalhada."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, III.A; p. 4, III.B",
+      "trecho": "the chosen study peer was ChatGPT",
+      "obs": "Par virtual / fonte de informação."
+    },
+    "Grau de restrição": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 4, III.B; p. 6, IV.B",
+      "trecho": "the teacher acted as a validator of student interactions and learning outcomes",
+      "obs": "Mediação docente descrita; não há regras de uso do prompt ou restrições sobre o tipo de resposta."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1 e p. 7",
+      "trecho": "improved programming skills, and deeper conceptual understanding",
+      "obs": "Genérico ('programming skills'), sem competência específica definida."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei mudanças de conteúdo ensinado em III e V e na discussão IV; só há papel do professor como mediador."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei mudança no método de avaliar em III.F e IV; avaliações individuais sem consulta foram adotadas contra fraude, não como mudança declarada por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei overreliance/dependência/perda de habilidade em I-V; apenas percepção de que 'AI will enhance their skills rather than replace' (p. 5), sem análise de dependência."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, III.F",
+      "trecho": "all assessment activities were conducted individually, without any reference materials or external assistance",
+      "obs": "Pós-teste individual sem ferramentas; inferido que sem LLM."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, III.G",
+      "trecho": "long-term effects of the peer instruction model with AI could not be assessed",
+      "obs": "Não medida."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 3, III.A",
+      "trecho": "based on an initial diagnosis, students with greater ease in programming were identified",
+      "obs": "Diagnóstico inicial usado para agrupar apenas nas turmas sem IA; não analisado como moderador."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei efeito por proficiência/gênero/idade etc. em IV e V; nenhuma análise."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "ChatGPT, GPT-3.5 declarado."
+    },
+    "QP2": {
+      "veredito": "PARCIAL",
+      "justificativa": "Tarefa clara (par virtual em peer instruction), mas nível de ensino não explícito."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios e limitações descritos."
+    },
+    "QP4": {
+      "veredito": "PARCIAL",
+      "justificativa": "Houve avaliação de impacto, mas método é vago e resultados incompletos."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Papel de par virtual claro; atividade e grau de restrição incompletos."
+    },
+    "QP6": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Competência genérica; sem mudanças de conteúdo ou avaliação declaradas."
+    },
+    "QP7": {
+      "veredito": "PARCIAL",
+      "justificativa": "Desempenho sem ferramentas medido, mas dependência não investigada."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Fatores do estudante não analisados como moderadores."
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+ "artigo": "23",
+ "arquivo": "23-Design and Empirical Research of Personalized Programming Teaching System Based on Generative AI.pdf",
+ "campos": {
+  "Título": {
+   "valor": "Design and Empirical Research of Personalized Programming Teaching System Based on Generative AI",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Autores": {
+   "valor": "Chi, W.",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Ano": {
+   "valor": "2025",
+   "estado": "OK",
+   "evidencia": "p. 1, cabeçalho: \"December 28, 2025 Changchun, China\"; 2025 IEEE ICEACE",
+   "obs": ""
+  },
+  "Veículo": {
+   "valor": "2025 IEEE 3rd International Conference on Electrical, Automation and Computer Engineering (ICEACE)",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Tipo de estudo": {
+   "valor": "estudo de desenvolvimento de ferramenta com avaliação",
+   "estado": "OK",
+   "evidencia": "p. 663, Seção IV.A: \"100 learners ... randomly divided into two groups\"",
+   "obs": "Sistema próprio avaliado com grupo experimental e controle randomizado de 8 semanas."
+  },
+  "LLM utilizada": {
+   "valor": "Modelo próprio (modelo de compreensão de código baseado em Transformer e modelo de linguagem pré-treinado para geração de feedback)",
+   "estado": "OK",
+   "evidencia": "p. 662, III.B: \"uses a code understanding model based on the Transformer architecture\"; p. 663: \"uses a pre-trained language model to enhance fluency\"",
+   "obs": "Nenhum LLM comercial nomeado; sistema próprio de 'generative AI'.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+    "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Modelo de compreensão de código baseado em Transformer (próprio) e modelo de linguagem pré-treinado para geração de feedback"
+   }
+  },
+  "Versão ou variante": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Nenhum modelo específico ou versão nomeado."
+  },
+  "Tarefa pedagógica": {
+   "valor": "geração adaptativa de exercícios com ajuste dinâmico de dificuldade; feedback multimodal (localização de defeito, explicação do erro, sugestão de refatoração); modelagem de grafo de conhecimento de conceitos",
+   "estado": "OK",
+   "evidencia": "p. 663, III.C-D: \"generate defect location and reconstruction suggestions\"",
+   "obs": ""
+  },
+  "Nível de ensino": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Participantes descritos apenas como \"100 learners with similar programming foundations\"; nível não informado."
+  },
+  "Disciplina ou contexto": {
+   "valor": "Tarefas graduadas de programação (variáveis, estruturas de controle, funções, orientação a objetos); N=100 (50 experimental, 50 controle); 8 semanas; 32 tarefas",
+   "estado": "OK",
+   "evidencia": "p. 663, IV.A: \"experimental period is 8 weeks ... 32 gradient programming tasks\"",
+   "obs": ""
+  },
+  "Benefícios reportados": {
+   "valor": "[medido] menor tempo médio por tarefa (38.2 min vs 72.5 min); [medido] domínio de pontos de conhecimento 92.4% vs 76.1%; [medido] atraso de feedback 0.9 s vs 15.3 s; [medido] satisfação do sistema completo 4.6 (escala 1-5); [percebido pelos autores] menor frustração e mais entusiasmo",
+   "estado": "OK",
+   "evidencia": "p. 663-664, IV.B: \"average time taken by the experimental group was 38.2 minutes\"",
+   "obs": "Satisfação aparece na ablação (Fig. 2d)."
+  },
+  "Limitações reportadas": {
+   "valor": "[LLM] alta exigência de recursos computacionais; [LLM] grafo de conhecimento orientado a programação estruturada; [LLM] suporte insuficiente a paradigmas complexos como programação funcional",
+   "estado": "OK",
+   "evidencia": "p. 665, V: \"high requirements of the system for computing resources\"",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "valor": "Sim",
+   "estado": "OK",
+   "evidencia": "p. 664, IV.B: \"knowledge point mastery reached 92.4%, significantly higher than the control group's 76.1\"",
+   "obs": ""
+  },
+  "Método de avaliação": {
+   "valor": "Grupo experimental × controle (plataforma online tradicional), 8 semanas, mesmas tarefas; tempo de conclusão, domínio de pontos de conhecimento, atraso de feedback; ablação com 4 configurações",
+   "estado": "OK",
+   "evidencia": "p. 663, IV.A: \"control group method\"",
+   "obs": "Não detalha como o domínio foi medido."
+  },
+  "Resultados reportados": {
+   "valor": "positivo. Tempo 38.2 (DP 6.7) vs 72.5 min (DP 12.4); domínio 92.4% vs 76.1%; atraso de feedback 0.9±0.2 s vs 15.3±3.6 s (p<0.001). Ablação: sem KG domínio 78.1%, sem DA 81.7%, sem FB 84.3%; resolução de erro na 1ª tentativa 92% (completo), 68%, 73%, 65%",
+   "estado": "OK",
+   "evidencia": "p. 664, IV.B-C: \"much lower than the control group's 15.3±3.6 seconds (p<0.001)\"",
+   "obs": "P-valor só explicitado para atraso de feedback."
+  },
+  "Atividade do aprendiz mediada": {
+   "valor": "escrita de código; depuração; explicação/compreensão de código; revisão/refatoração",
+   "estado": "OK",
+   "evidencia": "p. 663, III.D: \"defect location layer ... attribution explanation layer ... refactoring suggestion layer\"",
+   "obs": ""
+  },
+  "Papel da LLM": {
+   "valor": "tutor adaptativo / gerador de exercícios e avaliador-feedback",
+   "estado": "OK",
+   "evidencia": "p. 662, III.A: \"feedback engine layer provides instant interactive guidance\"",
+   "obs": ""
+  },
+  "Grau de restrição": {
+   "valor": "restrito",
+   "estado": "OK",
+   "evidencia": "p. 662, III.A: \"diagnosis-adaptation-feedback\" closed loop",
+   "obs": "Ferramenta própria que seleciona exercícios e dá feedback; aluno resolve as tarefas e submete código."
+  },
+  "Competência-alvo": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Sem competência específica; abstract cita habilidade de programação.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Competência-alvo genérica ou não especificada",
+    "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "aprendizagem geral de programação (domínio de pontos de conhecimento; eficiência de aprendizagem)"
+   }
+  },
+  "Mudança de conteúdo declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": ""
+  },
+  "Mudança de avaliação declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": ""
+  },
+  "Dependência investigada": {
+   "valor": "Não",
+   "estado": "OK",
+   "evidencia": "p. 665, V",
+   "obs": "Não é mencionada."
+  },
+  "Desempenho medido sem LLM": {
+   "valor": "Não",
+   "estado": "OK",
+   "evidencia": "p. 664, IV.B",
+   "obs": "Medidas feitas com o sistema; não há avaliação sem o sistema.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+    "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Não"
+   }
+  },
+  "Retenção": {
+   "valor": "Não",
+   "estado": "OK",
+   "evidencia": "p. 663, IV.A: \"8-week longitudinal study\"",
+   "obs": "Sem medida após intervalo; só medidas durante/ao fim das 8 semanas."
+  },
+  "Fatores do estudante analisados": {
+   "valor": "Nenhum",
+   "estado": "OK",
+   "evidencia": "p. 663, IV.A: \"similar programming foundations\"",
+   "obs": "Fundamentos similares usados para recrutar, não analisados."
+  },
+  "Efeito diferencial reportado": {
+   "valor": "NÃO SE APLICA",
+   "estado": "NÃO SE APLICA",
+   "evidencia": "",
+   "obs": "Nenhum fator analisado."
+  }
+ },
+ "leitura": {
+  "paginas": 5,
+  "tabelas_ou_figuras_ilegiveis": []
+ }
+}

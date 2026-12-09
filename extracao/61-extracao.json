@@ -1,0 +1,193 @@
+{
+  "artigo": "61",
+  "arquivo": "61-The effectiveness of ChatGPT in assisting high school students in programming learning evidence from a quasi-experimental research.pdf",
+  "campos": {
+    "Título": {
+      "valor": "The effectiveness of ChatGPT in assisting high school students in programming learning: evidence from a quasi-experimental research",
+      "estado": "OK",
+      "evidencia": "p. 2 (3726), cabeçalho",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Yang, T.-C.; Hsu, Y.-C.; Wu, J.-Y.",
+      "estado": "OK",
+      "evidencia": "p. 2: \"Tzu-Chi Yang, Yi-Chuan Hsu and Jiun-Yu Wu\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 2: \"2025, VOL. 33, NO. 6, 3726–3743\"; \"Published online: 16 Jan 2025\"",
+      "obs": "Recebido em 13/09/2023, aceito em 02/01/2025."
+    },
+    "Veículo": {
+      "valor": "Interactive Learning Environments",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Interactive Learning Environments, 33:6, 3726-3743\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 6, Participant: \"students in three classes were randomly assigned to the experimental group ... other three classes ... control group\"; Abstract: \"quasi-experimental approach with post-hoc interviews\"",
+      "obs": "Atribuição por turma (não individual), grupo controle e pré/pós-teste; entrevistas semiestruturadas complementares pós-intervenção."
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT",
+      "estado": "OK",
+      "evidencia": "p. 7, Experimental design: \"the experimental group engaged with ChatGPT for programming support\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Só aparece 'ChatGPT'; menção a '175 billion parameters' é genérica na introdução e não identifica a versão usada. Busquei em Método, Figura 1 e Resultados."
+    },
+    "Tarefa pedagógica": {
+      "valor": "assistente de ensino virtual; esclarecimento de sintaxe; apoio à depuração; explicações conceituais; fornecimento de exemplos; verificação de código",
+      "estado": "OK",
+      "evidencia": "p. 7-8: \"using ChatGPT as a virtual teaching assistant, primarily assisting with syntax clarification, debugging, and providing conceptual explanations\"; \"issues such as syntax, example provision, and code verification\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Ensino Médio",
+      "estado": "OK",
+      "evidencia": "p. 6: \"153 s-grade students in six classes at a senior high school for girls in northern Taiwan\"; Fig. 1: \"second year of high school\"",
+      "obs": "Termo original: 'senior high school' / 'second year of high school'."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Programação em C++ em aulas expositivas no ensino médio (escola feminina, norte de Taiwan); N=153 (6 turmas; ~77 vs ~76); 6 semanas, 2 sessões/semana, sendo 3 semanas de uso do ChatGPT pelo grupo experimental",
+      "estado": "OK",
+      "evidencia": "p. 6: \"The programming language employed in this study is C++.\"; p. 7: \"The six-week experiment involved two instructional sessions per week\"",
+      "obs": "Contradição no tamanho dos grupos: o texto (p. 6) diz experimental n=77 e controle n=76; a Figura 1 e a Tabela 1 dizem controle n=77 e experimental n=76. Pré e pós-teste de 100 min cada; 11 alunos do grupo experimental entrevistados.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Contexto incompleto (duração, N por fase) ou com números divergentes",
+        "regra": "Partes ausentes ficam como NÃO INFORMADO no próprio valor; divergências do artigo ficam em obs.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Programação em C++ em aulas expositivas no ensino médio (escola feminina, norte de Taiwan); N=153 (6 turmas; ~77 vs ~76); 6 semanas, 2 sessões/semana, sendo 3 semanas de uso do ChatGPT pelo grupo experimental"
+      }
+    },
+    "Benefícios reportados": {
+      "valor": "[percebido] ChatGPT útil por estar 'sempre disponível'; [percebido] conveniente e flexível; [percebido] 6 de 11 entrevistados acharam o ChatGPT útil",
+      "estado": "OK",
+      "evidencia": "p. 10: \"six students found ChatGPT helpful\"; \"it was 'always available' and 'convenient and flexible.'\"",
+      "obs": "Nenhum benefício medido: todos os resultados quantitativos foram desfavoráveis ao grupo com ChatGPT."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] respostas às vezes erradas e que mudam quando questionadas ('Are you sure?'); [LLM] dificuldade de responder a perguntas ambíguas ou muito especializadas, exigindo repetir pedidos; [LLM] respostas difíceis de entender, conteúdo além do aprendido, explicações simplificadas ou confusas; [LLM] incapacidade de avaliar a compreensão do aluno e ajustar o desafio; [estudantes] menor experiência de fluxo, autoeficácia e desempenho; [estudantes] respostas diretas tiram o processo de pensar e organizar; atribuição do sucesso à IA; [estudantes] perda de fontes de autoeficácia (experiências vicárias, persuasão social); [estudo] fluxo e autoeficácia medidos só por questionário; [estudo] foco apenas na correção dos programas, sem dados de processo; [estudo] dados qualitativos imediatos e pouco aprofundados; [estudo] amostra só de meninas",
+      "estado": "OK",
+      "evidencia": "p. 10: \"occasionally there are mistakes\"; p. 11: \"Though it gave me direct answers, I lacked the process of thinking and organizing myself\"; p. 13: \"it relied solely on questionnaires to assess flow experience and self-efficacy\"; \"this study focused only on the correctness of programming outcomes\"",
+      "obs": "A amostra feminina é apresentada pelos autores como contexto para pesquisa futura, não explicitamente como limitação."
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim",
+      "estado": "OK",
+      "evidencia": "p. 6: \"This study assessed learning achievement using a pre-test and post-test, each comprising three tasks\"; RQ3 p. 4",
+      "obs": ""
+    },
+    "Método de avaliação": {
+      "valor": "Grupo experimental × controle com pré e pós-teste de desempenho (3 tarefas de programação em C++, nota 0-100 por acurácia e completude); questionários de fluxo e autoeficácia pré/pós; MANCOVA e ANCOVA com pré-teste como covariável; entrevistas semiestruturadas",
+      "estado": "OK",
+      "evidencia": "p. 6: \"evaluated based on their accuracy and completeness in the tasks\"; p. 9: \"pre-test scores ... were used as covariates\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "negativo — Grupo com ChatGPT teve desempenho significativamente menor no pós-teste (EG M=42,42, DP=27,76 vs CG M=50,52, DP=28,46; F=3,96; p=0,048; η² parcial=0,03); menor fluxo (3,80 vs 4,29; F=9,20; p=0,003; η²=0,06) e menor autoeficácia (3,14 vs 3,86; F=15,78; p<0,001; η²=0,10); MANCOVA Wilk's Lambda=0,70, F=20,5, p<0,01; nas entrevistas, 6 de 11 acharam o ChatGPT útil e 5 não",
+      "estado": "OK",
+      "evidencia": "p. 9, Tabela 3; p. 10: \"students in the EG demonstrated significantly lower learning achievement than students in the CG\"",
+      "obs": "Ambos os grupos caíram do pré para o pós-teste (CG 79,50→50,52; EG 80,31→42,42), atribuído pelos autores à dificuldade do teste."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "escrita de código; depuração; explicação/compreensão de código; outra: esclarecimento de sintaxe e conceitos; verificação de código",
+      "estado": "OK",
+      "evidencia": "p. 7-8: \"syntax, example provision, and code verification ... syntax clarification, debugging, and providing conceptual explanations\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "tutor (assistente de ensino virtual)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"using ChatGPT as a virtual teaching assistant\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "orientado",
+      "estado": "OK",
+      "evidencia": "p. 7: \"the experimental group engaged with ChatGPT for programming support regarding issues such as syntax, example provision, and code verification\"",
+      "obs": "O artigo define o propósito do uso (apoio a sintaxe, exemplos, depuração e verificação), mas não descreve roteiro de prompts, treinamento nem configuração; pode ser lido como 'livre'. Ao aluno restava fazer os mesmos exercícios e tarefas semanais do grupo controle, consultando o ChatGPT; os alunos relatam que ele 'gave me direct answers'.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "orientado"
+      }
+    },
+    "Competência-alvo": {
+      "valor": "desempenho em programação; experiência de fluxo; autoeficácia",
+      "estado": "OK",
+      "evidencia": "p. 4: RQ1-RQ3; p. 6: \"whether students can construct accurate programs to address specific problems\"",
+      "obs": "O estudo mede desempenho em tarefas de programação, fluxo e autoeficácia; não mira competência específica (ex.: pensamento computacional) no desenho.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação (desempenho em programação), além de experiência de fluxo e autoeficácia"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "[recomendada] ampliar o escopo de pensamento computacional e competência digital na educação obrigatória para incluir conhecimento e estratégias de aprender com IA generativa; [recomendada] modelo G-P-T (orientação com palavras-chave/prompts, prática com ChatGPT com anotação bidirecional de código, tarefas reflexivas de transformação)",
+      "estado": "OK",
+      "evidencia": "p. 12: \"Reconsidering the scope of CT and digital competence in the compulsory education contexts to include the knowledge and strategy of learning with Generative AI would be urgent\"; p. 13, Fig. 3",
+      "obs": "Recomendações para o futuro; nada foi mudado no estudo."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores sugerem tarefas avaliativas/reflexivas dentro do modelo G-P-T ('intersperse this interaction with evaluative tasks'), mas como atividade de aprendizagem, não como mudança na forma de avaliar os estudantes."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 11: \"learners may be prone to attribute their learning success to AI, undermining their self-efficacy\"",
+      "obs": "Não foi objetivo, hipótese nem medida. A perda do processo de pensar aparece só como interpretação na Discussão (p. 11), apoiada em falas de entrevista.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — grupo controle sem ChatGPT fez o mesmo pós-teste (3 tarefas em C++); controle teve desempenho maior (50,52 vs 42,42; p=0,048)",
+      "estado": "OK",
+      "evidencia": "p. 8: \"the primary difference being the additional use of ChatGPT in the experimental group\"; Tabela 3",
+      "obs": "Também há pré-teste de todos antes de qualquer uso do ChatGPT. O artigo não informa se o grupo experimental teve acesso ao ChatGPT durante o pós-teste."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 8: \"Posttests and post-questionnaires were administered after this phase.\"",
+      "obs": "Só pós-teste imediato ao fim da fase 2; sem follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 9: \"pre-test scores for flow, self-efficacy, and learning achievement were used as covariates\"",
+      "obs": "Pré-testes usados só como covariáveis de controle, sem análise de efeito diferencial. Amostra toda feminina, sem comparação por gênero."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Não houve fatores do estudante analisados para efeito diferencial."
+    }
+  },
+  "leitura": {
+    "paginas": 19,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

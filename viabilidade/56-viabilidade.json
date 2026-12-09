@@ -1,0 +1,173 @@
+{
+  "artigo": "56",
+  "arquivo": "56-MindScratch-A-Visual-Programming-Support-Tool-for-Classroom-Learning-Based-on-Multimodal.pdf",
+  "titulo": "MindScratch: A Visual Programming Support Tool for Classroom Learning Based on Multimodal Generative AI",
+  "leitura": {
+    "paginas": 20,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Apêndice A (Tabela A1, p. 20 do PDF): as capturas de tela do código Scratch estão em resolução baixa, mas as descrições e objetivos das tarefas são legíveis; não afetam a triagem."
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13656 (PDF p. 8), Seção 4.2.1; p. 13657 (PDF p. 9), Seção 4.2.4.1; p. 13658 (PDF p. 10), Seção 4.3",
+      "trecho": "We instruct GPT-4 to support three primary tasks consistent with the classroom process ... We employ the GPT-3.5-turbo model as the basis for our fine-tuning process.",
+      "obs": "Também usa Stable Diffusion/ControlNet (imagem), modelo text-to-audio e Whisper; as LLMs de texto são GPT-4 e GPT-3.5-turbo (fine-tuned)."
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13658 (PDF p. 10), Seção 4.3; p. 13657 (PDF p. 9), Seção 4.2.4.1",
+      "trecho": "After extensive testing, we chose the state-of-the-art GPT-4-0613 model to generate responses and translate students' prompts to the image and audio generation model.",
+      "obs": "GPT-3.5-turbo com fine-tuning em 98 exemplos de Scratch cards. Há pequena imprecisão sobre qual modelo responde em cada etapa (GPT-4 no diálogo, GPT-3.5-turbo fine-tuned no pipeline de lógica/código), mas as versões estão informadas."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13656 (PDF p. 8), Seção 4.2.1",
+      "trecho": "(1) Crafting questions that guide students in breaking down tasks ... (2) Formulating questions that help students create materials ... (3) Offering help with programming logic or generating code",
+      "obs": "Apoio a projetos de programação criativa em Scratch em sala, alinhados a objetivos definidos pelo professor (mapa mental, geração de materiais, sugestões de lógica/código)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13659 (PDF p. 11), Seção 5.1",
+      "trecho": "This study took place in a primary school classroom in Shenzhen, China, during the winter of 2023, involving 24 fifth-grade students.",
+      "obs": "Ensino Fundamental (5º ano, 10–11 anos)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13659 (PDF p. 11), Seção 5.1",
+      "trecho": "All participants had already completed a semester-long Scratch course. ... The classes were taught by a teacher with 6 years of experience in teaching Scratch courses.",
+      "obs": "Aulas de programação visual criativa em Scratch, com tarefas temáticas 'Cat and Mouse' e 'Kitten Fishing' (Apêndice A)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13661–13662 (PDF p. 13–14), Seções 6.1–6.3, Tabelas 4–6",
+      "trecho": "These results suggest that compared to the baseline tool, MindScratch led to a better programming outcome in terms of code quality and logic organization.",
+      "obs": "Também maior alinhamento aos objetivos (24 vs 13 alunos), originalidade, criatividade e índice de suporte à criatividade."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13663–13664 (PDF p. 15–16), Seções 6.4.4, 7.1.1 e 7.2",
+      "trecho": "Currently, MindScratch does not offer assessments or feedback on completed programming projects, which limits its use as a self-learning tool.",
+      "obs": "Também: respostas incorretas e alunos que acreditam em tudo que a LLM diz, mau uso, só suporta Scratch, faixa etária fixa, sem efeito em flow control e pensamento crítico."
+    },
+    "Avaliação de impacto (sim/não)": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13658–13659 (PDF p. 10–11), Seção 5",
+      "trecho": "To investigate MindScratch's impact on students' creative programming process and outcome, we conducted a within-subject study, using the original Scratch platform as a baseline.",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13659–13660 (PDF p. 11–12), Seções 5.2–5.4, Tabela 3",
+      "trecho": "We implemented a counterbalance design ... The paired t-test was used to investigate the differences between Scratch and MindScratch. A Bonferroni correction is applied",
+      "obs": "Intra-sujeitos (n=24) com rubrica Dr.Scratch, avaliação de especialistas (ICC 0,78), contagem de nós do mapa mental, CSI e entrevistas; pré/pós-teste de CT (questionário autorrelatado) com só 3 alunos em curso de 4 semanas."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13661–13662 (PDF p. 13–14), Tabelas 4, 5 e 6; Figura 6",
+      "trecho": "For the total score, the mean for MindScratch was 14.17 (SD = 4.14)), while that for Scratch was 9.96 (SD = 4.46).",
+      "obs": "Resultados do pré/pós-teste de CT só descritivos (3 alunos, sem teste estatístico)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13656 (PDF p. 8), Seção 4.2.1",
+      "trecho": "MindScratch uses dialogue across three phases—project planning, material creation, and code implementation—to support students in developing creative programming projects.",
+      "obs": "Planejar/decompor o projeto, criar materiais multimídia e escrever código (lógica e blocos)."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13651 (PDF p. 3), Introdução; p. 13656 (PDF p. 8), Seção 4.1.2",
+      "trecho": "Guided by an LLM-driven conversational agent, MindScratch provides students with controlled learning guidance rather than simply answering all of their questions.",
+      "obs": "Tutor/guia por perguntas e sugestor de lógica e blocos de código; também anota relações e destaca blocos relevantes."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13655 (PDF p. 7), Seção 4.1.1; p. 13656 (PDF p. 8), Seção 4.2.1",
+      "trecho": "It is important to note that at no point does MindScratch generate a complete code solution directly; instead, it offers logic suggestions and key code blocks.",
+      "obs": "Uso guiado: objetivos do professor como system prompt, sugestões em múltipla escolha, sem solução completa."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13659 (PDF p. 11), Seção 5 (RQ2 e RQ3); p. 13660 (PDF p. 12), Seção 5.3.5",
+      "trecho": "RQ2: How does MindScratch enhance the students' project code quality and computational thinking skills in creative programming courses?",
+      "obs": "Pensamento computacional (criatividade, cooperação, pensamento crítico, algorítmico, resolução de problemas) e criatividade."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos (5.1–5.2), Resultados (6.4) e Discussão (7) alguma mudança no que é ensinado por causa da LLM; o conteúdo segue os objetivos do professor e só há sugestão de educadores (cursos e quizzes antes do uso), não mudança adotada."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos, Resultados e Discussão alguma alteração na forma de avaliar os alunos por causa da LLM; não há; a menção a 'assessments' (7.2) refere-se a funcionalidade ausente da ferramenta."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 13663 (PDF p. 15), Seção 6.4.4",
+      "trecho": "T3 was concerned about students \"believing anything the large language model says.\" ... T1, T2, and T3 expressed concerns about students misusing MindScratch",
+      "obs": "Só aparece como preocupação de educadores nas entrevistas e como over-reliance na revisão (2.1); o estudo não examina a dependência dos alunos nem declara explicitamente que não a investigou."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 13658–13659 (PDF p. 10–11), Seções 5 e 5.2",
+      "trecho": "Each student used both systems, executing theme-based creative programming tasks in two separate sessions.",
+      "obs": "Há condição sem LLM (Scratch puro) como baseline intra-sujeitos, mas não como avaliação final de habilidade sem a ferramenta após o uso; o pré/pós de CT é questionário autorrelatado com 3 alunos. Admite mais de uma leitura."
+    },
+    "Retenção": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei pós-teste tardio ou follow-up em 5.2, 5.3.5 e 6.2; o 'long-term' é um curso de 4 semanas com pós-teste logo ao fim, sem medição após intervalo."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 13664 (PDF p. 16), Seção 7.2",
+      "trecho": "our user study mainly focused on a fixed age group of 10- to 11-year-olds, and the children in our experiment already had a preliminary understanding of Scratch",
+      "obs": "Idade e conhecimento prévio são descritos e controlados (amostra homogênea), não analisados como moderadores; a limitação sugere que não houve essa análise, mas não declara isso para outros fatores (gênero, proficiência)."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Resultados (6.1–6.3), Tabelas 4–6 e Discussão análise do ganho ou uso por subgrupo de alunos; não há."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "GPT-4 (GPT-4-0613) e GPT-3.5-turbo fine-tuned são nomeados com versão."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (apoio guiado a projetos criativos em Scratch) e nível (5º ano do Ensino Fundamental) estão claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios quantificados (Tabelas 4–6) e limitações explícitas (6.4.4, 7.2)."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Estudo intra-sujeitos contrabalançado com testes t pareados e resultados em tabelas; pré/pós de CT só com 3 alunos e descritivo."
+    },
+    "QP5": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Atividades (planejar, criar materiais, codificar), papel (guia/sugestor) e restrição (sem solução completa) estão descritos."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competência-alvo (pensamento computacional e criatividade) clara; mudanças de conteúdo e de avaliação não são mencionadas (itens complementares ausentes)."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência só aparece como preocupação de educadores e o desempenho sem LLM é apenas a condição baseline, sem avaliação final sem a ferramenta; sem retenção."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Características dos alunos são só descritas/controladas (amostra homogênea), sem análise de moderação nem efeito diferencial."
+    }
+  }
+}

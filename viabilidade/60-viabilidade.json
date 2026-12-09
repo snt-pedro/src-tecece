@@ -1,0 +1,42 @@
+{
+  "artigo": "60",
+  "arquivo": "60-Teaching Refactoring to Improve Code Quality with ChatGPT An Experience Report in Undergraduate Lessons.pdf",
+  "titulo": "Teaching Refactoring to Improve Code Quality with ChatGPT: An Experience Report in Undergraduate Lessons",
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {"estado": "SUFICIENTE", "localizacao": "p. 1 (563), Abstract; p. 4 (566), Seção 4", "trecho": "We used ChatGPT, a GAI-based tool, and conducted an eight-week mixed-methods study involving 23 computer science undergraduate students.", "obs": "Figuras 4 e 5 mostram que alguns participantes também usaram Copilot e Bard, mas a ferramenta do método é o ChatGPT."},
+    "Versão ou variante": {"estado": "SUFICIENTE", "localizacao": "p. 4 (566), Seção 4", "trecho": "During this stage, the free version of chatGPT (3.5) demonstrated limited efficiency.", "obs": "Versão informada apenas nessa passagem; Copilot e Bard (Fig. 4-5) aparecem sem versão."},
+    "Tarefa pedagógica": {"estado": "SUFICIENTE", "localizacao": "p. 1 (563), Abstract; p. 4 (566), Fig. 2 e Seção 4", "trecho": "we introduce a refactoring teaching method based on Generative Artificial Intelligence (GAI), incorporating single-loop and double-loop learning principles", "obs": "Tarefa: identificação de code smells e refatoração de projetos Java com apoio do ChatGPT."},
+    "Nível de ensino": {"estado": "SUFICIENTE", "localizacao": "p. 3 (565), Seção 4", "trecho": "all undergraduates aged between 21 and 25 years old [...] enrolled in a computer science course at a public university in Brazil.", "obs": "Educação Superior – graduação."},
+    "Disciplina ou contexto": {"estado": "SUFICIENTE", "localizacao": "p. 3 (565), Seção 4", "trecho": "The entire study took two months and was performed during advanced software engineering classes.", "obs": ""},
+    "Benefícios reportados": {"estado": "SUFICIENTE", "localizacao": "p. 8 (570), Tabela 7 (Positive Aspects); p. 9 (571), Seção 7.1", "trecho": "ChatGPT refactoring manages to apply some of the best practices of OO programming", "obs": "Baseado em percepção dos participantes."},
+    "Limitações reportadas": {"estado": "SUFICIENTE", "localizacao": "p. 8 (570), Tabela 7 (Negative Aspects); p. 7 (569), Seção 6.1", "trecho": "In general, refactoring is not reliable, requiring manual validation", "obs": "Também: 'ChatGPT refactoring may result in new bugs in the code' e dificuldade na detecção de code smells."},
+    "Avaliação de impacto": {"estado": "SUFICIENTE", "localizacao": "p. 5 (567), Seção 5", "trecho": "The data analysis focuses on gathering information to ascertain the effectiveness of the teaching method in enhancing refactoring learning", "obs": "Sim, mas apenas por percepção dos estudantes (questionários) e análise qualitativa de características de PC; não há pré/pós-teste nem grupo de controle."},
+    "Método de avaliação": {"estado": "SUFICIENTE", "localizacao": "p. 5-6 (567-568), Seção 5, Tabelas 3, 4 e 5", "trecho": "we administered two questionnaires to students [...] the data analysis employed both quantitative and qualitative methods, with a predominant focus on qualitative analysis through content analysis.", "obs": "Inclui codificação indutiva/dedutiva e comparação de 9 métricas de software (Project Usus)."},
+    "Resultados reportados": {"estado": "SUFICIENTE", "localizacao": "p. 7-9 (569-571), Seção 6, Tabelas 8 e 9; Seção 7", "trecho": "All participants reported that the process helped them to understand the subject and the use of ChatGPT aided in assimilating theory with practical application.", "obs": "Autores ressalvam: 'results do not prove the improvement of the code, as none of the participants applied a hypothesis test' (p. 9)."},
+    "Atividade do aprendiz mediada": {"estado": "SUFICIENTE", "localizacao": "p. 4 (566), Seção 4 e Fig. 2", "trecho": "participants submitted problematic code snippets to ChatGPT for automatic refactoring. They provided contextual descriptions of the identified issues to guide the AI", "obs": "Atividades mediadas: identificar code smells, refatorar código, analisar/validar o código gerado."},
+    "Papel da LLM": {"estado": "SUFICIENTE", "localizacao": "p. 4 (566), Seção 4; p. 8 (570), Tabela 7", "trecho": "In this phase, participants submitted problematic code snippets to ChatGPT for automatic refactoring.", "obs": "Papel de gerador de código refatorado/detector de code smells; o aluno valida e melhora manualmente (double-loop)."},
+    "Grau de restrição": {"estado": "AMBIGUO", "localizacao": "p. 4 (566), Seção 4; p. 5 (567), Tabela 3 (questões 4A-5A)", "trecho": "Did you use ChatGpt or another AI tool in the refactoring process? Even if you only used it for testing, it is considered that you used it.", "obs": "O uso foi organizado em etapas (detecção, refatoração com IA, análise manual), mas não há regras explícitas de uso; o questionário sugere uso opcional e 76% usaram outras ferramentas. Nível de restrição não fica claro."},
+    "Competência-alvo": {"estado": "SUFICIENTE", "localizacao": "p. 2 (564), Seção 1; p. 8 (570), Tabela 8", "trecho": "To assess the efficacy of the method, the study evaluated the development of Computational Thinking (CT) characteristics among students.", "obs": "Também habilidades de refatoração e detecção de code smells."},
+    "Mudança de conteúdo declarada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei nas Seções 4, 7 e 8 declaração de conteúdo incluído ou removido por causa da LLM; o artigo descreve as aulas (code smells, refatoração, métricas), mas não afirma mudança de conteúdo motivada pelo ChatGPT."},
+    "Mudança de avaliação declarada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei em Métodos, Discussão e Considerações Finais menções a notas ou à forma de avaliar os estudantes; nada é dito sobre alteração da avaliação dos alunos."},
+    "Dependência investigada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei 'overreliance', 'dependence', 'reliance' no texto e tabelas; só há o código 'Further validation' (necessidade de validar o código gerado), sem exame de dependência ou perda de habilidade."},
+    "Desempenho medido sem LLM": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei teste sem ferramenta ou grupo de controle; há etapa de análise/refatoração manual (Fig. 2, Fig. 5 'Manual'), mas nenhuma medida de desempenho do aluno sem a LLM é reportada nem descartada explicitamente."},
+    "Retenção": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei pós-teste tardio ou follow-up nas Seções 4-7; o estudo durou dois meses e não menciona medição após intervalo."},
+    "Fatores do estudante analisados": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Idade e gênero (5 mulheres, 18 homens) e pré-requisitos são apenas descritos (p. 3); em Ameaças à Validade (p. 10) diz 'we selected students at the same level', mas nenhum fator é analisado como moderador."},
+    "Efeito diferencial reportado": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei nos Resultados e Discussão comparações por subgrupo de estudantes; não há."}
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "ChatGPT identificado, com versão (3.5, gratuita) informada."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (ensino de refatoração/code smells) e nível (graduação em computação, aulas de engenharia de software) são claros."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Tabela 7 lista aspectos positivos e negativos do uso do ChatGPT."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Há avaliação, com método (questionários, análise de conteúdo, métricas) e resultados; porém baseada em percepção, sem medida objetiva de aprendizagem."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Atividade mediada e papel da LLM estão claros, mas o grau de restrição do uso é ambíguo."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo (pensamento computacional, refatoração) é clara; mudanças de conteúdo e avaliação não são declaradas (itens complementares)."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "O estudo não examina dependência nem mede desempenho sem LLM."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Características dos estudantes são só descritas, não analisadas como moderadoras."}
+  }
+}

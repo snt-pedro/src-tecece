@@ -1,0 +1,181 @@
+{
+  "artigo": "56",
+  "arquivo": "56-MindScratch-A-Visual-Programming-Support-Tool-for-Classroom-Learning-Based-on-Multimodal.pdf",
+  "campos": {
+    "Título": {
+      "valor": "MindScratch: A Visual Programming Support Tool for Classroom Learning Based on Multimodal Generative AI",
+      "estado": "OK",
+      "evidencia": "p. 2 (13650), cabeçalho do artigo",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Chen, Y.; Xiao, S.; Song, Y.; Li, Z.; Sun, L.; Chen, L.",
+      "estado": "OK",
+      "evidencia": "p. 2 (13650): \"Yunnong Chen, Shuhong Xiao, Yaxuan Song, Zejian Li, Lingyun Sun, and Liuqing Chen\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 1: \"(2025) ... 41:21, 13650-13668\"; \"Published online: 14 Apr 2025.\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "International Journal of Human–Computer Interaction (vol. 41, n. 21, pp. 13650–13668)",
+      "estado": "OK",
+      "evidencia": "p. 2: \"INTERNATIONAL JOURNAL OF HUMAN–COMPUTER INTERACTION 2025, VOL. 41, NO. 21, 13650–13668\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "estudo de desenvolvimento de ferramenta com avaliação",
+      "estado": "OK",
+      "evidencia": "p. 3 (13651): \"We introduced MindScratch ... We conducted a comparative study between MindScratch and Scratch\"; p. 10 (13658): \"we conducted a within-subject study, using the original Scratch platform as a baseline\"",
+      "obs": "Estudo formativo com 6 educadores, desenvolvimento da ferramenta e avaliação within-subject (contrabalanceada) com 24 alunos, mais acompanhamento de 3 alunos por 4 semanas (pré/pós) e entrevistas com 6 educadores."
+    },
+    "LLM utilizada": {
+      "valor": "GPT-4; GPT-3.5-turbo (ajustado/fine-tuned)",
+      "estado": "OK",
+      "evidencia": "p. 8 (13656): \"We instruct GPT-4 to support three primary tasks\"; p. 9 (13657): \"We employ the GPT-3.5-turbo model as the basis for our fine-tuning process\"",
+      "obs": "Também usa um 'additional GPT-3.5' para anotar relações entre nós (p. 8). Modelos não-LLM também integram o sistema: Stable Diffusion + ControlNet (imagem), modelo text-to-audio e Whisper (fala); não listados como LLM."
+    },
+    "Versão ou variante": {
+      "valor": "gpt-4-0613 (GPT-4-0613 via ChatCompletion API); GPT-3.5-turbo com fine-tuning em 98 exemplos de código Scratch",
+      "estado": "OK",
+      "evidencia": "p. 10 (13658): \"we chose the state-of-the-art GPT-4-0613 model to generate responses\"; p. 9: \"We employ the GPT-3.5-turbo model as the basis for our fine-tuning process\"",
+      "obs": "Para a anotação de relações o texto diz apenas 'GPT-3.5' (p. 8), sem variante explícita."
+    },
+    "Tarefa pedagógica": {
+      "valor": "tutoria/guia por diálogo para decompor tarefas em mapa mental alinhado a objetivos do professor; sugestões de lógica e geração de blocos de código Scratch (scaffolding); explicação/anotação de relações entre nós e destaque de blocos relevantes aos objetivos; geração de materiais multimodais (imagens, áudio) para projetos criativos",
+      "estado": "OK",
+      "evidencia": "p. 6 (13654): \"the system guides students in task breakdown, sparks creativity, and offers coding implementation suggestions based on the learning goals set by the teacher\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Ensino Fundamental – anos iniciais",
+      "estado": "OK",
+      "evidencia": "p. 11 (13659): \"The participants were 24 fifth-grade students\"; \"The participants' ages ranged from 10 to 11 years.\"",
+      "obs": "Termo original: 'fifth-grade elementary school students' em 'primary school classroom' (Shenzhen, China); 5º ano corresponde aos anos iniciais."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Programação criativa visual com Scratch em sala de aula de escola primária (Shenzhen, China), alunos já com um semestre de curso de Scratch; N=24; duas sessões de ~80 min com intervalo de uma semana (within-subject, contrabalanceado); estudo de longo prazo com 3 alunos em curso de 4 semanas (uma aula por semana); entrevistas com 6 educadores",
+      "estado": "OK",
+      "evidencia": "p. 11 (13659): \"This study took place in a primary school classroom in Shenzhen, China, during the winter of 2023, involving 24 fifth-grade students\"; \"Each session lasted about 80 min\"; \"a four-week one-on-three course, with one lesson per week\"",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] todos os 24 alunos cumpriram os objetivos de aprendizagem com MindScratch vs. 13 com Scratch; [medido] maior consistência com objetivos, originalidade e criatividade nos projetos (avaliação de especialistas); [medido] maior qualidade de código/CT no Dr.Scratch (total 14,17 vs. 9,96); [medido] mapas mentais mais ricos (52,45 nós vs. 35 na linha de base); [percebido] melhor apoio criativo (CSI: colaboração, exploração, expressividade, imersão, resultados valem o esforço); [percebido] melhora autodeclarada de habilidades de PC em 3 alunos após 4 semanas; [percebido] sugestões de código ajudaram quando não sabiam quais blocos usar; [percebido pelos educadores] uso mais controlável de LLM que ChatGPT, guia passo a passo, reduz carga cognitiva e carga docente",
+      "estado": "OK",
+      "evidencia": "p. 13 (13661): \"All 24 students who used MindScratch completed the teacher's pre-defined tasks ... only 13 students using Scratch achieved the learning objectives\"; p. 14 (13662): \"MindScratch provided better creative support\"; p. 15 (13663): \"MindScratch is a more controllable way for elementary students to use large models\"",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] respostas incorretas e erros ainda inevitáveis; [LLM] pouco suporte a algoritmos avançados/estruturas de dados nos blocos gerados; [LLM] problemas de parsing do pseudocódigo em relações aninhadas; [LLM] filtro de moderação pode ser influenciado por vieses dos dados de treino; [estudantes] tendência a acreditar em tudo que o LLM diz, sobretudo alunos com base fraca; [estudantes] possível mau uso da ferramenta; [estudantes] foco em desenhar ou ajustar prompts negligenciando o treino de programação; [estudo] faixa etária fixa (10–11 anos) e alunos já com noções de Scratch; [estudo] sistema não considera o desenvolvimento cognitivo/capacidade da criança; [estudo] sem efeito significativo em controle de fluxo e pensamento crítico; [estudo] ferramenta não avalia nem dá feedback sobre projetos concluídos e só suporta Scratch; [estudo] privacidade de dados em eventual painel do professor",
+      "estado": "OK",
+      "evidencia": "p. 15 (13663): \"T3 was concerned about students 'believing anything the large language model says.'\"; p. 16 (13664): \"our user study mainly focused on a fixed age group of 10- to 11-year-olds\"; p. 13: \"We do not observe a significant effect on the difference in flow control\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — qualidade de código/PC nos projetos (Dr.Scratch), avaliação de especialistas e escala de habilidades de PC pré/pós em 3 alunos",
+      "estado": "OK",
+      "evidencia": "p. 12 (13660): \"it assesses code quality by quantifying seven computational thinking dimensions\"; \"To investigate the long-term impact of MindScratch on students' CT skills, we employ a 5-point Likert scale revised CT skills survey\"",
+      "obs": "As medidas de desempenho são sobre artefatos produzidos com a ferramenta disponível (desempenho com apoio, não aprendizagem independente), e o pré/pós de PC é escala Likert autodeclarada com apenas 3 alunos. Também foram avaliadas percepções (CSI) e entrevistas.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — qualidade de código/PC nos projetos (Dr.Scratch), avaliação de especialistas e escala de habilidades de PC pré/pós em 3 alunos"
+      }
+    },
+    "Método de avaliação": {
+      "valor": "Estudo within-subject contrabalanceado (MindScratch × Scratch) com teste t pareado e correção de Bonferroni; rubrica Dr.Scratch (7 dimensões de PC); avaliação de 3 especialistas em Likert de 5 pontos (consistência, qualidade, originalidade, criatividade; ICC=0,78); contagem de nós do mapa mental; Creativity Support Index; pré e pós-teste com escala de habilidades de PC (Korkmaz & Bai) em 3 alunos após curso de 4 semanas; entrevistas baseadas em artefatos",
+      "estado": "OK",
+      "evidencia": "p. 12 (13660), Tabela 3 e Seção 5.4: \"The paired t-test was used to investigate the differences between Scratch and MindScratch. A Bonferroni correction is applied\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "positivo (com exceções). Especialistas (MindScratch vs. Scratch): originalidade 4,38 vs. 2,48 (t=6,86; p=0,000); consistência 4,25 vs. 3,0 (t=5,32; p=0,000); criatividade 4,13 vs. 2,91 (t=7,60; p=0,000); qualidade 4,10 vs. 4,04 (t=1,30; p=0,83, sem diferença). Objetivos cumpridos: 24/24 vs. 13/24. Dr.Scratch total 14,17 (DP 4,14) vs. 9,96 (DP 4,46), t=6,44, p=0,000; abstração p=0,039; paralelismo p=0,011; lógica p=0,000; sincronização p=0,016; interatividade p=0,005; dados p=0,049; controle de fluxo sem diferença (t=2,07; p=0,399). Nós do mapa mental: 52,45 (DP 6,93) vs. 35. PC pré→pós (3 alunos): P3 3,4→3,9; P4 3,9→4,05; P21 3,65→3,95; sem melhora em pensamento crítico. CSI: colaboração 3,98 vs. 2,83 (p=0,005); exploração 3,90 vs. 2,94 (p=0,035); expressividade 3,94 vs. 3,02 (p=0,011); imersão 3,67 vs. 2,83 (p=0,005); resultados valem o esforço 4,19 vs. 3,23 (p=0,003); prazer 3,73 vs. 3,35 (p=0,59, n.s.)",
+      "estado": "OK",
+      "evidencia": "p. 13 (13661), Tabelas 4 e 5: \"For the total score, the mean for MindScratch was 14.17 (SD = 4.14), while that for Scratch was 9.96 (SD = 4.46)\"; p. 14 (13662), Fig. 6 e Tabela 6: \"MindScratch does not show significance in the development of critical thinking.\"",
+      "obs": "Direção geral positiva segundo os autores; sem diferença em qualidade, controle de fluxo, prazer e pensamento crítico. Números copiados das Tabelas 4–6 e do texto."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "planejamento/decomposição; escrita de código; explicação/compreensão de código; outra (criação de materiais multimídia: personagens, imagens e sons para o projeto)",
+      "estado": "OK",
+      "evidencia": "p. 8 (13656): \"(1) Crafting questions that guide students in breaking down tasks ... (2) Formulating questions that help students create materials ... (3) Offering help with programming logic or generating code\"",
+      "obs": "A explicação ocorre via anotação de relações entre nós e destaque de blocos ligados aos objetivos (p. 7–9)."
+    },
+    "Papel da LLM": {
+      "valor": "tutor/guia com scaffolding (agente conversacional que faz perguntas e oferece opções); gerador de sugestões de lógica e blocos de código; anotador/explicador do mapa mental; tradutor de pedidos dos alunos em prompts para geração de imagem e áudio",
+      "estado": "OK",
+      "evidencia": "p. 2 (13651): \"Guided by an LLM-driven conversational agent, MindScratch provides students with controlled learning guidance rather than simply answering all of their questions.\"",
+      "obs": "Na construção, os autores usam role-playing para que o LLM aja 'as both an educator and a child's assistant' (p. 9)."
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 7 (13655): \"at no point does MindScratch generate a complete code solution directly; instead, it offers logic suggestions and key code blocks.\"",
+      "obs": "LLM configurado com os objetivos do professor como prompt de sistema, prompts por etapa e modelo ajustado; responde em formato de múltipla escolha/perguntas. Resta ao aluno: escolher/adicionar nós ao mapa mental, desenhar e descrever materiais, decidir a lógica e implementar e montar o programa à mão no Scratch, pedindo sugestões quando necessário."
+    },
+    "Competência-alvo": {
+      "valor": "pensamento computacional; criatividade (programação criativa alinhada aos objetivos de aprendizagem)",
+      "estado": "OK",
+      "evidencia": "p. 11 (13659): \"RQ2: How does MindScratch enhance the students' project code quality and computational thinking skills\"; \"RQ3: How does MindScratch provide creative support\"",
+      "obs": ""
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores não declaram mudança no que é ensinado por causa da LLM; discutem apenas design da ferramenta e papel do professor (foco em feedback)."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há mudança na forma de avaliar alunos atribuída à LLM. Educadores sugerem cursos e quizzes antes de usar a ferramenta e um painel de monitoramento; trabalhos futuros citam ferramentas de avaliação automática de projetos (p. 16), mas não como mudança de avaliação motivada pela LLM."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 4 (13652): \"Over-reliance on GAI may also reduce students' critical thinking\"; p. 15 (13663): \"T3 was concerned about students 'believing anything the large language model says.'\"",
+      "obs": "Mencionada como risco na revisão de literatura (Seção 2.1) e nas preocupações dos educadores (Seção 6.4.4: mau uso, limitar gerações diárias; Seção 6.4.3: foco em prompts negligenciando programação). Não foi medida nem analisada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — condição de linha de base no Scratch original (sem LLM), com os mesmos alunos e as mesmas avaliações (especialistas, Dr.Scratch); projetos no Scratch tiveram pontuações menores (ex.: Dr.Scratch 9,96 vs. 14,17; 13/24 vs. 24/24 cumpriram objetivos)",
+      "estado": "OK",
+      "evidencia": "p. 10 (13658): \"we conducted a within-subject study, using the original Scratch platform as a baseline\"",
+      "obs": "Trata-se de condição de comparação sem ferramenta, não de pós-teste sem LLM após uso. O pré/pós de PC (3 alunos) é escala autodeclarada."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 11 (13659): \"Before and after the course started, we conducted pre- and post-tests on them using a CT skills survey\"",
+      "obs": "Há acompanhamento de 4 semanas com pré e pós-teste ao fim do curso, mas nenhuma medida tardia após o término da intervenção."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 11 (13659): \"All participants had already completed a semester-long Scratch course.\"",
+      "obs": "Amostra homogênea (5º ano, 10–11 anos, mesma professora); idade e experiência prévia só descrevem a amostra. Limitações apontam a falta de variação de idade (p. 16)."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator do estudante foi analisado. Educador T1 menciona maior risco para alunos com base fraca, mas sem análise."
+    }
+  },
+  "leitura": {
+    "paginas": 20,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Apêndice A, Tabela A1 (p. 20): capturas de tela do código Scratch em resolução baixa; descrições e objetivos legíveis"
+    ]
+  }
+}

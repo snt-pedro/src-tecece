@@ -1,0 +1,147 @@
+{
+  "artigo": "26",
+  "arquivo": "26-Empirical insights into the influence of ChatGPT-facilitated programming on primary learners' performances a mixed methods approach.pdf",
+  "titulo": "Empirical insights into the influence of ChatGPT-facilitated programming on primary learners' performances: a mixed methods approach",
+  "leitura": {
+    "paginas": 21,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 'Instructional procedures and platform'",
+      "trecho": "\"The right section integrates ChatGPT (gpt-3.5-turbo) as an instructional assistant.\"",
+      "obs": "ChatGPT integrado à plataforma própria CodewithAI."
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 'Instructional procedures and platform'",
+      "trecho": "\"integrates ChatGPT (gpt-3.5-turbo) as an instructional assistant\"",
+      "obs": ""
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 'Instructional procedures and platform'; p. 8, Tabela 2",
+      "trecho": "\"learners in the CFP class utilized ChatGPT to complete their programming tasks and could request assistance when needed.\"",
+      "obs": "Apoio/feedback durante a prática de programação (explicar saída do console, explicar código, avaliar correção do código, responder perguntas)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 'Research context and participants'",
+      "trecho": "\"Participants were students from two randomly selected sixth-grade classes, aged between 11and 13 years.\"",
+      "obs": "Escola primária pública na China; corresponde a Ensino Fundamental (LDB)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 'Research context and participants'",
+      "trecho": "\"The study was conducted within a compulsory course titled Information Science and Technology at a public primary school in eastern China\"",
+      "obs": "Programação em Python, conteúdo exigido pelo currículo nacional."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10, Results e Tabela 3; p. 11, Tabela 6; p. 14, Theme 3",
+      "trecho": "\"a statistically significant difference in post-test scores was observed between the two learning modes (t = -2.11, p=0.039)\"",
+      "obs": "Também maior confiança (p=0.036) e feedback imediato percebido pelos alunos."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 14, Theme 3; p. 15, Discussion",
+      "trecho": "\"they also expressed dissatisfaction with the CodewithAI platform, citing issues such as unstable performance, lengthy responses, the absence of voice interaction\"",
+      "obs": "p. 15 também: ChatGPT dava soluções diretas, o que \"may have undermined their independent thinking\"; sem ganho significativo em CTS."
+    },
+    "Avaliação de impacto (sim/não)": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 'Data collection and analysis approaches'",
+      "trecho": "\"First, pre- and post-tests were conducted to assess learners' programming knowledge and skills.\"",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7-9, Seção 'Data collection and analysis approaches'; Tabela 1",
+      "trecho": "\"The programming knowledge test consisted of 14 multiple-choice questions ... The independent t-test was used to compare post-test scores\"",
+      "obs": "Quase-experimento com grupo controle (SDP, n=35) e experimental (CFP, n=36); escala CTS (19 itens, α=0.946), survey de atitudes, LsA de logs, análise temática. Resumo diz alunos 'randomly assigned', mas a atribuição foi por turma."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10, Tabela 3; p. 12, Tabela 6",
+      "trecho": "\"Post-test scores SDP 79.39 16.32 ... CFP 86.11 9.50 -2.11* 0.039\"",
+      "obs": "Ganho (pós-pré) em conhecimento não significativo (p=0.323); CTS sem diferença (p=0.850)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Tabela 2; p. 10, Results",
+      "trecho": "\"learners primarily used the tool to seek explanations for console output (ECO; frequency=131)\"",
+      "obs": "Depurar (explicar erros), compreender/explicar código (ECC), testar correção (SCC), perguntas livres (RoQ). Escrever código feito pelo aluno no editor."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 'Instructional procedures and platform'; p. 8, Tabela 2",
+      "trecho": "\"A learner submits their current code to ChatGPT to test its correctness.\"",
+      "obs": "Assistente instrucional/tutor que explica código e erros e também avaliador de correção."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 'Instructional procedures and platform'",
+      "trecho": "\"ChatGPT is configured solely to answer programming-related questions ... the platform has implemented a copy-paste restriction\"",
+      "obs": "Também botões pré-definidos e prompts ajustados pelos pesquisadores. Apesar disso, p. 15 relata que o ChatGPT fornecia soluções diretas."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Tabela 1 e texto",
+      "trecho": "\"the skills measure included five dimensions (see Table 1): ... (abstraction, ... decomposition), ... (algorithmic thinking), ... (evaluation), and ... (generalization)\"",
+      "obs": "Conhecimento de programação, pensamento computacional (CTS) e atitudes (confiança, gosto, interesse futuro)."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5-6, Seção 'Instructional procedures and platform'",
+      "trecho": "\"identical teaching materials and lesson plans were used across both classes\"; \"the instructor introduced the CRISPE framework\"",
+      "obs": "Conteúdo igual nas duas turmas; o único acréscimo ligado à LLM foi a introdução de framework de prompts (CRISPE) na sessão inicial da turma CFP."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Methodology (p. 5-9), Discussion/Implications (p. 14-17) e Limitações (p. 18) alguma alteração no método de avaliar alunos por causa da LLM; o artigo só descreve os instrumentos da pesquisa, sem tratar do tema."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 15, Discussion 'Learners' programming knowledge and skills'",
+      "trecho": "\"their frequent reliance on ChatGPT reduced opportunities for problem-solving, potentially limiting gains in CTS\"",
+      "obs": "A dependência aparece como interpretação na Discussão, apoiada nos logs de comportamento, mas não é objetivo nem análise explícita do estudo (RQs não a incluem). Conservadoramente AMBIGUO."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Fig. 2; p. 10, Tabela 3",
+      "trecho": "\"Practice and Production (25 min): students complete programming tasks using IDLE and seek assistance from website resources.\"",
+      "obs": "Grupo controle (SDP) sem LLM com pós-teste final comparado. O artigo não diz se a turma CFP fez o pós-teste sem acesso ao ChatGPT."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 18, Seção 'Conclusion, limitations, and future directions'",
+      "trecho": "\"the relatively short duration (ten weeks) may introduce bias and limit the ability to capture longer-term learning trends\"",
+      "obs": "Valor negativo: pós-teste apenas na semana 10, sem pós-teste tardio."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 5, 'Research context and participants'; p. 9, entrevistas",
+      "trecho": "\"selected for semi-structured interviews using stratified random sampling, ensuring representation of both high- and low-achieving learners\"",
+      "obs": "Gênero, idade e experiência prévia (todos novatos) são só descritos; nível de desempenho é usado só na amostragem das entrevistas. Nenhuma análise por esses fatores."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Results (p. 10-14), Tabelas 3-7 e Discussion (p. 14-17) resultados separados por gênero, desempenho prévio ou outro fator; não há."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "ChatGPT com variante gpt-3.5-turbo explicitamente informada."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Apoio à prática de programação em Python, 6º ano do Ensino Fundamental, disciplina Information Science and Technology."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios (conhecimento, confiança, feedback imediato) e limitações (respostas longas, soluções diretas, sem ganho em CTS) reportados."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Quase-experimento com pré/pós-teste e t-tests, resultados numéricos nas Tabelas 3 e 6."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades mediadas, papel da LLM e restrições da plataforma (botões, só programação, bloqueio de copiar/colar) descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competências-alvo claras (conhecimento, CT, atitudes); mudança de avaliação não tratada, mas é item complementar."},
+    "QP7": {"veredito": "PARCIAL", "justificativa": "Há grupo controle sem LLM no pós-teste, mas a dependência só aparece como interpretação na Discussão; retenção não medida."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Características dos alunos só descritas, sem análise de moderação nem efeito diferencial."}
+  }
+}

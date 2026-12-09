@@ -1,0 +1,173 @@
+{
+  "artigo": "58",
+  "arquivo": "58-Persona-Conditioned LLM Interaction for Software Engineering Education (Extended Abstract).pdf",
+  "titulo": "Persona-Conditioned LLM Interaction for Software Engineering Education (Extended Abstract)",
+  "leitura": {
+    "paginas": 5,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Figura 1 (p. 3): texto interno da captura de tela pequeno/pouco legível; não é decisivo para os itens"
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seções 2.3 e 2.4; p. 3, Seção 3.1",
+      "trecho": "explanations are generated using OpenAI's gpt-5 model",
+      "obs": "Roteamento com gpt-5-mini; baseline é a interface pública do ChatGPT."
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 2, Seções 2.3–2.4; p. 3, Seção 3.1",
+      "trecho": "participants interacted with the publicly available ChatGPT interface using the default neutral assistant configuration",
+      "obs": "Ferramenta: gpt-5 e gpt-5-mini (versões informadas). Baseline ChatGPT sem versão/modelo informado."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo; p. 3, Seção 3.2",
+      "trecho": "routes learner questions to an appropriate SE expert persona and generates concise, persona-conditioned explanations",
+      "obs": "Explicações sob demanda (help-seeking just-in-time) de conceitos de ES."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção 3.1",
+      "trecho": "24 undergraduate students (17 male, 7 female) enrolled in a junior-level SE course at Boston University",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seções 3.1 e 3.2",
+      "trecho": "junior-level SE course ... after participants had completed course modules on software design and software testing",
+      "obs": "Tarefas: Design by Contract, testes caixa-preta/branca, padrões de projeto, padrões de codificação."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3.4",
+      "trecho": "Participants reported significantly higher engagement when using the persona-conditioned voice mentor (mean = 4.46, SD = 0.51)",
+      "obs": "Também maior utilidade percebida, compreensão percebida e preferência de 79%."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3.4 e Seção 4; p. 5",
+      "trecho": "Participants preferring the baseline emphasized efficiency and speed for simple or narrowly factual queries",
+      "obs": "Sem ganho de recordação; possível efeito de novidade; amostra pequena, exposição curta, instituição única; medidas autorrelatadas."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3.3",
+      "trecho": "Short-term learning was assessed using an eight-item multiple-choice knowledge check administered after each condition",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção 3.2; p. 4, Seção 3.3",
+      "trecho": "within-subjects experimental design in a controlled laboratory setting, with counterbalancing",
+      "obs": "Quiz de 8 itens após cada condição; questionário Likert; testes pareados com tamanho de efeito."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3.4 (Knowledge Check)",
+      "trecho": "mean score of 6.92/8 under the persona-conditioned condition and 6.63/8 under the baseline condition (p = 0.62)",
+      "obs": ""
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3, Seção 3.2",
+      "trecho": "comprised ten prompts spanning three categories: conceptual understanding ... practical guidance ... and rationale-oriented questions",
+      "obs": "A LLM media compreensão de conceitos de ES por perguntas; não há atividade do processo de programar (escrever, depurar, testar código) explicitamente mediada."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo; p. 4, Seção 3.4",
+      "trecho": "persona-conditioned voice mentor",
+      "obs": "Tutor/mentor explicador com persona de especialista em ES."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 2, Seção 2.4; p. 3–4, Seção 3.2",
+      "trecho": "Explanations are intentionally constrained to fewer than 500 words and presented in conversational form",
+      "obs": "Há restrição da saída (prompt de sistema, persona, <500 palavras) e tarefas predefinidas; não fica claro se o uso pelo aluno foi limitado/guiado além disso; baseline em configuração padrão livre."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1, Seção 1; p. 4, Tabela 1",
+      "trecho": "Understanding | Self-reported conceptual understanding",
+      "obs": "Alvo implícito é compreensão conceitual de ES/modelos mentais; o artigo não declara uma competência a desenvolver de forma explícita, foca em engajamento e utilidade percebida."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em todas as seções (1–5) menções a alteração do que é ensinado por causa da LLM; não há."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nas Seções 3–5 menções a alteração da forma de avaliar estudantes no curso; o quiz é instrumento de pesquisa, não mudança de avaliação."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 5, Seção 4",
+      "trecho": "suggesting that the approach enhances engagement and clarity without inflating certainty or encouraging over-reliance",
+      "obs": "Over-reliance aparece só como interpretação da escala de confiança na Discussão; não há análise ou medida específica de dependência."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 4, Seção 3.3",
+      "trecho": "eight-item multiple-choice knowledge check administered after each condition",
+      "obs": "Não informa se o quiz foi feito sem acesso à ferramenta; ambas as condições usam LLM (não há grupo sem LLM)."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 5",
+      "trecho": "Future work should prioritize longitudinal classroom deployments to examine whether the observed experiential effects persist over time",
+      "obs": "Valor negativo: só medida de curto prazo; retenção indicada como trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 3, Seção 3.1",
+      "trecho": "All participants reported prior experience using LLM-based tools (e.g., ChatGPT) for learning or programming-related tasks",
+      "obs": "Gênero e experiência prévia apenas descritos; nenhum fator analisado como moderador."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nos Resultados (3.4) e Discussão (4) comparações por gênero, experiência ou outro fator; não há."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "gpt-5 e gpt-5-mini identificados; versão do ChatGPT baseline não informada (item complementar)."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (explicações conceituais sob demanda) e nível (graduação, curso de ES) claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios (engajamento, utilidade) e limitações (sem ganho de recordação, preferência pelo baseline em consultas simples) reportados."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Quiz de 8 itens em desenho within-subjects com resultados numéricos (sem diferença significativa)."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Papel de mentor claro; atividade do processo de programar e grau de restrição do uso ambíguos."
+    },
+    "QP6": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Competência-alvo só implícita (compreensão conceitual); mudanças de conteúdo e avaliação ausentes."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência só comentada na Discussão; não se sabe se o quiz foi sem LLM; retenção não medida (declarado)."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Características dos participantes apenas descritas, sem análise de moderação."
+    }
+  }
+}

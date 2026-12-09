@@ -1,0 +1,202 @@
+{
+  "artigo": "52",
+  "arquivo": "52-Learning by teaching with ChatGPT The effect of teachable ChatGPT agent on programming education.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Learning by teaching with ChatGPT: The effect of teachable ChatGPT agent on programming education",
+      "estado": "OK",
+      "evidencia": "p. 163 (p. 1 do PDF), título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Chen, A.; Wei, Y.; Le, H.; Zhang, Y.",
+      "estado": "OK",
+      "evidencia": "p. 163 e p. 184, \"How to cite this article: Chen, A., Wei, Y., Le, H., & Zhang, Y. (2026).\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 163, rodapé: \"Br J Educ Technol. 2026;57:163–184.\"",
+      "obs": "Recebido em 17/10/2024; aceito em 15/07/2025; publicado no volume 57 (2026). Coleta em julho–agosto de 2024."
+    },
+    "Veículo": {
+      "valor": "British Journal of Educational Technology",
+      "estado": "OK",
+      "evidencia": "p. 163: \"British Journal of Educational Technology\"; DOI: 10.1111/bjet.70001",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "experimento",
+      "estado": "OK",
+      "evidencia": "p. 169, Participants: \"participants who registered in July were assigned to the control group (CG) (N=21)... While this allocation was not strictly randomized\"",
+      "obs": "Os autores chamam o estudo de 'experiment', mas o desenho tem grupo controle e experimental com alocação não aleatória (por mês de inscrição), com pré e pós-teste; por isso classificado como quase-experimento.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "quase-experimento"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT",
+      "estado": "OK",
+      "evidencia": "p. 170: \"we used the better version of ChatGPT, that is, gpt-4, for our experiment\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "valor": "GPT-4 (\"gpt-4\")",
+      "estado": "OK",
+      "evidencia": "p. 170: \"we used the better version of ChatGPT, that is, gpt-4, for our experiment\"",
+      "obs": "Não há identificação de snapshot/data do modelo."
+    },
+    "Tarefa pedagógica": {
+      "valor": "agente ensinável (aprender ensinando): a LLM simula um aluno que pede ajuda e gera código a partir das explicações do estudante",
+      "estado": "OK",
+      "evidencia": "p. 170: \"To better design ChatGPT to act as a real student seeking help from teachers (participants), we adopted the theoretical help-seeking process model\"",
+      "obs": "Prompt baseado no modelo de help-seeking de Nelson-Le Gall (1981); o prompt está no Apêndice (material suplementar, não incluído no PDF)."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 169: \"we specifically recruited students from the Department of Computer Science and Technology in the university... between the ages of 18 and 27\"",
+      "obs": "Termo original: 'students from the Department of Computer Science and Technology in the university'. O artigo não diz se são de graduação ou pós-graduação; faixa etária 18–27 (média 21,2).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mapeamento do nível de ensino",
+        "regra": "Mapeamento pela série/idade (LDB); “university” → graduação; sem série nem idade: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Educação Superior – graduação"
+      }
+    },
+    "Disciplina ou contexto": {
+      "valor": "Atividade online fora de disciplina: aprendizagem do algoritmo de backtracking e programação em C++ com o problema das N rainhas; N=41 (GE=20, GC=21); sessão única: pré-teste 40 min, vídeos 30 min, prática de programação 60 min, pós-teste 40 min; julho–agosto de 2024",
+      "estado": "OK",
+      "evidencia": "p. 169: \"the 'N queens' puzzle of AI algorithm learning, which includes algorithm knowledge learning and C++ programming learning\"; p. 172, Figura 3: \"(30 minutes)\", \"(60 minutes)\", \"(40 minutes)\"",
+      "obs": "Estudantes de Ciência da Computação de uma universidade chinesa (afiliações dos autores na China); recrutamento voluntário. Submissões avaliadas por plataforma de juiz online."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] maior ganho de conhecimento (média ajustada GE 11,86 × GC 10,53; F=35,54; η²=0,74); [medido] código/pseudocódigo mais claro (F=7,39; η²=0,37) e mais legível (F=4,32; η²=0,26); [medido] maior autoeficácia (F=37,26; p<0,001; η²=0,75); [medido] maior uso de estratégias cognitivas (F=18,97; p<0,001; η²=0,61); [interpretação dos autores] diálogo em linguagem natural leva a explicar, refinar e revisar a compreensão (processamento mais profundo); [interpretação dos autores] o aluno planeja e decompõe a tarefa ao ensinar, favorecendo estratégias de SRL",
+      "estado": "OK",
+      "evidencia": "p. 174: \"EG had a higher adjusted average score than CG (11.86>10.53)\"; p. 175: \"achieved significantly higher scores in self-efficacy (F=37.26, p<0.001, η2=0.75), and cognitive strategies\"; p. 176: \"learners engaged in an active process of explaining, refining and revising their understanding\"",
+      "obs": "Benefícios interpretativos derivam da discussão; o estudo não coletou percepções dos alunos."
+    },
+    "Limitações reportadas": {
+      "valor": "[estudo] amostra pequena; [estudo] foco em resultados de curto prazo, sem retenção; [estudo] não diferenciou dados demográficos (idade, formação, gênero); [estudo] mesmos itens no pré e pós-teste (efeito de reatividade); [estudo] não investigou percepções dos alunos sobre o papel do ChatGPT; [estudo] ausência de dados qualitativos/entrevistas; [estudo] alocação não estritamente aleatória; [LLM] erros do ChatGPT aleatórios e não representativos de equívocos típicos, sem ganho em corretude; [LLM] alucinação/geração de conteúdo errado; [LLM] inconsistência das respostas; [LLM] falta de transparência ('black-box'); [LLM] raramente contesta a orientação do aluno, podendo reforçar equívocos; [estudantes] iniciantes podem ter dificuldade em avaliar e corrigir respostas da IA; [estudantes] risco de dependência excessiva e prejuízo a habilidades de comunicação; [estudantes] risco de mau uso (TAs para monitoramento/avaliação de desempenho)",
+      "estado": "OK",
+      "evidencia": "p. 180: \"conducted with a relatively small sample size\"; \"without considering the long-term retention\"; p. 177: \"the errors that emerged from ChatGPT's responses were often random and not representative of typical programming misconceptions\"; p. 179: \"novice learners may struggle to assess and correct AI responses\"; \"such as over-reliance\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — conhecimento (teste de backtracking/N rainhas), habilidade de programação (teste de pseudocódigo) e SRL",
+      "estado": "OK",
+      "evidencia": "p. 168: \"RQ1: What impact does the Teachable ChatGPT Agent have on learners' knowledge gains? RQ2: ... programming skills?\"",
+      "obs": ""
+    },
+    "Método de avaliação": {
+      "valor": "Grupo controle (vídeos + programar sozinho) × grupo experimental (vídeos + ensinar o ChatGPT); pré e pós-teste com os mesmos itens: teste de conhecimento (15 questões de escolha única, α=0,82), teste de pseudocódigo avaliado por dois avaliadores com rubrica (clareza, corretude, legibilidade; escala 1–5) e questionário SRL adaptado do MSLQ (20 itens Likert); ANCOVA com pré-teste como covariável",
+      "estado": "OK",
+      "evidencia": "p. 172: \"The knowledge test consists of 15 single choice questions\"; p. 173: \"The pseudocodes were evaluated by two experienced scorers, focusing on three key aspects: clearness, correctness and readability\"; p. 174: \"analysis of covariance (ANCOVA), with pretest scores as the covariate\"",
+      "obs": "Diálogos com o ChatGPT foram registrados em logs para análise qualitativa (Apêndice, não incluído no PDF)."
+    },
+    "Resultados reportados": {
+      "valor": "misto (predominantemente positivo). Conhecimento: GE M=11,90 (DP 2,09; ajustada 11,86) × GC M=10,76 (DP 1,02; ajustada 10,53); F=35,54; η²=0,74 — positivo. Pseudocódigo: clareza GE 4,20 × GC 3,29 (F=7,39; η²=0,37) — positivo; legibilidade GE 2,91 × GC 2,81 (ajustadas 2,95 × 2,83; F=4,32; p<0,01; η²=0,26) — positivo; corretude GE 3,81 × GC 3,90 (F=2,98; p>0,05; η²=0,19) — sem diferença. SRL: autoeficácia GE 3,88 × GC 3,54 (F=37,26; p<0,001; η²=0,75) e estratégias cognitivas GE 4,20 × GC 3,76 (F=18,97; p<0,001; η²=0,61) — positivo; ansiedade de teste GE 3,30 × GC 3,46 (F=1,78; η²=0,02) — sem diferença. N: GE=20, GC=21",
+      "estado": "OK",
+      "evidencia": "p. 175, Tabelas 2 e 3; p. 176, Tabela 4; p. 175: \"there was no significant difference in code correctness between the two groups (F=2.98, p>0.05, η2 =0.19)\"",
+      "obs": "Na Tabela 3 a terceira linha aparece rotulada 'Clearness', mas o texto indica que é 'readability'. O texto informa p<0,05 para conhecimento e p<0,01 para clareza, enquanto as tabelas marcam *** (p<0,001). Houve diferença significativa no pré-teste de conhecimento (t=2,37; p=0,023), controlada via ANCOVA."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "planejamento/decomposição; explicação/compreensão de código; escrita de código; depuração; reflexão/metacognição",
+      "estado": "OK",
+      "evidencia": "p. 169: \"Explain the backtracking algorithm's working principles; Guide ChatGPT in implementing checking functions; Teach how to construct the recursive structure\"; p. 178: \"one student broke down the 'N queens' problem by first teaching ChatGPT\"",
+      "obs": "O aluno explica o problema e o algoritmo, decompõe a tarefa e orienta a geração do código pela LLM; a correção dos erros do código gerado pelo agente aparece como oportunidade de depuração (limitada, segundo os autores)."
+    },
+    "Papel da LLM": {
+      "valor": "simulador de aluno (agente ensinável que pede ajuda e gera código conforme as instruções do estudante)",
+      "estado": "OK",
+      "evidencia": "p. 170: \"To better design ChatGPT to act as a real student seeking help from teachers (participants)\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 170: \"we structured ChatGPT's responses to align with each stage by prompts, making ChatGPT a more realistic help-seeker\"; \"Participants in EG were required to help the teachable ChatGPT to form correct codes\"",
+      "obs": "O ChatGPT (gpt-4) foi configurado por prompt para agir como aluno; não foi ajustado para acertar o código. Ao aluno restou explicar o problema, o backtracking e como implementar, guiar e corrigir o agente; o código final submetido ao juiz online era o gerado pelo ChatGPT. As sessões eram supervisionadas por compartilhamento de tela para evitar busca de soluções online."
+    },
+    "Competência-alvo": {
+      "valor": "conhecimento de algoritmos (backtracking/N rainhas); habilidade de programação (clareza, corretude e legibilidade do código/pseudocódigo); aprendizagem autorregulada (autoeficácia, estratégias cognitivas, ansiedade de teste)",
+      "estado": "OK",
+      "evidencia": "p. 165: \"examined learners' knowledge gains, programming skills and self-regulated learning (SRL) abilities\"",
+      "obs": ""
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores recomendam tarefas em que alunos ensinem/expliquem conceitos ao ChatGPT e tarefas com erros intencionais da IA (p. 178–179), mas isso é desenho de atividade, não mudança de conteúdo ensinado."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Rubricas e diretrizes de avaliação citadas na p. 179 são andaimes para os alunos avaliarem as respostas do ChatGPT, não mudança na avaliação dos alunos."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 179: \"interactions with these agents could lead to ethical challenges (Knight et al., 2024), such as over-reliance\"",
+      "obs": "Dependência excessiva é mencionada apenas como risco ético na seção Implications (p. 179); não foi medida nem analisada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — grupo controle sem LLM com os mesmos testes de conhecimento e de pseudocódigo; GE superior em conhecimento, clareza e legibilidade, sem diferença em corretude",
+      "estado": "OK",
+      "evidencia": "p. 170–171: \"participants in the CG learned to solve the 'N Queens' puzzle only through those instructional videos, and they needed to form the solution codes by themselves\"",
+      "obs": "O artigo não declara explicitamente se o GE tinha acesso ao ChatGPT durante o pós-teste (aplicado em plataforma de questionário online após a intervenção); a medida sem LLM é garantida pelo grupo controle."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 180: \"the study primarily focused on short-term learning outcomes without considering the long-term retention of knowledge and skills\"",
+      "obs": "Apenas pós-teste imediato."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "conhecimento prévio (pré-teste) usado como covariável na ANCOVA",
+      "estado": "OK",
+      "evidencia": "p. 174: \"ANCOVA, with pretest scores as the covariate and posttest scores as the dependent variable\"",
+      "obs": "O pré-teste foi usado apenas para controle estatístico, não para segmentar ou comparar subgrupos. Os autores declaram não ter diferenciado idade, formação e gênero (p. 180: \"the study did not differentiate between various student demographics\"). Se controle por covariável não for considerado, o valor seria 'Nenhum'.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+        "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "conhecimento prévio (pré-teste) usado como covariável na ANCOVA"
+      }
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O conhecimento prévio entrou só como covariável; não há análise de interação nem relato de ganhos diferentes conforme características dos alunos.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+        "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "Nenhum efeito diferencial reportado"
+      }
+    }
+  },
+  "leitura": {
+    "paginas": 22,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Apêndice (prompt usado e conversas registradas) citado no texto não está no PDF; está em material suplementar online"
+    ]
+  }
+}

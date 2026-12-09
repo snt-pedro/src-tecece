@@ -1,0 +1,236 @@
+{
+ "artigo": "08",
+ "arquivo": "8-Analyzing_the_Learning_Effectiveness_of_Generative_AI_for_Software_Development_for_Undergraduates_in_Sri_Lanka.pdf",
+ "campos": {
+  "Título": {
+   "valor": "Analyzing the Learning Effectiveness of Generative AI for Software Development for Undergraduates in Sri Lanka",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Autores": {
+   "valor": "Samarakoon, P.; Asanka, D.; Jayalal, S.; Jayalath, N.",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": "Sobrenome de Jayalath inferido do e-mail (jknrjayalath) e da grafia 'Nirasha Jayalath'."
+  },
+  "Ano": {
+   "valor": "2024",
+   "estado": "OK",
+   "evidencia": "p. 1, rodapé lateral: \"2024 International Research Conference on Smart Computing and Systems Engineering (SCSE)\"",
+   "obs": ""
+  },
+  "Veículo": {
+   "valor": "International Research Conference on Smart Computing and Systems Engineering (SCSE) 2024, IEEE",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Tipo de estudo": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Grupo único com pré, meio e pós-teste, sem grupo controle; os autores não declaram o tipo de estudo.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+    "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "quase-experimento"
+   }
+  },
+  "LLM utilizada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "O artigo não nomeia a ferramenta usada pelos participantes; ChatGPT, code-davinci-002 e gpt-3.5-turbo aparecem só na revisão de literatura.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+    "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "Generative AI (ferramenta não especificada)"
+   }
+  },
+  "Versão ou variante": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Nenhuma ferramenta ou versão especificada na metodologia."
+  },
+  "Tarefa pedagógica": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "O artigo não descreve com precisão o que a ferramenta fez.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "apoio à resolução de questões de programação orientada a objetos (geração de solução de código) no teste intermediário"
+   }
+  },
+  "Nível de ensino": {
+   "valor": "Educação Superior – graduação",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção IV.A: \"57 individuals selected from the undergraduate population of the Department of Industrial Management\"",
+   "obs": "Termo original: undergraduate."
+  },
+  "Disciplina ou contexto": {
+   "valor": "Programação orientada a objetos (linguagem livre; Java preferida por 70,2%); Department of Industrial Management, University of Kelaniya, Sri Lanka; N=57; duração NÃO INFORMADA",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção IV.A",
+   "obs": "Duração da intervenção e intervalo entre os testes não informados.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Contexto incompleto (duração, N por fase) ou com números divergentes",
+    "regra": "Partes ausentes ficam como NÃO INFORMADO no próprio valor; divergências do artigo ficam em obs.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "Programação orientada a objetos (linguagem livre; Java preferida por 70,2%); Department of Industrial Management, University of Kelaniya, Sri Lanka; N=57; duração NÃO INFORMADA"
+   }
+  },
+  "Benefícios reportados": {
+   "valor": "[medido] aumento da média de 11,54 (pré) para 14,49 (meio) e 13,66 (pós) em 18 pontos; [medido] N-Gain 0,33 (ganho médio); [medido] 66,7% dos participantes com ganho; [percebido pelos autores] melhora da proficiência em programação",
+   "estado": "OK",
+   "evidencia": "p. 4-5, Seção IV.B-C: \"Computed at 0.33, this figure denotes a moderate gain in learning\"",
+   "obs": ""
+  },
+  "Limitações reportadas": {
+   "valor": "[estudo] amostra restrita a um departamento, com pouca diversidade; [estudo] poucas variáveis demográficas analisadas (faltam origem socioeconômica, experiência prévia em programação, preferências de aprendizagem); [estudo] avaliações centradas em critérios específicos, que limitam o escopo de habilidades avaliado",
+   "estado": "OK",
+   "evidencia": "p. 6, Seção V.B: \"The sample dataset, constrained to the department, poses a limitation on the diversity of participants.\"",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "valor": "Sim",
+   "estado": "OK",
+   "evidencia": "p. 3-4, Seção III: pré, meio e pós-teste; N-Gain",
+   "obs": "Avaliou desempenho em programação (18 critérios de revisão de código)."
+  },
+  "Método de avaliação": {
+   "valor": "Pré-teste (sem IA generativa), teste intermediário (com IA generativa) e pós-teste, aplicados no Google Classroom; revisão manual de código por uma demonstradora com 18 critérios (nota máx. 18); cálculo do N-Gain; sem grupo controle",
+   "estado": "OK",
+   "evidencia": "p. 3-4, Seção III: \"evaluation was based on a transparent set of 18 criteria\"",
+   "obs": ""
+  },
+  "Resultados reportados": {
+   "valor": "Direção: positivo. Médias: pré 11,54, meio 14,49, pós 13,66 (de 18). N-Gain 0,33 (ganho médio). 66,7% tiveram ganho (28,9% baixo, 57,9% médio, 13,2% alto), 8,8% sem mudança e 24,6% com queda. N=57. Sem teste de significância estatística.",
+   "estado": "OK",
+   "evidencia": "p. 4-5, Seção IV.B-C",
+   "obs": "Na Fig. 3 o rótulo 'Score' (24,6%) provavelmente se refere a queda; leitura inferida do texto. Os autores falam em impacto 'significativo' sem teste estatístico."
+  },
+  "Atividade do aprendiz mediada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "O artigo não detalha em que etapas a ferramenta interveio.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "escrita de código; planejamento/decomposição (resolução de problemas)"
+   }
+  },
+  "Papel da LLM": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Papel não descrito explicitamente.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "ferramenta de apoio à resolução de problemas / gerador de código (não detalhado)"
+   }
+  },
+  "Grau de restrição": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há descrição de restrições ou orientação sobre o uso; o aluno resolveu a questão do teste intermediário com a ferramenta disponível. O que restou ao aluno não é descrito.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "livre"
+   }
+  },
+  "Competência-alvo": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Competência-alvo genérica ou não especificada",
+    "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "aprendizagem geral de programação (princípios de programação orientada a objetos; resolução de problemas)"
+   }
+  },
+  "Mudança de conteúdo declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há declaração sobre mudança de conteúdo."
+  },
+  "Mudança de avaliação declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há declaração sobre mudança no método de avaliar estudantes; só se propõe ampliar as questões de avaliação em estudos futuros."
+  },
+  "Dependência investigada": {
+   "valor": "Não",
+   "estado": "OK",
+   "evidencia": "",
+   "obs": "Dependência excessiva não é mencionada nem analisada no estudo."
+  },
+  "Desempenho medido sem LLM": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "O artigo não afirma explicitamente que o pós-teste foi feito sem a ferramenta, mas o descreve como semelhante ao pré-teste e avaliando habilidades 'post-Generative AI intervention'.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+    "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Sim — pré-teste sem IA generativa (média 11,54) e pós-teste (média 13,66)"
+   }
+  },
+  "Retenção": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Os autores falam em retenção, mas não informam o intervalo após a intervenção; não é possível confirmar medida tardia.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+    "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Não — pós-teste sem intervalo informado"
+   }
+  },
+  "Fatores do estudante analisados": {
+   "valor": "gênero; idade; nível acadêmico (Level 01/02/04); A/L stream; A/L district; linguagem de programação preferida",
+   "estado": "OK",
+   "evidencia": "p. 5-6, Tabela I: N-Gain por variável demográfica",
+   "obs": "Experiência prévia em programação aparece só como sugestão para trabalhos futuros."
+  },
+  "Efeito diferencial reportado": {
+   "valor": "Sim — N-Gain varia por grupo: gênero (M 0,31; F 0,35, ambos ganho médio); idade (22: 0,42; 23: 0,28; 24: 0,46; 25: 0,11); A/L stream (Bio 0,18; Physical 0,36; Physical com IT 0,42); distrito (Galle 0,34; Colombo 0,08; Gampaha 0,55; Kandy 0,11); nível (L01 0,32; L02 0,39; L04 0,17); linguagem (Java 0,31; Python 0,38; C# 0,10; C++ 0,58; Javascript 0,67)",
+   "estado": "OK",
+   "evidencia": "p. 5-6, Tabela I",
+   "obs": "Comparação descritiva, sem testes estatísticos; grupos pequenos."
+  }
+ },
+ "leitura": {
+  "paginas": 7,
+  "tabelas_ou_figuras_ilegiveis": []
+ }
+}

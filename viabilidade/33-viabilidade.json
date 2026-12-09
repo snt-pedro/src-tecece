@@ -1,0 +1,147 @@
+{
+  "artigo": "33",
+  "arquivo": "33-Evaluating the Impact of ChatGPT on Programming Learning Outcomes in a Big Data Course.pdf",
+  "titulo": "Evaluating ChatGPT Impact on the Programming Learning Outcomes of Students in a Big Data Course",
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção 2.1; p. 5-6, Seção 3.1",
+      "trecho": "This paper focuses on ChatGPT as it is the most widespread Generative AI tool that most of the students know and use",
+      "obs": "Numeração de páginas do PDF (p. 1 é a capa do repositório e-Archivo)."
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção 2.1",
+      "trecho": "specifically the current free version, GPT-3.5.",
+      "obs": "A versão aparece na Seção de Background, não nos Métodos; não há confirmação explícita de que todos os alunos usaram essa versão durante a atividade."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 3.1 (In-Class Exercise)",
+      "trecho": "The first step of the experiment was that they had to understand the example code with the assistance of ChatGPT, instead of with that of the teacher",
+      "obs": "Depois de entender o código-exemplo, os alunos resolviam um exercício semelhante em PySpark."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2-3, Introdução; p. 4, fim da Seção 2.2",
+      "trecho": "the authors of this paper will answer the research question through real and empirical measurements with undergraduate students.",
+      "obs": "Educação Superior – graduação. Curso optativo transversal (Digital Backpack, 3 ECTS) com alunos de cursos não técnicos e de engenharias."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Introdução; p. 4, Seção 3",
+      "trecho": "the authors run the study in the Big Data course that took place in the first 2 weeks of July 2023, with a total of 20 hours.",
+      "obs": "Curso de Big Data do programa Digital Backpack (UC3M), com níveis Entry e In-depth; exercício em PySpark."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 4 (Learning effect, Takeaway); p. 9, Tabela 4",
+      "trecho": "All the students participating in the challenge improved their knowledge of the subject. They successfully completed the exercise, and their grades improved by an average of 50%.",
+      "obs": "Benefícios vêm do ganho pré/pós-teste e de opiniões dos alunos (Tabelas 3 e 4)."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Discussão (após Tabela 4); p. 8, Discussão",
+      "trecho": "Some students believe that it is not reliable for all types of tasks, such as gathering bibliographic data",
+      "obs": "Limitações da ferramenta vêm sobretudo da opinião dos alunos (confiabilidade, conhecimento até 2021). A p. 8 levanta a hipótese de que ninguém atingiu a nota máxima por falta das explicações do professor ('only an assumption'). Limitações do estudo: amostra pequena, sem grupo de controle."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.1",
+      "trecho": "the objective was to evaluate the impact on student learning outcomes during the session and measure the improvement achieved thanks to the assistance of ChatGPT.",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5-6, Seção 3.1 (Pre-Test, Post-Test), Figura 1; p. 7, Seção 4",
+      "trecho": "The post-test was identical to the pre-test in terms of content and difficulty",
+      "obs": "Quase-experimento de grupo único com pré e pós-teste (10 min cada, Google Forms, questões de múltipla escolha) e 'learning effect' = pós − pré; questões abertas de opinião. Sem grupo de controle e sem teste estatístico descrito."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Tabela 2; p. 8, Seção 4",
+      "trecho": "Entry level 22 2.227 1.71 6.33 7.11 1.88 9 4.88 1.88 8",
+      "obs": "Médias, desvios e máximos por nível. O texto usa 'significant improvement' sem reportar teste de significância; a média de ganho (~5 pontos em 10) é descrita como 'improved by an average of 50%'."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 3.1 (guidelines)",
+      "trecho": "(d) Ask ChatGPT to explain the sample code provided line by line. (e) Ask ChatGPT to explain each action you are taking.",
+      "obs": "Principalmente compreender/explicar código; em seguida escrever código para exercício semelhante, com uso livre do chat. Não se detalha se o ChatGPT foi usado para gerar o código da solução."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 3.1; p. 8, Seção 4",
+      "trecho": "(a) Open a chat and ask ChatGPT to act as a Data Science programmer.",
+      "obs": "Papel de explicador/assistente de ensino ('teaching assistant', 'educational assistant'), substituindo a explicação do professor."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 3.1",
+      "trecho": "Subsequently, students were free to use the chat as they wanted, following the indicated guidelines or not.",
+      "obs": "Instruções de uso e exemplos de prompts fornecidos, mas uso livre; sem proibição de código pronto."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10, Conclusões; p. 3, Introdução",
+      "trecho": "This study measured the impact of ChatGPT in supporting students with different levels of programming skills in a Big Data course.",
+      "obs": "Competência descrita de forma genérica: habilidades de programação/ciência de dados (PySpark) e 'digital skills'. Não se aponta competência mais específica (ex.: depuração, metacognição)."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos, Discussão e Conclusões menção a conteúdo incluído/retirado por causa da LLM; só há troca da explicação do professor pelo ChatGPT (mudança de método, não de conteúdo) e recomendação genérica de 'review their teaching methods'."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos, Discussão e Conclusões alteração do modo de avaliar os alunos por causa da LLM; só aparece, na revisão de literatura (p. 4), referência a 'shift away from traditional assessments' de outros autores."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'dependence', 'misuse' e análises de perda de habilidade em Métodos, Resultados e Discussão; o tema só aparece no Background (p. 4, 'could negatively affect students' learning') e em falas de alunos ('not with misuse'), sem análise do estudo."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 6, Seção 3.1 (Post-Test); p. 8, Discussão",
+      "trecho": "allowing the knowledge and skills acquired during the exercise to be measured with the help of ChatGPT.",
+      "obs": "Não fica claro se o pós-teste foi feito sem acesso ao ChatGPT; a frase admite a leitura de que o teste foi feito com ajuda da ferramenta. Não há grupo de controle sem LLM ('It will be necessary to conduct a study with a control and an experimental group')."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5-6, Seção 3.1",
+      "trecho": "In total, the challenge lasted 110 minutes",
+      "obs": "Valor negativo: pré-teste, exercício e pós-teste ocorreram na mesma aula de 110 min; não há pós-teste tardio nem follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 3.2 e Tabela 1; Tabela 2",
+      "trecho": "The Entry level included 22 students whose programming level is considered practically zero",
+      "obs": "Fatores: nível/curso de origem (Entry vs In-depth, i.e., experiência prévia em programação) e frequência de uso do ChatGPT (Tabela 1)."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Tabela 2; p. 8, Seção 4 e Discussão",
+      "trecho": "the students in the advanced group were able to follow the exercise with complete autonomy, without needing help to learn how to use ChatGPT",
+      "obs": "Ganho por nível (4,88 vs 5,48) e conclusão 'regardless of their initial level of knowledge'; sem teste estatístico. Frequência de uso do ChatGPT não é relacionada ao ganho. Inconsistência terminológica: Discussão cita 'intermediate group', que não existe no desenho (apenas Entry e In-depth)."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "ChatGPT com versão GPT-3.5 declarada, embora só no Background."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (entender código-exemplo e resolver exercício PySpark), nível (graduação) e contexto (curso de Big Data) estão claros."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios (ganho pré/pós e opiniões) e limitações (confiabilidade, segundo alunos) são reportados."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Houve avaliação de impacto com pré/pós-teste de grupo único e resultados numéricos na Tabela 2, sem controle nem teste estatístico."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividade (compreender código), papel (explicador/programador de ciência de dados) e restrição (orientações, uso livre) são descritos."},
+    "QP6": {"veredito": "PARCIAL", "justificativa": "Competência-alvo é dada de forma genérica (habilidades de programação/digitais); mudanças de conteúdo e de avaliação não são mencionadas."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência não foi examinada e não fica claro se o pós-teste foi feito sem ChatGPT; não há grupo de controle."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "Compara ganhos e autonomia entre alunos com e sem experiência prévia em programação (Entry vs In-depth), de forma descritiva."}
+  }
+}

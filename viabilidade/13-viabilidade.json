@@ -1,0 +1,39 @@
+{
+  "artigo": "13",
+  "arquivo": "13-ChatGPT in Introductory Programming Counterbalanced Evaluation of CodeQuality.pdf",
+  "titulo": "ChatGPT in Introductory Programming: Counterbalanced Evaluation of Code Quality, Conceptual Learning, and Student Perceptions",
+  "leitura": {"paginas": 7, "tabelas_ou_figuras_ilegiveis": ["Figura 1 (p. 184): barras empilhadas pequenas, valores percentuais lidos apenas aproximadamente; não afeta os vereditos."]},
+  "itens": {
+    "LLM utilizada": {"estado": "SUFICIENTE", "localizacao": "p. 1, Resumo; p. 3, Tabela 1", "trecho": "students alternated between ChatGPT and non-ChatGPT conditions", "obs": ""},
+    "Versão ou variante": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei versão/GPT-3.5/GPT-4 nos Métodos (3.1-3.3), tabelas e Ameaças à validade; só aparece 'ChatGPT'."},
+    "Tarefa pedagógica": {"estado": "INCOMPLETO", "localizacao": "p. 1, Introdução; p. 4, Figura 1", "trecho": "provide real-time code generation, debugging, and explanations", "obs": "Descrição genérica do que o ChatGPT faz; Figura 1 mostra uso para 'Used to generate code', mas não se detalha a tarefa pedagógica efetivamente apoiada nos labs."},
+    "Nível de ensino": {"estado": "SUFICIENTE", "localizacao": "p. 2, Seção 3.1", "trecho": "introductory programming course at a large university ... taken primarily by first-semester freshmen", "obs": "Educação Superior - graduação (inferido de calouros/CS1 em universidade)."},
+    "Disciplina ou contexto": {"estado": "SUFICIENTE", "localizacao": "p. 2, Seção 3.1", "trecho": "foundational programming skills in the C language", "obs": "CS1 em C; labs sobre funções e estruturas."},
+    "Benefícios reportados": {"estado": "SUFICIENTE", "localizacao": "p. 1, Resumo; p. 3, Seção 4.1.2", "trecho": "Students who had access to ChatGPT produced significantly higher rubric scores for code quality and completed tasks in less time", "obs": ""},
+    "Limitações reportadas": {"estado": "INCOMPLETO", "localizacao": "p. 1, Resumo; p. 5, Seção 4.4.2", "trecho": "expressing concerns about accuracy and long-term skill development", "obs": "Preocupações dos alunos e ganho conceitual desigual são citados, mas sem detalhamento dos desafios (Figura 1 'Challenges' só em barras)."},
+    "Avaliação de impacto": {"estado": "SUFICIENTE", "localizacao": "p. 2-3, Seção 3.2; p. 3, Seção 4", "trecho": "quasi-experimental design incorporating pre- and post-surveys, programming assignments, and rubric-based evaluation", "obs": "Sim, com delineamento contrabalançado."},
+    "Método de avaliação": {"estado": "SUFICIENTE", "localizacao": "p. 3, Seções 3.2-4.1.1", "trecho": "two independent raters scored each assignment. The inter-rater agreement ... κ = 0.87", "obs": "Rubricas (Tabela 2), tempo, questões conceituais pós-tarefa, testes t e Mann-Whitney."},
+    "Resultados reportados": {"estado": "SUFICIENTE", "localizacao": "p. 3-5, Seções 4.1-4.3, Tabelas 3-6", "trecho": "significant (t = 10.71, p < 0.001, Cohen's d = 4.37)", "obs": "Resultados de rubrica, tempo e conceitos reportados com estatísticas."},
+    "Atividade do aprendiz mediada": {"estado": "INCOMPLETO", "localizacao": "p. 4, Seção 4.4.2, Figura 1", "trecho": "Usage-related items such as writing code and generating code with ChatGPT had consistently high ratings", "obs": "Não há detalhamento por atividade; depuração aparece só como benefício percebido."},
+    "Papel da LLM": {"estado": "INCOMPLETO", "localizacao": "p. 1, Introdução; p. 4, Seção 4.4.2", "trecho": "generating code with ChatGPT had consistently high ratings in both assignments", "obs": "Sugere gerador de código, mas o papel não é caracterizado."},
+    "Grau de restrição": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei instruções de uso, restrições ou prompts guiados nos Métodos (3.2-3.3); apenas há acesso vs. sem acesso. Prompts estruturados só em trabalhos futuros."},
+    "Competência-alvo": {"estado": "AMBIGUO", "localizacao": "p. 1, Introdução; p. 6, Conclusão", "trecho": "student learning of fundamental programming concepts", "obs": "Foco em qualidade de código e compreensão conceitual de funções/estruturas; não declara competências-alvo no sentido da QP6."},
+    "Mudança de conteúdo declarada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei mudanças no conteúdo ensinado em Introdução, Métodos e Conclusão; nada declarado."},
+    "Mudança de avaliação declarada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei mudanças no método de avaliar estudantes por causa da LLM; só se menciona integridade acadêmica como trabalho futuro."},
+    "Dependência investigada": {"estado": "AMBIGUO", "localizacao": "p. 1, Resumo; p. 4, Seção 4.4.2", "trecho": "indicating a strong reliance on the tool regardless of assignment order", "obs": "Overreliance é motivação, e há comentário isolado sobre 'reliance', mas não há análise explícita de dependência/perda de habilidade."},
+    "Desempenho medido sem LLM": {"estado": "AMBIGUO", "localizacao": "p. 2-3, Seção 3.2; Tabela 3", "trecho": "Group A used ChatGPT for Assignment 1 and did not use it for Assignment 2", "obs": "Há condição sem ChatGPT em tarefas de lab (contrabalançada), mas não é claro se o pós-teste conceitual foi feito sem acesso; não é avaliação final isolada."},
+    "Retenção": {"estado": "SUFICIENTE", "localizacao": "p. 5, Seção 5.3", "trecho": "results may not represent long-term effects, as the study measured short-term outcomes within a limited time frame", "obs": "Valor negativo: sem medida de retenção."},
+    "Fatores do estudante analisados": {"estado": "INCOMPLETO", "localizacao": "p. 4, Seção 4.4.1, Tabela 7", "trecho": "Familiarity with ChatGPT; Confidence in learning topic using ChatGPT", "obs": "Pré-survey usado para checar equivalência de linha de base entre grupos, não como moderadores."},
+    "Efeito diferencial reportado": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei análise por proficiência, gênero ou experiência nos Resultados; não há. Sem controle de proficiência prévia (5.1)."}
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "O artigo identifica o ChatGPT como LLM; a versão não é informada, mas o item-chave é só a LLM utilizada."},
+    "QP2": {"veredito": "PARCIAL", "justificativa": "Nível (graduação, CS1) e contexto estão claros, mas a tarefa pedagógica apoiada é descrita apenas de forma genérica."},
+    "QP3": {"veredito": "PARCIAL", "justificativa": "Benefícios bem reportados; limitações aparecem de forma genérica (preocupações com precisão e habilidade de longo prazo)."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Avaliou o impacto com delineamento contrabalançado, rubricas, tempo e questões conceituais, com resultados estatísticos."},
+    "QP5": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Nenhum dos três itens está suficientemente descrito; só há indícios de uso para gerar código e nada sobre restrição de uso."},
+    "QP6": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Competência-alvo ambígua e nenhuma mudança de conteúdo ou de avaliação declarada."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Overreliance só como motivação; condição sem ChatGPT existe nas tarefas, mas não como medida clara de desempenho sem LLM; retenção não medida."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Familiaridade e confiança prévias só usadas para equivalência de grupos; nenhum efeito moderador reportado."}
+  }
+}

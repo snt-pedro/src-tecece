@@ -1,0 +1,197 @@
+{
+ "artigo": "07",
+ "arquivo": "7-An experimental study of structured generative AI integration to mitigate pedagogical, cognitive, and ethical barriers in programming education.pdf",
+ "campos": {
+  "Título": {
+   "valor": "An experimental study of structured generative AI integration to mitigate pedagogical, cognitive, and ethical barriers in programming education",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Autores": {
+   "valor": "Nathaniel, J.; Oyelere, S. S.; Suhonen, J.; Tedre, M.",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Ano": {
+   "valor": "2026",
+   "estado": "OK",
+   "evidencia": "p. 1: \"PUBLISHED 31 March 2026\"",
+   "obs": ""
+  },
+  "Veículo": {
+   "valor": "Frontiers in Computer Science",
+   "estado": "OK",
+   "evidencia": "p. 1; 8:1789829",
+   "obs": ""
+  },
+  "Tipo de estudo": {
+   "valor": "experimento",
+   "estado": "OK",
+   "evidencia": "p. 3, Seção 3.1; p. 5, Seção 3.3: \"A between-subjects mixed-methods experiment was conducted\"; atribuição aleatória individual 1:1",
+   "obs": "Desenho experimental com randomização, intervenção e controle; componente de métodos mistos (logs e feedback qualitativo)."
+  },
+  "LLM utilizada": {
+   "valor": "ChatGPT",
+   "estado": "OK",
+   "evidencia": "p. 5, Seção 3.3: \"Both groups used the same GenAI tool (ChatGPT) for their programming tasks.\"",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Só aparece 'ChatGPT' em Métodos e figuras."
+  },
+  "Tarefa pedagógica": {
+   "valor": "Apoio à programação em Java com ChatGPT (construção de prompts, explicação de raciocínio passo a passo, depuração, revisão iterativa, verificação de saídas) em atividades semanais e projeto de programação; framework GenAI-Ped com scaffolding e fading",
+   "estado": "OK",
+   "evidencia": "p. 5, Seção 3.5.2: \"structured prompt construction, monitoring, revision, and responsible use of programming tasks\"",
+   "obs": ""
+  },
+  "Nível de ensino": {
+   "valor": "Educação Superior – graduação",
+   "estado": "OK",
+   "evidencia": "p. 5, Seção 3.3: \"124 s-year undergraduate students\"",
+   "obs": "Termo original: 'undergraduate students' (texto do PDF com 's-year', provável 'second-year')."
+  },
+  "Disciplina ou contexto": {
+   "valor": "Introdução à programação em Java (condicionais, laços, arrays, métodos), intervenção fora do horário de aula, Covenant University (Nigéria); N=124 (62 controle, 62 experimental); 7 semanas",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção 3.2; p. 5, Seção 3.3",
+   "obs": ""
+  },
+  "Benefícios reportados": {
+   "valor": "[medido] maior HOTS ajustado ao pré-teste (diferença ajustada = 0,29; p < 0,001; g de Hedges ajustado = 0,80); [medido] lógica de programação (diferença ajustada = 0,21; p = 0,047; g = 0,36); [medido] efeito multivariado significativo (Wilks' λ = 0,8534; p = 0,0001); [medido via logs] maior alinhamento pedagógico (ΔPASI), engajamento cognitivo (ΔCEI) e engajamento ético (ΔEEI); [percebido/qualitativo] aprendizagem mais interativa, explicações mais simples, melhor formulação de prompts, mais verificação e depuração",
+   "estado": "OK",
+   "evidencia": "p. 1 (resumo); p. 9-11, Seções 4.2-4.6: \"GenAI becomes more educationally beneficial in programming when guided by a structured approach\"",
+   "obs": ""
+  },
+  "Limitações reportadas": {
+   "valor": "[estudo] logs coletados em apenas dois pontos (semanas 3 e 7), limitando modelagem de mudança temporal; [estudo] contexto institucional único e curso de Java, transferibilidade a outras linguagens não verificada; [estudo] índices derivados de logs são proxies correlacionados e PASI inclui elementos de conformidade; [estudo] duração de sete semanas, retenção e transferência de longo prazo não avaliadas; [LLM] riscos de alucinação, aceitação acrítica e falta de atribuição citados como barreiras éticas; [estudo] caminho ΔEEI→HOTS negativo, de interpretação cautelosa (possível supressão ou especificidade de medida)",
+   "estado": "OK",
+   "evidencia": "p. 13-14, Seção 5.7: \"outcomes were measured over a seven-week period, so longer-term retention and transfer beyond the intervention window were not assessed\"",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "valor": "Sim — HOTS e lógica de programação em pré-teste (semana 1) e pós-teste (semana 7)",
+   "estado": "OK",
+   "evidencia": "p. 6, Seção 3.6.1: \"Learning outcomes were scored using the HOTS-programming logic rubric\"",
+   "obs": ""
+  },
+  "Método de avaliação": {
+   "valor": "Experimento aleatorizado com grupo controle (ChatGPT sem guia) × experimental (GenAI-Ped); pré e pós-teste com rubrica 0-4 (28 critérios, 4 domínios) por dois avaliadores cegos; ANCOVA com pré-teste como covariável, MANCOVA, g de Hedges, gráficos Gardner-Altman; SEM e análise de logs (PASI, CEI, EEI) e análise temática do feedback",
+   "estado": "OK",
+   "evidencia": "p. 5-8, Seções 3.3, 3.6, 3.8",
+   "obs": ""
+  },
+  "Resultados reportados": {
+   "valor": "positivo. HOTS: pré/pós/ganho controle 1,84/2,46/0,62, experimental 1,98/2,78/0,80; ANCOVA diferença ajustada 0,29, p < 0,001, η² parcial 0,14, g ajustado 0,80. Lógica de programação: controle 1,73/2,24/0,51, experimental 1,82/2,51/0,69; diferença 0,21, p = 0,047, η² parcial 0,03, g = 0,36. MANCOVA Wilks' λ = 0,8534, F(2,119) = 10,2229, p = 0,0001. Adesão pós (exp. × ctrl.): PSU 56,45% × 30,65%; SDR 67,74% × 8,06%; LVD 64,52% × 35,48%.",
+   "estado": "OK",
+   "evidencia": "p. 8-10, Tabelas 1-3, Seções 4.2-4.4",
+   "obs": "Efeito sobre lógica de programação menor e de significância limítrofe; criatividade sem diferença (Figura 2, -0,03)."
+  },
+  "Atividade do aprendiz mediada": {
+   "valor": "planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição; explicação/compreensão de código",
+   "estado": "OK",
+   "evidencia": "p. 5, Seção 3.5.2; p. 7, Seção 3.7.2: \"decomposition, debugging or tracing, and validation\"",
+   "obs": ""
+  },
+  "Papel da LLM": {
+   "valor": "Assistente de programação sob demanda (ChatGPT) usado como andaime cognitivo/par de diálogo, com roteiro Plan-Monitor-Reflect no grupo experimental",
+   "estado": "OK",
+   "evidencia": "p. 12, Seção 5.1: \"GenAI as a scaffold for reasoning and refinement rather than as a direct answer source\"",
+   "obs": "O artigo não nomeia um papel único (tutor, par etc.); 'scaffold' é o termo mais próximo.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Assistente de programação sob demanda (ChatGPT) usado como andaime cognitivo/par de diálogo, com roteiro Plan-Monitor-Reflect no grupo experimental"
+   }
+  },
+  "Grau de restrição": {
+   "valor": "orientado (grupo experimental); livre (grupo controle)",
+   "estado": "OK",
+   "evidencia": "p. 5, Seções 3.5.1-3.5.2: controle \"self-directed manner\" sem scaffolding; experimental com treinamento de prompts, Plan-Monitor-Reflect e fading",
+   "obs": "O ChatGPT não foi configurado nem limitado; o experimental recebeu treinamento e scaffolding com redução gradual de apoio do instrutor. O aluno escreve os prompts, verifica e revisa as saídas, justifica revisões e finaliza soluções (semana 6: projeto independente)."
+  },
+  "Competência-alvo": {
+   "valor": "Pensamento de ordem superior (HOTS: resolução de problemas, pensamento crítico, criatividade) e lógica de programação; também prompt engineering, autorregulação e uso responsável/ético de IA",
+   "estado": "OK",
+   "evidencia": "p. 1; p. 6, Seção 3.6.1: \"HOTS was operationalized as the mean of the problem-solving, critical thinking, and creativity domains\"",
+   "obs": ""
+  },
+  "Mudança de conteúdo declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há declaração de mudança do conteúdo ensinado; o conteúdo de Java foi o mesmo nos dois grupos. Os autores recomendam adaptar templates de prompts e rubricas à linguagem alvo."
+  },
+  "Mudança de avaliação declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não declaram mudança ou recomendação de alteração do método de avaliar estudantes por causa da LLM."
+  },
+  "Dependência investigada": {
+   "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+   "estado": "OK",
+   "evidencia": "p. 7, Seção 3.7.2; p. 12, Seção 5.3: \"learners obtain solutions without decomposition, tracing, and validation\"",
+   "obs": "Não há medida explícita de dependência ou perda de habilidade. Os índices CEI/PASI medem comportamentos de aceitação passiva versus engajamento ativo e o texto menciona 'shallow reliance' e 'overreliance' (p. 2) como motivação; leitura mais provável: risco tratado como motivação e interpretação dos logs, não como objeto investigado.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+    "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Não",
+    "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+   }
+  },
+  "Desempenho medido sem LLM": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "O artigo não informa se o pós-teste foi feito sem acesso ao ChatGPT; ambos os grupos usaram ChatGPT nas atividades e não há grupo sem LLM.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+    "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Não"
+   }
+  },
+  "Retenção": {
+   "valor": "Não",
+   "estado": "OK",
+   "evidencia": "p. 14, Seção 5.7: \"longer-term retention and transfer beyond the intervention window were not assessed\"",
+   "obs": "Pós-teste apenas na semana 7, imediato."
+  },
+  "Fatores do estudante analisados": {
+   "valor": "Desempenho prévio (pré-teste de HOTS e lógica de programação) usado como covariável/controle em ANCOVA, MANCOVA e SEM",
+   "estado": "OK",
+   "evidencia": "p. 8, Seção 3.8: \"ANCOVA was used with the posttest score as the dependent variable ... and the corresponding pretest score as the covariate\"",
+   "obs": "Todos os participantes relataram nenhuma experiência prévia em Java; idade e gênero foram descritos apenas para caracterizar a amostra."
+  },
+  "Efeito diferencial reportado": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Sem análise de interação por nível prévio; homogeneidade de inclinações testada apenas como pressuposto (p. 9).",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+    "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "Nenhum efeito diferencial por fatores do estudante reportado; o pré-teste foi apenas controle estatístico (forte preditor do pós-teste: B = 0,295 em HOTS; B = 0,594 em lógica)"
+   }
+  }
+ },
+ "leitura": {
+  "paginas": 17,
+  "tabelas_ou_figuras_ilegiveis": [
+   "Material suplementar (Tabelas S1-S5) não incluído no PDF"
+  ]
+ }
+}

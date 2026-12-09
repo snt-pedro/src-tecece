@@ -1,0 +1,171 @@
+{
+ "artigo": "22",
+ "arquivo": "22-DBox Scaffolding Algorithmic Programming Learning through Learner-LLMCo-Decomposition.pdf",
+ "titulo": "DBox: Scaffolding Algorithmic Programming Learning through Learner-LLM Co-Decomposition",
+ "leitura": {
+  "paginas": 20,
+  "tabelas_ou_figuras_ilegiveis": []
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8, Seção 4.5",
+   "trecho": "DBox's backend is primarily powered by Large Language Models (the GPT-4o model specifically)",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8, Seção 4.6",
+   "trecho": "We employed OpenAI's GPT-4o model with a temperature of 0.8 to maintain flexibility during scaffolding.",
+   "obs": ""
+  },
+  "Tarefa pedagógica": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1-2, Resumo e Seção 4",
+   "trecho": "DBox ... scaffolds and adapts to learners' personalized construction of a step tree through a \"learner-LLM co-decomposition\" approach",
+   "obs": "Andaime para decomposição, feedback por passo e dicas progressivas."
+  },
+  "Nível de ensino": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8, Seção 6.4",
+   "trecho": "The group included 16 undergraduate students and eight graduate students, with majors in computer science (17), data science (3)",
+   "obs": "Educação Superior (graduação e pós-graduação)."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1, Seção 1",
+   "trecho": "Algorithmic programming ... DBox supports two key stages of algorithmic programming: solution formation and implementation.",
+   "obs": "Autoestudo de programação algorítmica (problemas estilo LeetCode)."
+  },
+  "Benefícios reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 9-10, Seção 7.1-7.2",
+   "trecho": "participants using DBox achieved significantly higher correctness scores than those in the baseline condition (Coef.=0.198, p<0.05)",
+   "obs": ""
+  },
+  "Limitações reportadas": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 15, Seção 8.5",
+   "trecho": "This research has several limitations. First, we tested DBox's effectiveness on only two problem types",
+   "obs": "Também erros do sistema (Seção 7.3.3) e limitações da LLM com linguagem natural (Seção 5.3)."
+  },
+  "Avaliação de impacto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8-9, Seção 6",
+   "trecho": "We conducted a within-subjects design ... a test problem, solved independently without assistance.",
+   "obs": ""
+  },
+  "Método de avaliação": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8-10, Seções 6.1-6.6, Tabela 2",
+   "trecho": "we assessed correctness in the testing session; perceived learning gain ... linear mixed effects model",
+   "obs": "Within-subjects, N=24, contrabalanceado, teste sem ferramenta, pós-teste único."
+  },
+  "Resultados reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 10-11, Seção 7.1, Figura 5",
+   "trecho": "DBox achieved significantly higher correctness scores than those in the baseline condition (Coef.=0.198, p<0.05)",
+   "obs": ""
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4-6, Seções 4.3-4.4",
+   "trecho": "Solution Formation ... Solution Implementation",
+   "obs": "Planejar/decompor, escrever código, verificar/depurar alinhamento passo-código."
+  },
+  "Papel da LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 14, Seção 8.4.2",
+   "trecho": "Learner as Leader, LLM as Aid ... The LLM acts solely as an aid, using a scaffolding approach",
+   "obs": "Avaliador de passos, gerador de dicas, conversor código para árvore."
+  },
+  "Grau de restrição": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5-6 e 8, Seções 4.3.4, 4.4.3, 6.1",
+   "trecho": "Reveal (Sub)Step ... only be triggered after repeated struggle; Baseline: ... no restrictions on tool usage",
+   "obs": "Dicas em 3 níveis, solução só após tentativas falhas; baseline livre."
+  },
+  "Competência-alvo": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1 e 14, Resumo, Seção 8.2",
+   "trecho": "DBox significantly improved learning gains, cognitive engagement, and critical thinking",
+   "obs": "Decomposição, pensamento algorítmico, pensamento crítico."
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei declaração de mudança no que é ensinado em Introdução, Discussão (8.1-8.5) e Conclusão; não há."
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei menção a alteração do método de avaliar estudantes na Discussão e Conclusão; o teste é só desenho do estudo, não declarado como mudança."
+  },
+  "Dependência investigada": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 11, Seção 7.2.1 e p. 13, Seção 7.3.3",
+   "trecho": "Twelve out of 24 compared answers while coding, and eight simply copied solutions, leading to a lack of achievement and a sense of \"cheating.\"",
+   "obs": "Examina cópia de respostas e sensação de trapaça no baseline e confiança em erros do sistema, mas não como objetivo de overreliance/perda de habilidade; leitura ambígua."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8-9, Seções 6.2-6.3",
+   "trecho": "participants solve problems without any tool assistance ... a test problem, solved independently without assistance.",
+   "obs": ""
+  },
+  "Retenção": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 15, Seção 8.5",
+   "trecho": "participants engaged in just one learning session per condition ... Longitudinal studies should explore ... skill retention",
+   "obs": "Não medida (teste imediato, sessão única); declarado nas limitações."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 8-9, Seções 6.3-6.4",
+   "trecho": "participants who rated their confidence at 6 or above ... excluded; We administer a pre-test to assess their expertise",
+   "obs": "Pré-teste e confiança usados só para filtrar participantes; análise por problema e ordem, não por características do estudante."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei análise por proficiência, experiência, gênero, idade na Seção 7 e Discussão; só há interações ferramenta x tipo de problema e ordem, que não são fatores do estudante."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "GPT-4o com temperatura informada."
+  },
+  "QP2": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Tarefa (andaime de decomposição, feedback, dicas), nível superior e contexto de programação algorítmica claros."
+  },
+  "QP3": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Benefícios e limitações explícitos."
+  },
+  "QP4": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Avaliação de impacto com método, resultados estatísticos e teste sem ferramenta."
+  },
+  "QP5": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Atividades, papel da LLM e restrição (dicas progressivas) descritos."
+  },
+  "QP6": {
+   "veredito": "PARCIAL",
+   "justificativa": "Competências-alvo claras (decomposição, pensamento algorítmico, crítico), mas sem mudanças declaradas de conteúdo ou avaliação."
+  },
+  "QP7": {
+   "veredito": "PARCIAL",
+   "justificativa": "Há teste sem LLM e declara não medir retenção, mas a dependência é tratada só de forma indireta (cópia no baseline)."
+  },
+  "QP8": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Características prévias servem só de filtro; sem análise de moderação."
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+  "artigo": "64",
+  "arquivo": "64-Um estudo exploratório sobre o uso de LLMs como recurso para o aprendizado de fundamentos de programação.pdf",
+  "titulo": "Um estudo exploratório sobre o uso de LLMs como recurso para o aprendizado de fundamentos de programação",
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8-9, Seção 5.3",
+      "trecho": "os seguintes foram mencionados: ChatGPT (76%), Copilot (14%), Gemini (9%) e Codeium (1%)",
+      "obs": "Ferramentas autorrelatadas pelos alunos no survey."
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 9, Seção 5.3; p. 2, Seção 2",
+      "trecho": "ChatGPT (76%), Copilot (14%), Gemini (9%) e Codeium (1%)",
+      "obs": "Só nomes das ferramentas; nenhuma versão/modelo (ex.: GPT-3.5/4) informada para o uso no estudo. GPT-4 aparece apenas em trabalhos relacionados."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 5.3",
+      "trecho": "aprendizado de conceitos de programação (36%), obtenção de exemplos ou snippets de código (23%), resolução de problemas de codificação (20%), depuração",
+      "obs": "Uso livre autorrelatado pelos alunos, não uma intervenção planejada."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção 1; p. 8, Seção 5.3",
+      "trecho": "disciplinas introdutórias de programação em seis cursos de graduação do Campus Quixadá da Universidade Federal do Ceará",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 4",
+      "trecho": "disciplina Fundamentos de Programação (FUP) ... além da disciplina Introdução à Programação para Design (IPD)",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 5.3; p. 10, Seção 5.4",
+      "trecho": "89% relataram que o impacto no aprendizado foi positivo ou muito positivo",
+      "obs": "Também percepções dos professores (p. 7) sobre apoio ao aprendizado autônomo."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 5.2; p. 9, Seção 5.3",
+      "trecho": "todos os professores alertaram para o risco de dependência excessiva",
+      "obs": "Também: 70% dos alunos disseram que as soluções são úteis mas precisam de ajustes; 21% frequentemente imprecisas."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 4; p. 5, Seção 5.1",
+      "trecho": "servindo como base para avaliar potenciais impactos da introdução de tecnologias como os LLMs no processo de ensino e aprendizagem",
+      "obs": "Sim, mas indireta/correlacional: comparação de taxas de aprovação agregadas pré/pós-LLMs, sem vincular uso individual; o próprio artigo diz não permitir relação causal (p. 10)."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 4; p. 5, Seção 5.1",
+      "trecho": "A taxa de sucesso foi definida como a razão entre o número de estudantes aprovados e o total de matriculados em cada turma",
+      "obs": "Análise histórica 2015–2024.1 em períodos pré-LLMs/pandemia/pós-LLMs, mais percepções via entrevistas (4 professores) e survey (68 alunos). Sem teste estatístico nem grupo de controle."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Tabela 1; p. 6, Figura 1",
+      "trecho": "MÉDIA GERAL 0,47 0,77",
+      "obs": "Taxas por curso na Tabela 1; série semestral na Figura 1; percepção de impacto no survey (84% muito positivo, 11% positivo)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 5.3; p. 7-8, Seção 5.2",
+      "trecho": "resolução de problemas de codificação (20%), depuração de código (15%), desenvolvimento de projetos ou sistemas completos (5%) e otimização de código (1%)",
+      "obs": "Professores citam também identificar erros em loops e reformular enunciados."
+    },
+    "Papel da LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 6, Seção 5.2; p. 7, Seção 5.2",
+      "trecho": "permitindo que os LLMs atuassem como recursos adicionais, e não como substitutos da prática ativa de programação",
+      "obs": "O papel não é definido explicitamente; pode ser inferido como tutor/explicador ou gerador de código a partir das tarefas listadas, mas o artigo não classifica."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 5.2; p. 8, Seção 5.2",
+      "trecho": "os estudantes poderiam utilizá-las, mas precisavam registrar como foram empregadas e, posteriormente, refazer as atividades sem o suporte",
+      "obs": "Restrição varia por professor (uso livre documentado em atividades; provas em papel monitoradas). Só 4 de 6 professores entrevistados; não se cruza com o survey dos alunos."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 8, Seção 5.2; p. 2-3, Seção 2",
+      "trecho": "O Professor 1 ressaltou a importância de ensinar os alunos a utilizar os LLMs para fortalecer o pensamento computacional",
+      "obs": "O estudo não define competência-alvo; foco geral em 'fundamentos de programação'. Pensamento computacional/raciocínio lógico aparecem só como opinião docente ou fundamentação."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 7, Tabela 2",
+      "trecho": "Usa em aulas avançadas para discutir boas práticas e incentivar o uso crítico",
+      "obs": "Professores 2 e 4 orientam uso crítico e formulação de perguntas, mas não fica claro se isso passou a ser conteúdo da disciplina FUP/IPD."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 5.2; p. 8, Seção 5.2",
+      "trecho": "Os Professores 1 e 4 aplicaram provas em papel e monitoraram os alunos de perto ... incluíram questões mais desafiadoras e baseadas em raciocínio lógico",
+      "obs": "Também uso de GitHub para acompanhar progresso e refazer atividades feitas com LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 7, Seção 5.2; p. 10, Seção 6",
+      "trecho": "todos os professores alertaram para o risco de dependência excessiva, já que muitos alunos recorrem às ferramentas para resolver problemas",
+      "obs": "Aparece como percepção relatada pelos professores nas entrevistas, não como objetivo nem análise/medida específica do estudo."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 6, Seção 5.2; p. 10, Seção 6",
+      "trecho": "Os Professores 1 e 4 aplicaram provas em papel e monitoraram os alunos de perto para evitar o uso inadequado das ferramentas",
+      "obs": "Algumas provas foram sem LLM, mas as taxas de sucesso são agregadas e não separam desempenho sem LLM; não há grupo de controle; o artigo admite não estabelecer relação causal."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4-5, Seção 4",
+      "trecho": "O survey adotou um design transversal, no qual os participantes responderam a questões sobre o uso de LLMs em um momento específico",
+      "obs": "Valor negativo: sem medição após intervalo (sem pós-teste tardio ou follow-up)."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 5.3; p. 9, Seção 5.3",
+      "trecho": "foi realizada uma comparação entre os alunos com experiência prévia e os sem experiência prévia em programação",
+      "obs": "Fator: experiência prévia em programação (autodeclarada)."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 5.3",
+      "trecho": "Alunos sem experiência prévia relataram um apoio mais expressivo, com 63% ... Em contraste, apenas 36% dos alunos com experiência prévia",
+      "obs": "Efeito sobre percepção de apoio, não sobre desempenho medido; sem teste estatístico."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "As LLMs usadas pelos alunos são listadas com percentuais (ChatGPT, Copilot, Gemini, Codeium); a versão não é informada (item complementar)."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefas de uso autorrelatadas, nível graduação e disciplinas FUP/IPD estão claramente informados."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios e limitações aparecem nas entrevistas e no survey, com percentuais."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Há avaliação indireta de impacto (taxas de aprovação pré/pós-LLMs) com método e resultados reportados, embora correlacional e sem causalidade."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Atividades mediadas e grau de restrição são descritos, mas o papel da LLM não é definido explicitamente."
+    },
+    "QP6": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Não há competência-alvo definida pelo estudo (só menções docentes a pensamento computacional); mudanças de avaliação, porém, estão bem descritas."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência aparece só como percepção docente e o desempenho sem LLM não é medido separadamente; retenção não foi medida (design transversal)."
+    },
+    "QP8": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Experiência prévia em programação é analisada e há efeito diferencial reportado (63% vs 36%) na percepção de apoio."
+    }
+  }
+}

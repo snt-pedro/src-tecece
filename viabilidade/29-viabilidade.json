@@ -1,0 +1,171 @@
+{
+  "artigo": "29",
+  "arquivo": "29-Enhancing python learning with PyTutor - Efficacy of a ChatGPT-Based intelligent tutoring system in programming education.pdf",
+  "titulo": "Enhancing python learning with PyTutor: Efficacy of a ChatGPT-Based intelligent tutoring system in programming education",
+  "leitura": {
+    "paginas": 15,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção 3.2.1 (Overview); Fig. 10 (p. 7)",
+      "trecho": "\"PyTutor leverages the ChatGPT model to provide continuous guidance and problem-solving hints\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 2, Introdução; p. 3, Seção 3.2.1; Apêndice (p. 14)",
+      "trecho": "\"PyTutor utilizes ChatGPT technology and a natural language generation model to produce accurate and flexible hints\"",
+      "obs": "Só aparece 'ChatGPT'; nenhuma versão/modelo (GPT-3.5, GPT-4 etc.) informada em Métodos, Apêndice ou figuras."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção 3.2.1; p. 7, Seção 3.3; p. 9, Seção 3.7.2",
+      "trecho": "\"For each question, students can access four types of hints: a pseudocode hint, a cloze code hint, a basic programming code hint, and an advanced\"",
+      "obs": "Geração de dicas graduais para exercícios de programação em aula e extraclasse."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8–9, Seção 3.7.1 (Participants)",
+      "trecho": "\"two classes of a mandatory Python programming course at a university. The course is designed for students majoring in subjects other than science, technology\"",
+      "obs": "'Majoring' indica graduação (Educação Superior – graduação); o termo 'undergraduate' não aparece literalmente."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8–9, Seções 3.7.1 e 3.7.2",
+      "trecho": "\"the course focuses on fundamental Python syntax and concepts, which are divided into the following topics: variables and data types (C1)...\"",
+      "obs": "Curso introdutório obrigatório de Python para alunos não-STEM; conteúdos C1–C5."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Abstract; p. 10–11, Seção 4.1; p. 12, Seção 5.1",
+      "trecho": "\"Those with lower initial knowledge exhibited higher engagement, completion rates, and success rates in in-class and after-class programming exercises.\"",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13, Seção 5.5; p. 8, Seção 3.6; p. 12, Seção 5.3",
+      "trecho": "\"we observed a potential risk of overreliance on PyTutor among students, which may impede the development of independent problem-solving skills\"",
+      "obs": "Também: amostra pequena, conteúdo só até C5, queda de estabilidade das dicas geradas pelo ChatGPT (Tabela 4)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 3.7.3; Fig. 12 (p. 10)",
+      "trecho": "\"In week 1, a pretest of student knowledge was conducted. In week 11, a posttest was conducted, including paper- and computer-based examinations.\"",
+      "obs": "Sim: desenho quase-experimental com grupo experimental e controle."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9–10, Seções 3.7.3–3.7.4; Tabelas 12–13 (p. 12)",
+      "trecho": "\"subgrouping was conducted on the basis of the frequency of PyTutor use, with a median of 56 times\"",
+      "obs": "Pré/pós-teste, subgrupos por mediana do pré-teste (40) e por frequência de uso; métricas de engajamento (completion/submission/successful submission rate); teste t e Mann-Whitney U."
+    },
+    "Resultados reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 11–12, Seção 4.3; Tabelas 5, 12 e 13; Seção 3.7.1",
+      "trecho": "\"the students in the experimental group with a low frequency of PyTutor use exhibited significantly more favorable learning outcomes than the controls (Mann–Whitney U = 17.50, p < 0.05\"",
+      "obs": "Resultados numéricos estão reportados, mas o N diverge: texto/abstract dizem 35 + 36 = 71 alunos; Tabela 5 soma 63; Tabelas 12–13 trazem 12+14 experimentais e controle 16/14 (após excluir não usuários). A redução de 71 para 63 não é explicada."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3.2.1 itens (1)–(4); Fig. 1",
+      "trecho": "\"The system first offers a pseudocode hint, which provides a logical framework for approaching the problem without using specific programming syntax.\"",
+      "obs": "Planejar a solução (pseudocódigo) e escrever código (cloze, código básico/avançado) em exercícios do OJ."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção 3.2.1; p. 2, Introdução",
+      "trecho": "\"thus simulating a teacher's dialog when interacting with students and guiding them in problem-solving in the programming process\"",
+      "obs": "Tutor/gerador de dicas; o ChatGPT gera as dicas offline, validadas pelo professor; o aluno não conversa diretamente com o ChatGPT."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Fig. 1; p. 7, Seção 3.3; p. 14, Apêndice (Prompts 3–4)",
+      "trecho": "\"a structured hint system that gradually guides students from understanding to implementation, unlike ChatGPT's direct answer approach\"",
+      "obs": "Dicas pré-geradas, revisadas pelo professor, liberadas em sequência (pseudocódigo → cloze → código completo); prompts limitam ao escopo do capítulo. Código completo acaba sendo liberado no 3º nível."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3.2.1; p. 13, Seções 5.3–5.4",
+      "trecho": "\"These students might struggle to transition from guided learning to independent problem-solving if they rely too heavily on the system for assistance.\"",
+      "obs": "Resolução de problemas de programação/fundamentos de Python; o artigo não usa o termo 'competência', mas o foco declarado é problem-solving."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "—",
+      "trecho": "",
+      "obs": "Busquei em Métodos (3.7.2–3.7.3) e Discussão menções a conteúdo acrescentado/retirado por causa da LLM; só há 'all learning activities were the same for both groups'."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "—",
+      "trecho": "",
+      "obs": "Busquei em 3.7.3 e Discussão alterações na forma de avaliar por causa da LLM; só se descreve pós-teste 'paper- and computer-based', sem relação com a LLM."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10, Seção 3.7.4; p. 11, Seção 4.3; p. 12, Seção 5.3",
+      "trecho": "\"no significant difference was observed in learning outcomes students with a high frequency of PyTutor use between the experimental and control groups. These results indicated that PyTutor hints should not be excessively relied on\"",
+      "obs": "Análise explícita por frequência de uso (mediana 56) ligada a overreliance."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 9, Seção 3.7.3; Fig. 12 (p. 10)",
+      "trecho": "\"In week 11, a posttest was conducted, including paper- and computer-based examinations.\"",
+      "obs": "Há grupo de controle sem PyTutor e pós-teste prático, mas o artigo não diz explicitamente se o grupo experimental fez o pós-teste sem acesso ao PyTutor."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 3.7.3; p. 13, Seção 5.5",
+      "trecho": "\"One area worth exploring is the long-term impact of AI-driven ITS on students' ability to transfer knowledge\"",
+      "obs": "Valor negativo: desenho descreve só pré-teste (sem. 1) e pós-teste (sem. 11); efeito de longo prazo citado como trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 3.7.4; Tabela 5",
+      "trecho": "\"we subdivided our experimental and control groups into a lower-scoring group and a higher-scoring group depending on their pretest knowledge scores, with a median score of 40.00\"",
+      "obs": "Conhecimento prévio (pré-teste); também frequência de uso do PyTutor."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 11, Seções 4.2–4.3; Tabelas 9–13; p. 12, Seção 5.2",
+      "trecho": "\"These results indicated that PyTutor did not significantly enhance the learning outcomes of students who had high pretest scores.\"",
+      "obs": ""
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "LLM utilizada (ChatGPT) está clara; a versão não é informada (INCOMPLETO), mas não é item-chave."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (geração de dicas graduais) e nível (curso universitário obrigatório de Python para não-STEM) estão claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios (engajamento e aprendizagem de iniciantes) e limitações (overreliance, estabilidade das dicas, amostra) são explícitos."
+    },
+    "QP4": {
+      "veredito": "PARCIAL",
+      "justificativa": "Houve avaliação de impacto com método descrito, mas os resultados têm N inconsistente entre texto (71) e Tabela 5 (63)."
+    },
+    "QP5": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Atividades (planejar/escrever código), papel (tutor de dicas) e restrição (dicas graduais validadas pelo professor) estão descritos."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competência-alvo (resolução de problemas/fundamentos de Python) é identificável; mudanças de conteúdo e avaliação não são mencionadas (complementares)."
+    },
+    "QP7": {
+      "veredito": "PARCIAL",
+      "justificativa": "Dependência é analisada via frequência de uso, mas não fica claro se o pós-teste do grupo experimental foi sem PyTutor."
+    },
+    "QP8": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Conhecimento prévio é analisado e o efeito diferencial (ganho só para iniciantes) é reportado."
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+ "artigo": "19",
+ "arquivo": "19-Comparing_the_Effects_of_Instructor_Manual_Feedback_and_ChatGPT_Intelligent_Feedback_on_Collaborative_Programming_in_Chinas_Higher_Education.pdf",
+ "titulo": "Comparing the Effects of Instructor Manual Feedback and ChatGPT Intelligent Feedback on Collaborative Programming in China's Higher Education",
+ "leitura": {
+  "paginas": 13,
+  "tabelas_ou_figuras_ilegiveis": [
+   "Fig. 4(b): texto da captura de tela do ChatGPT (possível 'GPT-3.5') em resolução muito baixa"
+  ]
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3 (2176), Seção III-C",
+   "trecho": "the research team used ChatGPT to generate textual feedback",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 5 (2177), Fig. 4(b)",
+   "trecho": "(captura de tela ilegível/minúscula) \"Default (GPT-3.5)\"",
+   "obs": "Texto não informa versão; só a captura da Fig. 4(b) sugere GPT-3.5, em resolução baixa. Conservador: não conta como informado."
+  },
+  "Tarefa pedagógica": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4 (2176), Seção III-C",
+   "trecho": "ChatGPT intelligent feedback was offered to student groups [...] rate it in terms of correctness, readability, efficiency, maintainability, and compliance",
+   "obs": "Feedback sobre código escrito pelos grupos, semanal, em programação colaborativa em MATLAB."
+  },
+  "Nível de ensino": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4 (2176), Seção III-B",
+   "trecho": "a face-to-face, graduate-level course titled \"Smart Marine Metastructure\"",
+   "obs": "13 doutorandos e 42 mestrandos: Educação Superior – pós-graduação."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4 (2176), Seção III-B/C",
+   "trecho": "students were required to program collaboratively in a face-to-face learning environment",
+   "obs": "Disciplina Smart Marine Metastructure, 8 semanas, MATLAB, redes neurais BP."
+  },
+  "Benefícios reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8 (2180), Tabela VI; p. 9 (2181), Seção V",
+   "trecho": "ChatGPT intelligent feedback fostered students' regulation-oriented discourses",
+   "obs": "Também: apontar erros, sugerir melhorias, feedback detalhado (Tabela VI)."
+  },
+  "Limitações reportadas": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 9 (2181) e p. 10 (2182), Seção V",
+   "trecho": "ChatGPT intelligent feedback was sometimes imprecise, providing inaccurate suggestions",
+   "obs": "Limitações do estudo: feedback com atraso, sem interação direta, sem verificação do feedback, controle fraco de conhecimento prévio."
+  },
+  "Avaliação de impacto (sim/não)": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3 (2175), RQ1-RQ3; p. 4 (2176), Seção III-B",
+   "trecho": "To what extent did two types of feedback [...] differentiate in terms of students' final performance?",
+   "obs": "Quase-experimento com pré e pós-teste, grupos controle (feedback do instrutor) e experimental (ChatGPT)."
+  },
+  "Método de avaliação": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5 (2177), Seção III-D",
+   "trecho": "precourse and postcourse programming knowledge tests [...] group-level programming products",
+   "obs": "Teste de conhecimento 0-100, produto de grupo 0-100 avaliado pelo instrutor, t-tests, ONA/ENA, análise temática."
+  },
+  "Resultados reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 6 (2178), Tabela IV; p. 7 (2179), Tabela V",
+   "trecho": "Postcourse programming knowledge Control 70.52 Exp 74.39 p=0.117",
+   "obs": "Sem diferença significativa no desempenho final; diferenças em PEx e UTSG no processo."
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4 (2176), Seção III-C",
+   "trecho": "Students received feedback at the group level after the weekly collaborative programming",
+   "obs": "Feedback sobre o código escrito, para revisar/melhorar e depurar o código; atividade-alvo é escrever e revisar código colaborativamente."
+  },
+  "Papel da LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4 (2176), Seção III-C; p. 10 (2182), limitações",
+   "trecho": "the research team used ChatGPT to generate textual feedback",
+   "obs": "Papel de avaliador/gerador de feedback sobre o código, mediado pelo instrutor."
+  },
+  "Grau de restrição": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 10 (2182), Limitações",
+   "trecho": "Students did not have direct interaction with ChatGPT to propose personalized and continuous questions",
+   "obs": "Prompt fixo elaborado pela equipe; feedback entregue em vídeo com personagem virtual; sem uso livre."
+  },
+  "Competência-alvo": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 10 (2182), Seção V",
+   "trecho": "use AGI systems (such as ChatGPT) as a supportive tool for programming learning, to enhance self-regulation and social regulation",
+   "obs": "Não há declaração explícita de competência-alvo; conhecimento de programação, autorregulação e aprendizagem colaborativa aparecem como desfechos."
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei mudança no conteúdo ensinado em Métodos, Discussão e Conclusão; o conteúdo da disciplina não é alterado nem discutido em função do ChatGPT."
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei alteração do método de avaliar estudantes; o ChatGPT só substitui o feedback do instrutor e o produto é avaliado pelo instrutor da mesma forma."
+  },
+  "Dependência investigada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei 'reliance', 'dependence', 'overreliance' em Discussão, Limitações e Resultados; não aparece. Estudo não examinou."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 5 (2177), Seção III-D",
+   "trecho": "The programming knowledge test consisted of five multiple-choice questions",
+   "obs": "Teste pós-curso para ambos os grupos, mas o artigo não diz se foi feito sem acesso ao ChatGPT; estudantes não interagiam diretamente com a ferramenta."
+  },
+  "Retenção": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei pós-teste tardio ou follow-up; só há pré-teste (semanas 1-2) e pós-teste (semana 8)."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 4 (2176), Seção III-B; p. 10 (2182), Limitações",
+   "trecho": "Students were grouped according to their precourse programming knowledge scores",
+   "obs": "Conhecimento prévio usado para formar grupos e checado entre condições, mas não analisado como fator moderador."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei análise por nível prévio, gênero, idade etc.; nenhum efeito diferencial reportado."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "PARCIAL",
+   "justificativa": "ChatGPT é claramente identificado, mas a versão não está no texto (só em captura ilegível)."
+  },
+  "QP2": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Tarefa (feedback sobre código) e nível (pós-graduação) claros, com disciplina."
+  },
+  "QP3": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Benefícios e limitações reportados com detalhe (Tabela VI e Discussão)."
+  },
+  "QP4": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Houve avaliação de impacto com quase-experimento, t-tests e resultados nas Tabelas IV e V."
+  },
+  "QP5": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Atividade, papel e restrição de uso descritos (prompt fixo, feedback mediado pelo instrutor)."
+  },
+  "QP6": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Competência-alvo só implícita; não há mudanças de conteúdo ou avaliação declaradas."
+  },
+  "QP7": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Dependência não investigada e não se sabe se o desempenho foi medido sem LLM."
+  },
+  "QP8": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Conhecimento prévio só serve para agrupar; não há análise de moderação."
+  }
+ }
+}

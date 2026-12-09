@@ -1,0 +1,171 @@
+{
+  "artigo": "37",
+  "arquivo": "37-Generative AI and Knowledge Mapping in Programming Education Student Learning and Engagement.pdf",
+  "titulo": "Generative AI and Knowledge Mapping in Programming Education: Student Learning and Engagement",
+  "leitura": {
+    "paginas": 17,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 139 (paginação da revista), Seção 3.1 Data Collection",
+      "trecho": "\"The learners were divided into two cohorts: Cohort A used Generative AI, while Cohort B used Mytelemap.\"",
+      "obs": "Métodos e resultados falam só em 'Generative AI', sem nomear a ferramenta. ChatGPT aparece apenas como exemplo na Introdução (p. 132) e na revisão (Seção 2.3), sem afirmar que foi a ferramenta usada no estudo."
+    },
+    "Versão ou variante": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nome de modelo, 'version', 'GPT-' na Seção 3 (Métodos), Figura 2 e Tabelas 1–10; a ferramenta nem é nomeada, muito menos a versão."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 139, Seção 3.1; Figura 2 (p. 140)",
+      "trecho": "\"Each week, the students sketched their own knowledge mapping and used Generative AI or Mytelemap to learn and complete the assigned tasks.\"",
+      "obs": "Apoio ao aprendizado e à realização de tarefas semanais de programação (C# Methods, Arrays, Lists, Strings). O tipo exato de ajuda dada pela IA é pouco detalhado."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 139, Seção 3.1",
+      "trecho": "\"The study involved 30 first-year undergraduate students from the \"Object Oriented Programming\" course at Prince of Songkhla University International College, Thailand.\"",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 139, Seção 3.1; p. 141",
+      "trecho": "\"30 first-year undergraduate students from the \"Object Oriented Programming\" course\"",
+      "obs": "Programação Orientada a Objetos em C#, quatro semanas finais do curso, em sala de aula."
+    },
+    "Benefícios reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 142, Seção 3.2.1 (Tabela 2); p. 145, Seção 3.2.3; p. 147, Seção 4",
+      "trecho": "\"the Generative AI mean Total Mark (80.6) was significantly larger than that for Mytelemap (76.8)\"",
+      "obs": "Benefícios existem (nota total, Cqu e Ref maiores com IA), mas há contradições entre seções: o Resumo e a Discussão dizem que a IA teve maior facilidade de uso, enquanto a Seção 3.2.3 reporta Eu maior para Mytelemap (4.47 vs 3.60); a Discussão atribui melhoras em Reflection e Code Quality ao Mytelemap, mas a Tabela 4 mostra médias maiores para a IA nesses componentes."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 145, Seção 3.2.3; p. 147, Seção 4",
+      "trecho": "\"some limitations were observed in terms of content accuracy, particularly in more complex topics, where learners reported inconsistencies and the need to verify information\"",
+      "obs": "Corroborado pela avaliação de precisão e confiabilidade (Ar) mais baixa para a IA (3.57 vs 4.65)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 139, Seção 3.1; p. 142, Seção 3.2",
+      "trecho": "\"The students' task performance was assessed and compared between the two tools to determine their impact on learning outcomes.\"",
+      "obs": "Sim, por notas das tarefas semanais."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 141–142, Seções 3.1 e 3.2",
+      "trecho": "\"The counterbalanced ABBA and BAAB design mitigated order effects ... Pre-tests and post-tests were not administered in this study\"",
+      "obs": "Quase-experimento intra-sujeitos (N=30), rubrica com 5 critérios (Rrw, Cor, Cqu, Ref, Tes), avaliador cego, ANOVAs de medidas repetidas; questionários Likert."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 142–143, Tabelas 2–4",
+      "trecho": "\"The main effect of Tool on Cqu showed that the Generative AI mean (3.98) was significantly larger than for Mytelemap (3.72)\"",
+      "obs": "F, p e d de Cohen reportados. Há divergência de interpretação na Discussão (ver Benefícios)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 139, Seção 3.1; p. 140, itens do questionário",
+      "trecho": "\"used Generative AI or Mytelemap to learn and complete the assigned tasks\"",
+      "obs": "Não fica claro se a IA foi usada para escrever código, explicar conceitos ou gerar mapas de conhecimento; o questionário pergunta se a ferramenta 'was easy to use for generating knowledge mappings', sugerindo uso para mapeamento."
+    },
+    "Papel da LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 147, Seção 4",
+      "trecho": "\"Students valued the ability to obtain quick explanations and examples, particularly when encountering new programming concepts.\"",
+      "obs": "Sugere papel de explicador/tutor e de sugestor de conteúdos de estudo (itens Ahs, Ars, Ats), mas o papel não é definido no desenho do estudo."
+    },
+    "Grau de restrição": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei instruções ou restrições de uso na Seção 3.1 e na Figura 2; só há 'Explain tools' (15 min) sem descrever regras ou limites de uso da IA."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 133, RQ3; p. 141, critérios de avaliação",
+      "trecho": "\"RQ3: In what ways do the two tools differ in supporting conceptual understanding and engagement in programming learning?\"",
+      "obs": "Compreensão conceitual de POO, qualidade de código, reflexão sobre decisões de projeto, testes."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nas Seções 3, 4 e 5 alguma alteração de conteúdo ensinado por causa da IA; não há menção."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "A rubrica foi criada para o estudo, mas não se declara mudança no método de avaliação da disciplina por causa da IA; a revisão de avaliações aparece só como tema geral da literatura (p. 134)."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 138, Seção 2.3",
+      "trecho": "\"Some students became overly reliant on AI-generated answers without critically evaluating them\"",
+      "obs": "A frase está na revisão (Seção 2.3), descrevendo uma 'recent experimental research' sem citação que parece ser o próprio estudo; porém Métodos e Resultados não examinam dependência. Por regra, menção na revisão não conta."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 142, Seção 3.1; Tabela 2",
+      "trecho": "\"every student used both tools and allowed a within-subjects analysis of their data\"",
+      "obs": "Na condição Mytelemap os alunos fizeram tarefas sem a IA (comparação intra-sujeitos), mas o artigo não afirma que a IA estava proibida nessas sessões, e não há prova final sem ferramenta."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 147–148, Seção 5 (limitações)",
+      "trecho": "\"the intervention spanned only four weeks, limiting the ability to observe long-term learning gains\"",
+      "obs": "Valor negativo: não houve medida de retenção nem pós-teste tardio."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 146, Seção 3.2.5",
+      "trecho": "\"The relationship between GPA and Total Mark was explored by correlating the participants' GPA with their mean Total Mark for Generative AI and Mytelemap\"",
+      "obs": "GPA como proficiência prévia. A familiaridade com interfaces conversacionais aparece só como limitação, sem análise."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 146, Seção 3.2.5",
+      "trecho": "\"did not correlate with the difference in mark, r(28) = 0.04, p = .83\"",
+      "obs": "Efeito diferencial nulo: o ganho relativo de uma ferramenta não dependeu do GPA."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "O estudo usa 'Generative AI' sem nomear a ferramenta nem a versão; ChatGPT só aparece como exemplo na introdução."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (apoio ao aprendizado e às tarefas semanais), nível (graduação, 1º ano) e disciplina (POO em C#) estão claros."
+    },
+    "QP3": {
+      "veredito": "PARCIAL",
+      "justificativa": "Limitações claras (precisão do conteúdo), mas os benefícios se contradizem entre Resultados e Resumo/Discussão (facilidade de uso, reflexão e qualidade de código)."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Há avaliação de impacto por notas de tarefas em desenho intra-sujeitos contrabalanceado, com ANOVAs completas; sem pré/pós-teste."
+    },
+    "QP5": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Atividade mediada e papel da IA são vagos e o grau de restrição não é descrito."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competências-alvo (compreensão conceitual, qualidade de código, reflexão) estão claras; mudanças de conteúdo e de avaliação não são mencionadas (itens complementares)."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência só aparece na revisão e o desempenho sem IA depende de interpretar a condição Mytelemap; apenas a ausência de retenção está clara."
+    },
+    "QP8": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "GPA foi analisado e o efeito diferencial reportado (nulo) sobre a diferença entre ferramentas."
+    }
+  }
+}

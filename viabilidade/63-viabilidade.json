@@ -1,0 +1,171 @@
+{
+  "artigo": "63",
+  "arquivo": "63-The Impact of Generative AI on Grade 8 Student Engagement in Secondary Programming Education A Mixed-Methods Quasi-Experimental Study.pdf",
+  "titulo": "The Impact of Generative AI on Grade 8 Student Engagement in Secondary Programming Education: A Mixed-Methods Quasi-Experimental Study",
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 49 (3), Seção 3.1 e 3.2",
+      "trecho": "The experimental group had access to a conversational GenAI tool that could generate code examples, provide explanations, and offer real-time debugging assistance",
+      "obs": "A ferramenta nunca é nomeada na metodologia. 'ChatGPT and GitHub Copilot' aparecem só na revisão de literatura (Seção 2.2, p. 48), não como a ferramenta usada no estudo."
+    },
+    "Versão ou variante": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nome de modelo, 'version', 'GPT-' nas Seções 3.1–3.3, Figura 1 e Tabelas 1–3; só aparece 'conversational GenAI tool', sem modelo nem versão."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 49 (3), Seção 3.2",
+      "trecho": "the experimental group (EG) used a conversational GenAI tool for real-time coding assistance, debugging suggestions, and example generation",
+      "obs": "Apoio a curso baseado em projeto (PBL) de jogo de aventura em Python."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 49 (3), Seção 3.1",
+      "trecho": "This study involved 70 eighth-grade students (aged 13–14) from two intact programming classes at a public secondary school",
+      "obs": "O artigo chama de 'secondary', mas 8º ano / 13–14 anos corresponde, pela LDB, ao Ensino Fundamental (anos finais). Conferir o mapeamento na extração."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 49 (3), Seção 3.2; p. 50, Seção 4.1",
+      "trecho": "Students developed a Python adventure game incorporating variables, conditional statements, loops, and functions",
+      "obs": "Aulas de Information Technology, escola pública na China continental, 4 aulas de 45 min."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 51 (5), Seção 4.4 e Tabela 3; p. 52, Seção 6.1",
+      "trecho": "GenAI's adaptive feedback and real-time assistance enhanced problem-solving capabilities, reduced programming anxiety, and fostered collaborative learning behaviors.",
+      "obs": "Ganhos significativos em engajamento cognitivo e emocional."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 51 (5), Seções 4.3 e 4.4.2; p. 52, Seção 5.2",
+      "trecho": "Dependency Challenges reflected student concerns about over-reliance on AI assistance and anxiety about independent performance, particularly during assessments.",
+      "obs": "Também: engajamento comportamental sem diferença significativa (F = 1.394, p = .242)."
+    },
+    "Avaliação de impacto": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 49 (3), Seção 3.3; p. 51, Tabela 3",
+      "trecho": "Student engagement was measured using an adapted version of the Student Engagement Instrument (SEI)",
+      "obs": "Há avaliação de impacto quase-experimental, mas sobre engajamento (autorrelato), não sobre aprendizagem/desempenho. Não fica claro se conta como impacto na aprendizagem."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 50 (4), Seção 3.4; p. 49, Figura 1",
+      "trecho": "Quantitative data were analyzed using ANCOVA with pre-test scores as covariates to examine post-test differences between groups.",
+      "obs": "Quase-experimento EG (n=35) x CG (n=35), pré/pós-teste SEI, entrevistas semiestruturadas com análise temática."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 51 (5), Tabela 3 e Seção 4.4; p. 50, Tabela 2",
+      "trecho": "cognitive engagement (F = 14.826, p < .001) and emotional engagement (F = 9.637, p = .003) both showed significant improvements in the EG",
+      "obs": "Resultados referem-se a engajamento, não a aprendizagem."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 49 (3), Seção 3.2; p. 51, Seção 4.4.1",
+      "trecho": "real-time coding assistance, debugging suggestions, and example generation",
+      "obs": "Escrita/refino de código, depuração e compreensão de conceitos ('I cut out redundant parts')."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 49 (3), Seção 3.1",
+      "trecho": "a conversational GenAI tool that could generate code examples, provide explanations, and offer real-time debugging assistance",
+      "obs": "Assistente/tutor que gera exemplos, explica e ajuda a depurar."
+    },
+    "Grau de restrição": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 49 (3), Figura 1 e Seção 3.1",
+      "trecho": "GenAI-Assisted + Teacher Guidance",
+      "obs": "Menciona orientação do professor, mas não descreve regras, limites ou instruções de uso da ferramenta."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 47 (1), Introdução; p. 49, Seção 3.2",
+      "trecho": "few studies explicitly examine how GenAI contributes to broader STEM competencies such as collaboration, persistence, and critical thinking",
+      "obs": "O construto medido é engajamento (cognitivo, emocional, comportamental). Colaboração, persistência e pensamento computacional aparecem como motivação, sem serem definidos como competência-alvo medida."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 49 (3), Seção 3.2",
+      "trecho": "Both groups engaged in identical project tasks with the same learning objectives and outcomes. The only difference lay in instructional support",
+      "obs": "Valor negativo: conteúdo não mudou por causa da LLM."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nas Seções 3.2–3.4 e 6.2 como os alunos eram avaliados na disciplina; o artigo só descreve o SEI como instrumento de pesquisa, sem falar de avaliação dos estudantes."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 51 (5), Seção 4.3 e 4.4.2; p. 52, Seção 5.2",
+      "trecho": "dependency concerns emerged among half the interviewed students, highlighting the need for balanced implementation",
+      "obs": "Dependência surge como tema emergente das entrevistas (6 alunos), não como objetivo nem medida sistemática; limitações pedem estudos futuros sobre 'dependency risks'."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos, Resultados e Tabelas 2–3 alguma medida de desempenho/prova; só há medidas de engajamento (SEI). O grupo controle sem LLM foi medido em engajamento, não em desempenho."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 52 (6), Seção 6.2",
+      "trecho": "The four-week intervention may reflect novelty effects rather than sustained patterns ... Future research should conduct longer-term studies",
+      "obs": "Valor negativo: não houve pós-teste tardio; entrevistas na semana 5 apenas."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 50 (4), Tabela 1 e Seção 4.1; p. 49, Seção 3.1",
+      "trecho": "the sample comprised 38 males (54.3%) and 32 females (45.7%), with balanced age distribution",
+      "obs": "Gênero, idade e exposição prévia à programação são apenas descritos/usados para equivalência de grupos; não são analisados como moderadores. Entrevistas estratificadas por engajamento pós-teste, não por característica prévia."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Resultados (4.2–4.4) e Discussão análises por gênero, idade ou nível prévio; não há. Só a especulação cultural (cultura coletivista) na Seção 5.2, sem dado."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "A ferramenta é descrita apenas como 'conversational GenAI tool', sem nome de LLM nem versão."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefas (assistência de código, depuração, exemplos), nível (8º ano, 13–14 anos) e contexto (aulas de TI com Python/PBL) estão claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios (engajamento cognitivo/emocional, menos ansiedade, colaboração) e limitações (dependência, ansiedade em avaliações, sem efeito comportamental) são reportados."
+    },
+    "QP4": {
+      "veredito": "PARCIAL",
+      "justificativa": "Método e resultados estão claros, mas o impacto avaliado é em engajamento, não em aprendizagem; não há medida de desempenho."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Atividades mediadas e papel da LLM estão descritos; o grau de restrição de uso não é detalhado."
+    },
+    "QP6": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "A competência-alvo é ambígua (o foco é engajamento); conteúdo declarado como inalterado e mudança de avaliação ausente."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência só aparece como tema emergente das entrevistas e não há medida de desempenho sem LLM."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Características dos alunos são só descritas, sem análise de moderação nem efeito diferencial."
+    }
+  }
+}

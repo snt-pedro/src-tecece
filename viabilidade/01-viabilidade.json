@@ -1,0 +1,171 @@
+{
+  "artigo": "01",
+  "arquivo": "1-A_Comparative_Study_on_the_Effectiveness_of_Generative_AI_Tools_and_Pair_Programming_in_College_Students_Programming_Learning.pdf",
+  "titulo": "A Comparative Study on the Effectiveness of Generative AI Tools and Pair Programming in College Students' Programming Learning",
+  "leitura": {
+    "paginas": 5,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 1 Abstract; p. 2 Seção III.B e Fig. 1",
+      "trecho": "a hierarchical guided AI tool based on large language models",
+      "obs": "Nenhum modelo nomeado no texto; a Fig. 1 mostra apenas logotipos sem legenda. Só se sabe 'AI tools'/'LLMs'."
+    },
+    "Versão ou variante": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei versão/modelo/GPT nos Métodos (Seção III), Fig. 1 e Resultados; nada informado."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III.B",
+      "trecho": "The first function is Knowledge Q&A... The second function is Code error correction and debugging... The last function is code interpretation",
+      "obs": "Três funções: Q&A de conceitos, correção/depuração, interpretação de código com exemplos."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1 Abstract; p. 2 Seção III.A",
+      "trecho": "80 undergraduate students of the C language programming course",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2 Seção III.A",
+      "trecho": "students from two classes majoring in Digital Media Technology",
+      "obs": "Curso de linguagem C, universidade em Wuhan, laboratório, 8 semanas, 90 min/semana."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção V",
+      "trecho": "AI tools can provide personalized learning support, making the programming process more efficient.",
+      "obs": "Melhor desempenho, autoeficácia e interesse; feedback imediato."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção V",
+      "trecho": "the observed improvements may be influenced by the novelty effect",
+      "obs": "Também: um único universidade e curso de C; recomenda estudos longitudinais."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1 Abstract; p. 3 Seção III.B e IV",
+      "trecho": "quasi-experimental design to investigate the impact of AI methods on students' academic performance, self-efficacy, and learning interest",
+      "obs": "Sim, houve avaliação de impacto."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seções III.B-C e IV",
+      "trecho": "The pre-test and post-test of programming proficiency were jointly developed by two experienced teachers",
+      "obs": "Quase-experimento, pré/pós-teste (50 pontos), questionários Likert, t-tests e ANCOVA; grupo controle com programação em pares."
+    },
+    "Resultados reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3 Tabela I; p. 3-4 Seções IV.B-D",
+      "trecho": "The score of the post-test and the score of the pre-test in the control group were close (t=0.087, p>0.05).",
+      "obs": "Resultados numéricos completos, mas há inconsistências: na Tabela I a diferença do grupo PP é 0.16 enquanto 25.47-25.59 = -0.12; na Seção IV.C (interesse) o texto conclui sobre 'self-efficacy' e cita η²=0.171 sem os demais valores claros. Não há ANCOVA para desempenho."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Fig. 2 e Seção III.B",
+      "trecho": "Use AI to understand the basic knowledge / Use AI to assist in code design / Use AI to assist in debugging code",
+      "obs": "Compreensão de conceitos, projeto de código e depuração."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção II.B e III.B",
+      "trecho": "Artificial intelligence, as a virtual partner, can provide immediate feedback.",
+      "obs": "Parceiro virtual/tutor de Q&A, depurador e explicador de código; substitui o par humano."
+    },
+    "Grau de restrição": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 2, Seção II.B e III.B",
+      "trecho": "we should introduce a more refined \"hierarchical\" guiding strategy",
+      "obs": "Há estratégia de orientação hierárquica (conhecimento, depuração, interpretação), mas não se descreve como o uso foi limitado (instruções, proibição de código pronto, prompts)."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1 Abstract; p. 2 Seção II.B",
+      "trecho": "students are helped to build programming cognition step by step",
+      "obs": "Foco em desempenho de programação, autoeficácia e interesse (resultados medidos); competência específica (ex.: depuração, raciocínio) não é declarada como alvo."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei mudança de conteúdo ensinado nas Seções III e V; não mencionada."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei mudança no método de avaliação em III.C e V; mesmo pré/pós-teste para os dois grupos, sem menção a mudança por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Excessive reliance aparece só como motivação na Seção II.B (p. 2); o estudo não mede nem analisa dependência/perda de habilidade em Resultados ou Discussão."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3, Seção III.C",
+      "trecho": "The pre-test and post-test of programming proficiency",
+      "obs": "Há pós-teste de desempenho para ambos os grupos, mas o texto não diz se o grupo IA realizou o pós-teste sem acesso à IA."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3 Fig. 2; p. 4-5 Seção V",
+      "trecho": "longitudinal studies are recommended to assess the sustained impact of AI tools on learning outcomes",
+      "obs": "Valor negativo: só pós-teste na semana 8, sem follow-up; a ausência é reconhecida como limitação."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 2 Seção III.A; p. 3 Seção IV.A",
+      "trecho": "Baseline measurements indicated that the initial programming ability, programming interest, and self-efficacy levels of all groups were comparable.",
+      "obs": "Habilidade prévia, idade e autoeficácia só usados para verificar homogeneidade e como covariável (pré-teste) na ANCOVA, não como moderadores."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei análise por subgrupos/moderação em IV e V; nenhum efeito diferencial por nível prévio, gênero ou idade. Só consta que a covariável pré-teste não teve efeito significativo (p. 4)."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "A LLM não é nomeada (apenas 'AI tools based on LLMs', logotipos na Fig. 1) e não há versão."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefas (Q&A, depuração, interpretação) e nível (graduação, curso de C) bem especificados."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios e limitações explícitos na Seção V."
+    },
+    "QP4": {
+      "veredito": "PARCIAL",
+      "justificativa": "Houve avaliação com método claro (quase-experimento, ANCOVA), mas os resultados têm inconsistências numéricas/textuais."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Atividades e papel claros; o grau de restrição do uso não é detalhado."
+    },
+    "QP6": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Competência-alvo ambígua e nenhuma mudança de conteúdo ou avaliação mencionada."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência não investigada e não está claro se o pós-teste foi feito sem IA."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Fatores prévios só usados como controle/homogeneidade; sem análise de efeito diferencial."
+    }
+  }
+}

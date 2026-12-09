@@ -1,0 +1,147 @@
+{
+  "artigo": "43",
+  "arquivo": "43-Improving students' programming performance an integrated mind mapping and generative AI chatbot learning approach.pdf",
+  "titulo": "Improving students' programming performance: an integrated mind mapping and generative AI chatbot learning approach",
+  "leitura": {
+    "paginas": 13,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Method – Design of the GenAI chatbot based on a large language model",
+      "trecho": "the research team constructed a GenAI chatbot based on a large language model, choosing GPT-4 as the core model",
+      "obs": "Chatbot próprio (aplicação web) acessando GPT-4 via API da OpenAI (p. 4)."
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3–4, Method – Design of the GenAI chatbot",
+      "trecho": "Interaction with GPT-4 is via OpenAI's API, ensuring that data privacy standards are strictly adhered to.",
+      "obs": "Variante informada como GPT-4; não há snapshot/data do modelo. Em p. 4 aparece 'GPT-4 (or the Large Language Model)', redação levemente vaga."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4–6, Method – Design of thinking maps scaffolding and teaching activities; Fig. 4",
+      "trecho": "the present study proposed a learning method that integrates mind mapping with GenAI chatbots",
+      "obs": "Chatbot como assistente de aprendizagem integrado a mapas mentais em cinco etapas (definir problema, analisar, formular solução, programar, resumir/refletir)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Method – Participants",
+      "trecho": "The 111 participants in this study were seventh-grade students (11–12 years old) from three classes in a public junior high school in southeastern China.",
+      "obs": "Corresponde a Ensino Fundamental (anos finais) na LDB."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Method – Participants",
+      "trecho": "The course taught the same content and was taught by the same IT teacher. The main content included \"Python Programming Basics\"",
+      "obs": "Curso de TI/introdução a Python, 11 semanas, 1 aula de 40 min por semana (p. 6)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10, Conclusions; Tabelas 3–17",
+      "trecho": "the learning method of integrating mind maps with a GenAI chatbot had a positive effect on students' programming performance, creative thinking, critical thinking, and problem-solving tendencies",
+      "obs": "Também aumento de autoeficácia nos três grupos (Tabela 17), atribuído ao feedback em tempo real do chatbot (p. 10)."
+    },
+    "Limitações reportadas": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 11, Limitations and further research; p. 2, Introduction",
+      "trecho": "First, the experimental intervention time was short, only 6 weeks, and the improvement of programming performance requires long-term investment",
+      "obs": "As limitações reportadas são do estudo (duração, amostra, método de avaliação). Limitações da abordagem com LLM aparecem só como motivação citando a literatura ('Over-reliance on these chatbots may weaken students' ability to think independently'), sem dados próprios; o grupo só-chatbot teve desempenho inferior, o que pode ser lido como limitação do uso sem andaime."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Method; p. 6, Fig. 5",
+      "trecho": "this quasi-experimental study was conducted with three groups of 111 middle school students",
+      "obs": "Sim: dois grupos experimentais (mapa mental + chatbot) e controle (só chatbot)."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Instrument; Results",
+      "trecho": "we conducted a pretest and posttest of programming knowledge, pre- and post-questionnaire surveys of CT, programming self-efficacy, and programming learning motivation, as well as interviews",
+      "obs": "ANOVA one-way, Tukey post hoc e t pareado (Jamovi). Entrevistas e motivação são citadas no instrumento, mas não há resultados delas no artigo. Pequenas inconsistências: texto remete o post hoc à Tabela 2 (é a Tabela 4); Tabela 3 tem df2 = 71.8 (sugere Welch) embora rotulada 'Fisher's'."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7–11, Results; Tabelas 1–17",
+      "trecho": "the posttest mean of Experimental Group 1 was 9.31 points higher than that of the control group, and the difference was statistically significant (t = 5.34, p < 0.001)",
+      "obs": "Resultados quantitativos com estatísticas para desempenho, PC (e dimensões) e autoeficácia."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5–6, Method (etapas 1–5); Fig. 4",
+      "trecho": "The GenAI chatbot provided debugging suggestions and instant error correction functions in real time based on the students' code",
+      "obs": "Compreender/analisar o problema, planejar solução, escrever código/depurar e refletir (Fig. 4: 'Explain the Problem and Answer Questions', 'Provide Examples and Correct Errors in Real Time')."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Fig. 1; p. 5–6, Method",
+      "trecho": "AI chatbot guides students to ask questions and gives examples of questions ... The AI chatbot provides prompts and asks questions to the students",
+      "obs": "Papel de tutor/assistente que orienta, sugere soluções, dá exemplos e corrige erros."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Method; p. 5, Program writing",
+      "trecho": "the teacher organized the students to write code on the computer and made rounds to supervise the students to see if they were generating code directly",
+      "obs": "Uso guiado: prompts de sistema por etapa, andaime de mapa mental nos grupos experimentais, supervisão contra geração direta de código; ao mesmo tempo 'students were free to interact with the GenAI chatbot at various stages'. Controle usou só o chatbot, sem mapa mental."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, RQ1–RQ3; p. 7, Instrument",
+      "trecho": "to investigate whether there are differences in the impact of various types of mind mapping-supported GenAI chatbots on students' programming academic performance, computational thinking, and programming self-efficacy",
+      "obs": "Pensamento computacional em cinco dimensões (criatividade, pensamento algorítmico, cooperação, pensamento crítico, resolução de problemas), desempenho em programação e autoeficácia."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 6, Method (procedimento experimental)",
+      "trecho": "the first 3 weeks of the study consisted of lessons on the basics of the Python programming language and the use of the GenAI chatbot",
+      "obs": "Houve ensino do uso do chatbot nas primeiras semanas, mas o artigo não apresenta isso como mudança curricular; afirma que os grupos tiveram 'the same content'. Não há declaração explícita de conteúdo acrescentado ou removido por causa da LLM."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Method/Instrument, Discussion, Conclusions e Limitations (p. 7, 9–11): a avaliação foi por pré/pós-teste e questionários; não há menção a mudança no modo de avaliar os alunos por causa da LLM (as limitações só dizem que faltou avaliar mapas mentais e dados de interação)."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1, Abstract; p. 2, Introduction",
+      "trecho": "Over-reliance on these chatbots may weaken students' ability to think independently and affect their learning effectiveness.",
+      "obs": "A dependência excessiva motiva o desenho (o mapa mental 'will also avoid the tendency of students to get their answers directly from the GenAI chatbot'), mas nenhuma RQ, medida ou análise examina dependência. Leitura mais provável: não investigada; o artigo não declara isso explicitamente."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 7, Instrument",
+      "trecho": "We designed the pre- and posttest questions of programming knowledge based on the course syllabus, which were revised by two senior IT teachers.",
+      "obs": "Há pós-teste de conhecimento de programação, mas o artigo não diz se foi feito sem acesso ao chatbot. Todos os grupos (inclusive controle) usaram o chatbot, logo não há grupo sem LLM."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Fig. 5; p. 11, Limitations",
+      "trecho": "the experimental intervention time was short, only 6 weeks ... so the findings need to be further validated by long-term studies",
+      "obs": "Valor negativo: só pós-teste imediato na semana 11 (Fig. 5); não houve pós-teste tardio ou follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Participants, Results e Discussion (p. 3, 7–10): gênero e conhecimento prévio são só descritos (contagem por sexo; pré-teste usado para checar equivalência dos grupos), sem análise de moderação por fatores do estudante."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Results, Tabelas 1–17 e Discussion: as comparações são apenas entre grupos de tratamento; nenhum resultado é estratificado por gênero, proficiência prévia ou outra característica do estudante."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "O artigo informa GPT-4 via API da OpenAI como modelo do chatbot."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (chatbot integrado a mapas mentais nas etapas de resolução de problemas) e nível (7º ano, ensino fundamental) estão claros."},
+    "QP3": {"veredito": "PARCIAL", "justificativa": "Benefícios são bem reportados; limitações são do desenho do estudo, e as da LLM só aparecem como motivação a partir da literatura."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Quase-experimento com pré/pós-teste, ANOVA e Tukey, com resultados estatísticos detalhados."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades mediadas, papel do chatbot e grau de restrição (prompts por etapa, andaime de mapa mental, supervisão contra geração direta de código) estão descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competências-alvo (PC e dimensões, desempenho, autoeficácia) claras; mudanças de conteúdo/avaliação não são declaradas (complementares)."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência é só motivação, sem análise; não se sabe se o pós-teste foi sem chatbot e não há grupo sem LLM."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Não há análise de fatores do estudante como moderadores do uso ou dos ganhos."}
+  }
+}

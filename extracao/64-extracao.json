@@ -1,0 +1,221 @@
+{
+  "artigo": "64",
+  "arquivo": "64-Um estudo exploratório sobre o uso de LLMs como recurso para o aprendizado de fundamentos de programação.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Um estudo exploratório sobre o uso de LLMs como recurso para o aprendizado de fundamentos de programação",
+      "estado": "OK",
+      "evidencia": "p. 1, título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Portela, A. K. E.; Vieira, J. K. M.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Antonio Kaio E. Portela, Jeferson K. M. Vieira\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O PDF não traz data de publicação; dados vão até 2024.1 e há referência de 2025 (Rosa et al. 2025), indicando publicação em 2025 ou depois, mas o ano não está explícito."
+    },
+    "Veículo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O PDF (formato do template SBC) não identifica periódico/conferência."
+    },
+    "Tipo de estudo": {
+      "valor": "estudo observacional/exploratório",
+      "estado": "OK",
+      "evidencia": "p. 1, título/Resumo: \"Um estudo exploratório\"; p. 4, Seção 4: \"(1) análise dos dados históricos [...] (2) entrevistas com professores [...] (3) aplicação de um survey\"",
+      "obs": "Autores declaram estudo exploratório; o desenho combina análise quantitativa de dados históricos de aprovação, entrevistas semiestruturadas e survey transversal (métodos mistos). Também cabe 'estudo observacional/exploratório'.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "métodos mistos"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT; GitHub Copilot; Gemini; Codeium",
+      "estado": "OK",
+      "evidencia": "p. 9, Seção 5.3: \"ChatGPT (76%), Copilot (14%), Gemini (9%) e Codeium (1%)\"",
+      "obs": "Ferramentas relatadas pelos alunos no survey; o estudo não forneceu nenhuma ferramenta. Na p. 9 (5.4) os autores falam em 'ChatGPT e GitHub Copilot'."
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Só aparecem os nomes das ferramentas (ChatGPT, Copilot, Gemini, Codeium); busquei em Métodos e Resultados."
+    },
+    "Tarefa pedagógica": {
+      "valor": "aprendizado de conceitos de programação; obtenção de exemplos/snippets de código; resolução de problemas de codificação; depuração de código; desenvolvimento de projetos; otimização de código; reformulação/explicação de enunciados",
+      "estado": "OK",
+      "evidencia": "p. 9, Seção 5.3: \"aprendizado de conceitos de programação (36%), obtenção de exemplos ou snippets de código (23%), resolução de problemas de codificação (20%), depuração de código (15%)\"; p. 8: \"reformular enunciados ou fornecer explicações mais detalhadas\"",
+      "obs": "Usos autorrelatados pelos alunos e relatados pelos professores; não há intervenção desenhada."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 2: \"disciplinas introdutórias de programação em seis cursos de graduação do Campus Quixadá da Universidade Federal do Ceará\"",
+      "obs": "Termo original: 'cursos de graduação'."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Fundamentos de Programação (FUP, 96h) e Introdução à Programação para Design (IPD, 64h) — disciplinas introdutórias (CS1) em 6 cursos de graduação da UFC Quixadá; dados históricos 2015–2024.1 (3.857 matrículas); entrevistas com 4 professores (2024.1); survey com N=68 alunos de 334 matriculados em 2024.1",
+      "estado": "OK",
+      "evidencia": "p. 4: \"Fundamentos de Programação (FUP) [...] Introdução à Programação para Design (IPD)\"; p. 5: \"um total de 3.857 matrículas\"; p. 8: \"A pesquisa contou com 68 participantes [...] 334 alunos\"; p. 6: \"quatro dos seis professores\"",
+      "obs": "Sem intervenção com duração definida; estudo transversal."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] aumento da taxa média de sucesso de 0,47 (pré-LLMs) para 0,77 (pós-LLMs), em todos os cursos, sem relação causal estabelecida; [percebido] 84% dos alunos relataram impacto muito positivo e 11% positivo na superação de desafios; [percebido] apoio ao aprendizado autônomo, sobretudo para quem estuda sozinho; [percebido] ajuda a esclarecer dúvidas e corrigir erros, permitindo avançar em atividades difíceis; [percebido] apoio mais expressivo para alunos sem experiência prévia",
+      "estado": "OK",
+      "evidencia": "p. 9, 5.4: \"A média geral da taxa de aprovação subiu de 0,47 no período pré-LLMs para 0,77\"; p. 9, 5.3: \"(84%) respondeu que o impactou foi muito positivo\"; p. 7: \"facilitador do aprendizado autônomo\"",
+      "obs": "O aumento de aprovação é correlacional; os autores ressalvam outros fatores."
+    },
+    "Limitações reportadas": {
+      "valor": "[estudantes] risco de dependência excessiva, resolvendo problemas sem compreender conceitos; [estudantes] dificuldade em avaliar se as respostas estão corretas, levando à adoção de soluções erradas; [estudantes] pular etapas como planejar antes de codificar; [estudantes] plágio/uso inadequado em avaliações; [LLM] respostas imprecisas que exigem ajustes (70% úteis mas com ajustes; 21% frequentemente imprecisas); [estudo] não permite relação causal entre uso de LLMs e aumento da taxa de sucesso (outros fatores, como mudanças pedagógicas e curriculares); [estudo] amostra do survey (68 alunos) limita generalização; [estudo] período da pandemia dificulta a análise",
+      "estado": "OK",
+      "evidencia": "p. 7: \"todos os professores alertaram para o risco de dependência excessiva\"; p. 9: \"70% afirmou que são úteis, mas com necessidade de ajustes\"; p. 10: \"a análise não permite estabelecer uma relação causal direta\"; p. 10: \"amostra do survey, composta por 68 estudantes\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — comparação da taxa de sucesso (aprovação) das disciplinas antes e depois da popularização dos LLMs",
+      "estado": "OK",
+      "evidencia": "p. 4: \"Essa métrica permitiu uma análise quantitativa do desempenho acadêmico [...] para avaliar potenciais impactos da introdução de tecnologias como os LLMs\"",
+      "obs": "A medida é desempenho acadêmico agregado (aprovação por turma), mas não está vinculada ao uso individual de LLMs nem isola o efeito; os autores dizem não haver relação causal. O survey mede apenas percepção do impacto.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — comparação da taxa de sucesso (aprovação) das disciplinas antes e depois da popularização dos LLMs"
+      }
+    },
+    "Método de avaliação": {
+      "valor": "Análise de dados históricos de aprovação (taxa de sucesso = aprovados/matriculados por turma) comparando períodos pré-LLMs (2015.1–2019.2 e 2022.1–2022.2), pandemia (2020.1–2021.2) e pós-LLMs (2023.1–2024.1); complementado por entrevistas com professores e survey de percepção",
+      "estado": "OK",
+      "evidencia": "p. 4: \"A taxa de sucesso foi definida como a razão entre o número de estudantes aprovados e o total de matriculados em cada turma\"; p. 5: \"segmentados em três períodos distintos\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "positivo — média geral da taxa de sucesso subiu de 0,47 (pré-LLMs) para 0,77 (pós-LLMs); por curso: CC 0,60→0,87; SI 0,45→0,73; EC 0,55→0,84; ES 0,45→0,89; Redes 0,28→0,63; Design Digital 0,48→0,64; semestres pós-LLMs: 0,75 (2023.1), 0,81 (2023.2), 0,74 (2024.1); sem teste estatístico; autores não estabelecem causalidade",
+      "estado": "OK",
+      "evidencia": "p. 5, Tabela 1: \"MÉDIA GERAL 0,47 0,77\"; Figura 1 (p. 6): valores 0,75; 0,81; 0,74",
+      "obs": "O texto da p. 5 diz 'A média geral aumento 0,30'."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "explicação/compreensão de código; escrita de código; depuração; compreensão do problema; revisão/refatoração; outra (aprendizado de conceitos de programação)",
+      "estado": "OK",
+      "evidencia": "p. 9: \"aprendizado de conceitos de programação (36%), obtenção de exemplos ou snippets de código (23%), resolução de problemas de codificação (20%), depuração de código (15%) [...] otimização de código (1%)\"; p. 8: \"reformular enunciados\"",
+      "obs": "Mapeamento a partir dos usos autorrelatados; 'otimização de código' mapeada para revisão/refatoração e 'reformular enunciados' para compreensão do problema."
+    },
+    "Papel da LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo não desenha um papel para a LLM; o papel é inferido dos usos relatados por alunos e professores.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "ferramenta de apoio/assistente de estudo (tutor informal, gerador de código/exemplos, apoio à depuração)"
+      }
+    },
+    "Grau de restrição": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há intervenção; o uso foi espontâneo pelos alunos, com políticas variando por professor (uso permitido com registro e refação sem apoio no caso do Professor 3; orientação sobre uso consciente; proibição em provas). O que restou ao aluno variou: fazer as atividades, eventualmente refazê-las sem LLM e realizar provas sem ferramenta.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "livre"
+      }
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo mira fundamentos de programação em geral; pensamento computacional e senso crítico aparecem apenas em falas de professores.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "São práticas/recomendações de professores individuais relatadas nas entrevistas, não uma mudança de conteúdo declarada pelos autores para as disciplinas.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "[recomendada] ensinar os alunos a usar LLMs para fortalecer o pensamento computacional: formular perguntas, avaliar criticamente respostas; Professor 2 usa LLMs em aulas avançadas para discutir boas práticas e uso crítico"
+      }
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "[efetivada] provas em papel com monitoramento para evitar uso das ferramentas (Professores 1 e 4); [efetivada] questões mais desafiadoras e baseadas em raciocínio lógico; [efetivada] acompanhamento via GitHub/histórico de interações para identificar uso inadequado (Professores 3 e 4); [efetivada] exigência de declarar o uso e refazer atividades sem LLM (Professor 3)",
+      "estado": "OK",
+      "evidencia": "p. 6: \"Os Professores 1 e 4 aplicaram provas em papel e monitoraram os alunos de perto [...] incluíram questões mais desafiadoras\"; p. 8: \"uso de plataformas como GitHub para acompanhar o progresso individual\"",
+      "obs": "Efetivadas pelos professores nas disciplinas (relatadas em entrevistas), não pelo desenho do estudo."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"todos os professores alertaram para o risco de dependência excessiva\"; p. 10: \"seu uso inadequado pode levar à dependência excessiva\"",
+      "obs": "Dependência aparece como percepção dos professores nas entrevistas e na introdução/considerações finais, mas não foi objetivo, hipótese nem medida do estudo.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 5: \"Período 1 - Pré-LLMs: linha de base, sem influência significativa de LLMs\"",
+      "obs": "A taxa de aprovação do período pré-LLMs funciona como linha de base histórica sem LLM, mas não é uma medida dos mesmos estudantes nem da mesma avaliação. Professores relatam provas em papel sem ferramentas, mas seus resultados não são reportados separadamente.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Não"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "",
+      "obs": "Não há medida após intervalo de tempo; o survey é transversal e as taxas de aprovação são por semestre."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "experiência prévia em programação",
+      "estado": "OK",
+      "evidencia": "p. 9: \"foi realizada uma comparação entre os alunos com experiência prévia e os sem experiência prévia em programação\"",
+      "obs": "Autoclassificação: 3% avançado, 33% intermediário, 33% iniciante, 31% sem experiência (p. 8)."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "Alunos sem experiência prévia perceberam apoio maior: 63% afirmaram que as LLMs ajudaram significativamente a superar desafios, contra 36% dos com experiência prévia; quanto à qualidade, ambos os grupos viram as soluções como úteis mas com ajustes (72% com experiência; 68% sem)",
+      "estado": "OK",
+      "evidencia": "p. 9: \"Alunos sem experiência prévia relataram um apoio mais expressivo, com 63% [...] apenas 36% dos alunos com experiência prévia\"",
+      "obs": "Diferença em percepção (survey), não em desempenho medido."
+    }
+  },
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

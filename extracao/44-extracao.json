@@ -1,0 +1,187 @@
+{
+  "artigo": "44",
+  "arquivo": "44-Improving Young Learners with Copilot The Influence of Large Language Models (LLMs) on Cognitive Load and Self-Efficacy in K-12 Programming Education.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Improving Young Learners with Copilot: The Influence of Large Language Models (LLMs) on Cognitive Load and Self-Efficacy in K-12 Programming Education",
+      "estado": "OK",
+      "evidencia": "p. 284 (p. 1 do PDF), cabeçalho",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Choi, W. C.; Peng, J.; Choi, I. C.; Lei, H.; Lam, L. C.; Chang, C. I.",
+      "estado": "OK",
+      "evidencia": "p. 284, bloco de autores: \"Wan Chong Choi ... Jun Peng* ... Iek Chong Choi ... Huey Lei ... Lai Chu Lam ... Chi In Chang\"",
+      "obs": "Jun Peng é o autor correspondente."
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 284, cabeçalho: \"2025 International Conference on Artificial Intelligence and Education\"; rodapé: \"©2025 IEEE\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "2025 5th International Conference on Artificial Intelligence and Education (ICAIE), IEEE",
+      "estado": "OK",
+      "evidencia": "p. 284, margem lateral: \"2025 5th International Conference on Artificial Intelligence and Education (ICAIE) | 979-8-3315-2295-7/25/$31.00 ©2025 IEEE\"",
+      "obs": "DOI: 10.1109/ICAIE64856.2025.11158328"
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 284, Abstract: \"the study employed a quasi-experimental design involving primary school students in Macao\"",
+      "obs": "Grupo único com pré e pós-teste (CCLS e GSES), sem grupo controle; desenho compatível com o rótulo declarado."
+    },
+    "LLM utilizada": {
+      "valor": "Microsoft Copilot",
+      "estado": "OK",
+      "evidencia": "p. 285, Seção III.B.3: \"We chose Copilot as the LLM tool since it is free, requires only an Office account for login, and is web-based\"",
+      "obs": "ChatGPT-o1 é citado apenas na Discussão como modelo mais recente, sem uso no estudo."
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O artigo só diz 'Microsoft Copilot'/'Copilot' (versão web); nenhuma versão do modelo subjacente é informada. Busquei em Metodologia, Resultados e Discussão."
+    },
+    "Tarefa pedagógica": {
+      "valor": "tutoria/explicação das respostas corretas de uma avaliação de programação; geração de questões semelhantes para prática; geração de diálogos para animações em Scratch (apoio à criação)",
+      "estado": "OK",
+      "evidencia": "p. 286, Seção III.B.3.d: \"used Copilot to analyze and explain the correct answers\"; \"enabling the AI to generate additional similar questions for practice\"; III.B.3.e: \"Students utilized Copilot to generate dialogues between characters\"",
+      "obs": "Também houve etapa de introdução a LLMs e prática de escrita de prompts (III.B.3.a-b)."
+    },
+    "Nível de ensino": {
+      "valor": "Ensino Fundamental – anos iniciais",
+      "estado": "OK",
+      "evidencia": "p. 285, Seção III.A: \"conducted in a Macao primary school involving 20 grade three students from age 8 to 9\"",
+      "obs": "Termo original: 'primary school', 'grade three', 'age 8 to 9'; o título usa 'K-12'."
+    },
+    "Disciplina ou contexto": {
+      "valor": "ensino de programação em escola primária de Macau (programação em blocos/Scratch e questões textuais/pensamento computacional); N=20; 3 semanas (12 sessões de 40 min)",
+      "estado": "OK",
+      "evidencia": "p. 285, Seção III.B.3: \"The instructional period lasted three weeks, with four sessions each week, totaling twelve sessions. Each session lasted 40 minutes.\"",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] redução significativa da carga mental (2,68→1,81; t=3,86; p=0,001); [medido] redução significativa do esforço mental (2,63→1,75; t=4,52; p=0,000); [medido] redução da carga cognitiva geral (2,66→1,79; t=4,33; p=0,000); [medido] aumento significativo da autoeficácia (GSES 3,02→3,25; t=-2,27; p=0,035); [medido] correlação negativa forte entre carga cognitiva e autoeficácia (r=-0,625); [percebido] feedback imediato e personalizado do Copilot como tutor; [percebido] explicações precisas para questões de programação textual; [percebido] agilizou a criação de diálogos nas animações, permitindo foco no refinamento dos programas",
+      "estado": "OK",
+      "evidencia": "p. 286, Tabela I e II; p. 287: \"The strongest negative correlation was observed between the CCLS overall and GSES overall measures (r = -0.625, p < 0.01)\"; p. 287, V.B.2: \"Copilot delivered immediate, personalized feedback tailored to individual student queries\"",
+      "obs": "Os benefícios 'percebidos' são interpretações dos autores a partir de observações; os medidos são autorrelatos em escalas (CCLS e GSES)."
+    },
+    "Limitações reportadas": {
+      "valor": "[estudo] amostra pequena de uma única escola primária, limitando a generalização; [estudo] curta duração impede conclusões sobre efeitos de longo prazo; [LLM] suporte limitado a tarefas de programação em blocos (imagens): Copilot às vezes falhou em interpretar capturas de tela; [LLM] modelos mais novos com melhor suporte a imagens são pagos, limitando o uso em sala; [estudo] ganho moderado de autoeficácia (Δ=0,23), possivelmente por linha de base alta ou intervenção curta; [estudo] correlação não implica causalidade",
+      "estado": "OK",
+      "evidencia": "p. 288, VII: \"This study involved a small sample from a single primary school, limiting generalizability. The short duration restricts insights into long-term effects.\"; p. 287, V.A.2: \"Copilot sometimes failed to interpret the image inputs correctly\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 286, Seção III.B.4: \"we conducted a post-test using the CCLS and GSES to assess student cognitive load and learning motivation changes\"",
+      "obs": "Foram avaliadas apenas carga cognitiva (CCLS) e autoeficácia (GSES), ambas autorrelatadas. A avaliação de programação de 20 questões foi aplicada uma única vez, como linha de base e atividade de aprendizagem, sem pós-teste nem resultados reportados. Os próprios autores recomendam investigar 'programming skill development' no futuro (p. 288)."
+    },
+    "Método de avaliação": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Não houve avaliação do efeito na aprendizagem. Para carga cognitiva e autoeficácia: pré e pós-teste (CCLS, 8 itens, Likert de 6 pontos, α=0,916; GSES, 10 itens, Likert de 4 pontos, α=0,874), teste t pareado e correlação de Pearson em SPSS."
+    },
+    "Resultados reportados": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Sem avaliação de aprendizagem. Resultados em constructos não cognitivos: carga cognitiva geral 2,66→1,79 (t=4,33; p=0,000); autoeficácia 3,02→3,25 (t=-2,27; p=0,035); N=20. O texto diz que a média pós-teste geral da carga cognitiva 'appears missing from the table', mas a Tabela I mostra 1,79 (contradição interna)."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "explicação/compreensão de código; reflexão/metacognição; outra (prática com questões geradas pela LLM; geração de diálogos/textos para animações em Scratch)",
+      "estado": "OK",
+      "evidencia": "p. 286, III.B.3.d: \"They identified their incorrect responses and used Copilot to analyze and explain the correct answers\"; III.B.3.e: \"Students utilized Copilot to generate dialogues between characters to expedite the development process\"",
+      "obs": "A análise de erros com explicação das respostas corretas pode ser lida como compreensão de código e/ou reflexão sobre os próprios erros; a geração de diálogos apoia a criação de conteúdo, não a escrita de código em si.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "explicação/compreensão de código; reflexão/metacognição; outra (prática com questões geradas pela LLM; geração de diálogos/textos para animações em Scratch)"
+      }
+    },
+    "Papel da LLM": {
+      "valor": "tutor (explicador de respostas/feedback); gerador de exercícios; gerador de conteúdo textual para projetos criativos",
+      "estado": "OK",
+      "evidencia": "p. 286, III.B.3.d: \"Using Copilot as a Learning Tutor\"; \"enabling the AI to generate additional similar questions for practice\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "orientado",
+      "estado": "OK",
+      "evidencia": "p. 285, III.B.3.b: \"The teacher provided examples of effective prompts, and students practiced inputting different prompts into Copilot\"",
+      "obs": "Uso estruturado em etapas guiadas pelo professor, com treino prévio de prompts, numa ferramenta não configurada (Copilot web). O aluno resolve a avaliação sem a LLM, identifica seus erros e pede explicações; pratica com questões geradas; e desenvolve a animação em Scratch, usando o Copilot só para gerar os diálogos dos personagens."
+    },
+    "Competência-alvo": {
+      "valor": "autoeficácia em programação; redução da carga cognitiva",
+      "estado": "OK",
+      "evidencia": "p. 284, Introdução: \"How does Copilot-assisted instruction affect students' self-efficacy in programming tasks?\"",
+      "obs": "O desenho e a avaliação miram constructos afetivos/cognitivos (carga cognitiva e autoeficácia), não uma habilidade de programação específica; menção pontual a pensamento computacional na avaliação de linha de base.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "autoeficácia em programação; redução da carga cognitiva (aprendizagem geral de programação)"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Houve uma etapa sobre LLMs e prompts na intervenção, mas os autores não discutem mudança do conteúdo curricular por causa da LLM."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há declaração sobre alterar a forma de avaliar os estudantes."
+    },
+    "Dependência investigada": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 285-286, Seções III.B e III.C (instrumentos: apenas CCLS e GSES)",
+      "obs": "Dependência excessiva ou perda de habilidade não é medida nem mencionada no artigo."
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 286, III.B.3.c: \"This step helped establish a baseline for students' programming proficiency before integrating Copilot into their learning process.\"",
+      "obs": "Há uma avaliação de programação (20 questões de múltipla escolha) feita antes do uso do Copilot, mas só como linha de base/atividade; não há medida após a intervenção sem LLM e os resultados dessa avaliação não são reportados. As medidas de resultado são autorrelatos (CCLS e GSES).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Não"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 288, VII: \"The short duration restricts insights into long-term effects.\"",
+      "obs": "Apenas pós-teste imediato ao fim das três semanas."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 285, III.A: \"They had no prior LLMs using experience before participating in the study.\"",
+      "obs": "Idade, série e ausência de experiência com LLMs só descrevem a amostra; a autoeficácia prévia (linha de base 3,02) é citada apenas para explicar o ganho moderado, sem análise segmentada. Estilos de aprendizagem e estratégias cognitivas são sugeridos para pesquisas futuras."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator do estudante foi analisado."
+    }
+  },
+  "leitura": {
+    "paginas": 5,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

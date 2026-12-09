@@ -1,0 +1,171 @@
+{
+  "artigo": "27",
+  "arquivo": "27-Enhancing data analysis and programming skills through structured prompt training - The impact of generative AI in engineering education.pdf",
+  "titulo": "Enhancing data analysis and programming skills through structured prompt training: The impact of generative AI in engineering education",
+  "leitura": {
+    "paginas": 11,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Introdução (descrição dos grupos)",
+      "trecho": "Experimental Group 2: Participants have access to the internet and GenAI (ChatGPT) with prompt training. (G3)",
+      "obs": "ChatGPT também citado na Seção 4.4 (SUS) e na Fig. 4."
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 2 e p. 8, Seção 4.4",
+      "trecho": "To evaluate the usability of ChatGPT, a comparison of System Usability Scale (SUS) scores was conducted",
+      "obs": "Só 'ChatGPT' para a intervenção; 'ChatGPT 3.5' (p. 10) aparece apenas na declaração de uso de IA na escrita do artigo, não no estudo."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.5 Prompt training; p. 3, Seção 3.1",
+      "trecho": "a one-hour instructional session was organized before the main task ... participants are introduced to a handout that explains the fundamentals of generative AI",
+      "obs": "Treinamento em prompts + uso de GenAI como apoio em tarefas de análise de dados em Python (3 h)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3.2 Participants",
+      "trecho": "In total 157 learners participated in this study all were first-year undergraduate students from an engineering college.",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção 3.1 Experimental procedure",
+      "trecho": "The study emphasizes two critical data analysis concepts: data aggregation and merging. ... We have selected Python programming",
+      "obs": "Experimento pontual, não vinculado a uma disciplina específica; estudantes de diversos cursos de engenharia (p. 4)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seções 5.1–5.3; Tabelas 3–4",
+      "trecho": "Participants reported that diverse explanations offered by AI catered to various learning styles, fostering a deeper understanding of programming concepts.",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 10, Seção 6.1; p. 9, Seção 5.1",
+      "trecho": "when examining the effect of Generative AI alone, the results indicate significant improvement only at the understanding level, but not at the other two levels.",
+      "obs": "A seção de limitações trata do desenho do estudo (gênero, curta duração), não da abordagem com LLM; limitação da abordagem só aparece indiretamente (GenAI sem treino não melhora L2/L3). Problemas como alucinação aparecem apenas no Background (p. 3), sem ligação com os dados do estudo."
+    },
+    "Avaliação de impacto (sim/não)": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, RQ1/RQ2; p. 7, Seção 4.2",
+      "trecho": "The impact of the intervention on participants' programming knowledge was analyzed using ANOVA on post-test scores",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seções 3.3.2–3.3.3; p. 6, Seção 3.6; Fig. 1",
+      "trecho": "A set of 15 multiple choice questions was used for the pre-test and post-test ... Designed across three levels of Bloom's taxonomy",
+      "obs": "Quase-experimento com 3 grupos (G1 sem GenAI, G2 GenAI sem treino, G3 GenAI com treino), pré/pós-teste, rubrica de tarefas, ANOVA/Welch/Tukey, ganho de Hake, SUS. Alfa de Cronbach do teste = 0,42 (p. 4)."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Tabelas 3, 4 e 5; p. 7, Seção 4.2",
+      "trecho": "The total post-test scores also revealed G3's superior performance (6.60, s.d=2.69) compared to G2 (4.94, s.d=2.25) and G1 (4.28, s.d=1.17).",
+      "obs": "Ns variam entre análises (157 total, 144 no pós-teste, 121 no Hake gain); explicados no texto. RQ1/RQ2 são redigidas de forma diferente na Introdução (p. 2) e na Discussão (p. 9)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 5, Seção 3.5; p. 9, Seção 5.1; Fig. 4",
+      "trecho": "They write a prompt to generate Python code for the analysis ... Students then use the prompt to generate and run the Python code",
+      "obs": "Fica claro no treinamento (escrever código via prompt, explicar o código), mas o artigo não descreve como G2/G3 usaram o ChatGPT durante a tarefa de 3 h; só informa que tinham acesso."
+    },
+    "Papel da LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 5, Seção 3.5; p. 9, Seção 5.1",
+      "trecho": "prompt techniques, which involved asking the AI to explain the syntax and underlying concepts of generated code, significantly aided their understanding",
+      "obs": "Sugere gerador de código e explicador, mas o papel não é definido explicitamente nem observado durante a tarefa; o próprio artigo admite falta de análise detalhada das interações (p. 10)."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Introdução; p. 4, Seção 3.2; p. 5, Seção 3.5",
+      "trecho": "Control group (access to the internet but no access to GenAI), experimental group 1 (access to the internet and GenAI without prompt training)",
+      "obs": "G1 proibido; G2 uso livre; G3 uso guiado por treinamento em prompts (few-shot, chain prompting, framework CLEAR)."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo; p. 4, Seção 3.3.2",
+      "trecho": "measuring their skills in programming across three Bloom's taxonomy levels (understanding, application, and analysis)",
+      "obs": "Habilidades de análise de dados e programação em Python; habilidade de escrever prompts."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 10, Seção 5.4",
+      "trecho": "instructors should consider incorporating explicit prompt-engineering lessons—covering both technical ... and cognitive ... dimensions—into early programming curricula.",
+      "obs": "É recomendação, não mudança efetiva no currículo; a intervenção acrescentou uma sessão de 1 h de prompts fora da disciplina."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'assessment', 'evaluation', 'exam' nos Métodos, Discussão (5.4) e Conclusão; nada sobre alterar a forma de avaliar estudantes por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'dependence', 'reliance', 'skill loss' em todo o texto; o tema não aparece, nem como análise nem como limitação."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Introdução; p. 8, Tabela 3",
+      "trecho": "Control Group: Participants have access to the internet but do not have access to generative AI tools. (G1)",
+      "obs": "Grupo controle sem LLM com pós-teste. Não é dito se G2/G3 tinham acesso ao ChatGPT durante o pós-teste (15 min, MCQ)."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10, Seção 6.1 (limitações)",
+      "trecho": "the short duration of the study poses challenges in assessing the long-term effects of the interventions.",
+      "obs": "Valor negativo: sem medição após intervalo; pós-teste logo após a tarefa (Fig. 1)."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 6, Tabela 2 e Seção 4.1; p. 10, Seção 6.1",
+      "trecho": "The study has the following limitations. The gender imbalance among participants and the lack of comparative gender analysis limit the generalizability",
+      "obs": "Gênero, confiança em Python/análise de dados e frequência de uso de GenAI foram medidos só para checar homogeneidade de linha de base, não como moderadores."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 8, Tabela 5; p. 10, Seção 6.1",
+      "trecho": "lack of comparative gender analysis limit the generalizability of the findings",
+      "obs": "Fatores coletados, mas nenhum efeito diferencial por fator é reportado; a correlação de Spearman (Hake gain × tarefa) é por grupo, não moderação por característica prévia."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "A LLM (ChatGPT) é informada claramente; a versão não é informada (item complementar)."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (treino em prompts + apoio em análise de dados em Python) e nível (graduação, 1º ano de engenharia) são claros."
+    },
+    "QP3": {
+      "veredito": "PARCIAL",
+      "justificativa": "Benefícios bem reportados; limitações da abordagem com LLM só aparecem indiretamente, e as limitações declaradas são do desenho do estudo."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Houve avaliação de impacto com pré/pós-teste, três grupos e ANOVA, com resultados em tabelas."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "O grau de restrição é claro entre grupos, mas a atividade mediada e o papel da LLM durante a tarefa não são descritos com precisão."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competências-alvo claras (programação/análise de dados em níveis de Bloom); mudança de conteúdo só como recomendação e mudança de avaliação ausente (complementares)."
+    },
+    "QP7": {
+      "veredito": "PARCIAL",
+      "justificativa": "Há grupo controle sem LLM e declaração de que não houve medida de longo prazo, mas dependência excessiva não é investigada."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Características prévias foram medidas só para homogeneidade de linha de base, sem análise de moderação; os autores admitem a falta de análise por gênero."
+    }
+  }
+}

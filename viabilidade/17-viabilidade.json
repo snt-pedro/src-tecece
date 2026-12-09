@@ -1,0 +1,171 @@
+{
+ "artigo": "17",
+ "arquivo": "17-CodeTailor LLM-Powered Personalized Parsons Puzzles for EngagingSupport While Learning Programming.pdf",
+ "titulo": "CodeTailor: LLM-Powered Personalized Parsons Puzzles for Engaging Support While Learning Programming",
+ "leitura": {
+  "paginas": 12,
+  "tabelas_ou_figuras_ilegiveis": []
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4, Seção 4 (Implementation)",
+   "trecho": "CodeTailor first processes the incorrect code and generates a personalized correct solution using OpenAI's GPT-4",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 4, Seção 4; p. 5, Seção 4.1.1",
+   "trecho": "OpenAI's GPT-4 model in our case",
+   "obs": "Informa GPT-4, sem snapshot/data/parâmetros (temperatura etc.)."
+  },
+  "Tarefa pedagógica": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1, Seção 1; p. 4, Seção 3",
+   "trecho": "delivers real-time, on-demand, and multi-staged personalized puzzles to support struggling students while practicing programming",
+   "obs": "Suporte/andaime (scaffolding) por quebra-cabeças de Parsons personalizados gerados a partir do código incorreto do aluno."
+  },
+  "Nível de ensino": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 7, Seção 6.1.1",
+   "trecho": "We sent out the recruitment announcement to both undergraduate and graduate students at the same university",
+   "obs": "Educação Superior (graduação e pós), novatos em Python; estudo técnico usa código de curso introdutório de universidade (p. 6, 5.1)."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 6, Seção 5.1; p. 7, Seção 6.1",
+   "trecho": "code from an intermediate programming course ... Python",
+   "obs": "Programação introdutória em Python (listas e dicionários); contexto de laboratório remoto via Zoom."
+  },
+  "Benefícios reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8-9, Seção 6.2",
+   "trecho": "Students reported feeling significantly more engaged when using CodeTailor ... compared to receiving the baseline support",
+   "obs": "Também: maior aplicação de elementos no pós-teste, reflexão, confiança, continuidade; 15/17 preferem."
+  },
+  "Limitações reportadas": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 10, Seção 8; p. 9, Seção 6.2.3",
+   "trecho": "The user study is a small-scale think-aloud study; it was not conducted in a real educational setting",
+   "obs": "Limitações do estudo e do sistema (explicação insuficiente, soluções complexas, latência ~10 s, custo)."
+  },
+  "Avaliação de impacto (sim/não)": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 7, Seção 6.1",
+   "trecho": "we asked students to practice ... Then, we asked them to complete two posttest programming problems",
+   "obs": "Sim: prática, pós-teste e scaffolding apply rate; impacto de curto prazo, n pequeno."
+  },
+  "Método de avaliação": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 7, Seções 6.1.3-6.1.5",
+   "trecho": "within-subjects ... Scaffolding apply rate = Number of scaffolded elements applied / Total number of scaffolded elements",
+   "obs": "Intra-sujeitos, 2 condições (CodeTailor vs. solução de IA direta), pós-teste de 5 min, Wilcoxon, entrevistas."
+  },
+  "Resultados reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8, Tabela 1; Seção 6.2.2",
+   "trecho": "Scaffolding apply rate, W = 3.0, p = .041, CLES = 0.66",
+   "obs": "Pós-teste sem diferença (W=2.0, p=.789); apply rate maior com CodeTailor. n varia: 18, 14 (RQ1/RQ2), 17 (RQ3), explicado no texto."
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4, Seção 3.1",
+   "trecho": "When students work on programming tasks and get stuck, they can request help",
+   "obs": "Escrever/depurar código curto; o aluno resolve o puzzle de ordenação de blocos e corrige o código."
+  },
+  "Papel da LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4, Seção 4.1",
+   "trecho": "generates a personalized correct solution ... then generates various types of code blocks",
+   "obs": "Gerador de andaime: solução personalizada e distratores usados para montar o puzzle (tutor/andaime); sem diálogo."
+  },
+  "Grau de restrição": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1, Seção 1; p. 4, Seção 3.1",
+   "trecho": "students are expected to \"solve\" the puzzle rather than simply acting as passive consumers by \"reading\" a direct solution",
+   "obs": "Solução só disponível após resolver o puzzle; nível de personalização e 'combine blocks' após 3 falhas."
+  },
+  "Competência-alvo": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 1, Resumo; p. 3, Seção 2.2; p. 10, Seção 7.3",
+   "trecho": "encourage cognitive engagement",
+   "obs": "Objetivo é engajamento ativo e habilidades básicas de programação; competência específica não é declarada como alvo (algorithmic thinking só em trabalhos futuros)."
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei mudança de conteúdo ensinado em Introdução, Discussão (7.3) e Conclusão; só há citação genérica de que o foco pode mudar para pensamento algorítmico, sem relação com mudança feita pelo estudo."
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei mudança no método de avaliar estudantes em Discussão e Limitações; não há menção."
+  },
+  "Dependência investigada": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 9-10, Seção 7.1",
+   "trecho": "CodeTailor tries to address the concern of over-reliance through several aspects",
+   "obs": "Over-reliance é motivação/projeto e discutida; não medida diretamente; preferência pelo baseline (2 alunos) relatada."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 7, Seção 6.1.3",
+   "trecho": "No support was provided during the posttest",
+   "obs": "Pós-teste sem suporte após prática com cada tipo de suporte; Tabela 1."
+  },
+  "Retenção": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 10, Seção 8",
+   "trecho": "The effect of CodeTailor on students' long-term knowledge retention and far-transfer learning is still unclear",
+   "obs": "Não medida (pós-teste imediato); declarado como limitação."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei fatores (proficiência, experiência, gênero, idade, autorregulação) em Métodos e Resultados; experiência só serviu de critério de inclusão (novatos), sem análise."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei diferenças por perfil de estudante nos Resultados; não há; apenas casos individuais (P3, P11, P17) em relatos qualitativos."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "GPT-4 informado como LLM; versão é complementar."
+  },
+  "QP2": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Tarefa (andaime via Parsons personalizados) e nível (superior, novatos) claros."
+  },
+  "QP3": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Benefícios e limitações descritos em detalhe."
+  },
+  "QP4": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Avaliação de impacto de curto prazo com método e resultados reportados."
+  },
+  "QP5": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Atividade, papel e grau de restrição claros."
+  },
+  "QP6": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Competência-alvo ambígua e sem mudanças de conteúdo ou avaliação declaradas."
+  },
+  "QP7": {
+   "veredito": "PARCIAL",
+   "justificativa": "Desempenho sem LLM no pós-teste é suficiente, mas dependência não foi investigada de fato."
+  },
+  "QP8": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Nenhum fator do estudante foi analisado nem efeito diferencial reportado."
+  }
+ }
+}

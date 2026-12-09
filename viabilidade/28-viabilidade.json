@@ -1,0 +1,149 @@
+{
+  "artigo": "28",
+  "arquivo": "28-Enhancing High School Programming Education Through LLM-Based Hint Generation.pdf",
+  "titulo": "Enhancing High School Programming Education Through LLM-Based Hint Generation",
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Fig. 2 (p. 441): rótulos do eixo x pequenos/cortados ('Pre'/'Post' quase ilegíveis); valores aproximados pelo eixo y, mas o texto não dá médias numéricas de pré/pós-teste"
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 437, Abstract; p. 439, Seção III",
+      "trecho": "Powered by ChatGPT 4.0 Mini, PythonTutor provides step-by-step hints tailored to student submissions",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 439, Seção III",
+      "trecho": "we adopted ChatGPT 4.0 Mini as the system's core engine",
+      "obs": "Informa a variante 'Mini', mas a denominação 'ChatGPT 4.0 Mini' não é um nome oficial de modelo e não há snapshot/data; admite mais de uma leitura."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 438, Seção III",
+      "trecho": "For each exercise, students receive initial hints aligned with a specific solution pathway. They can also request AI evaluation of their code at any stage",
+      "obs": "Geração de dicas/feedback sobre o código submetido; também chat livre e geração de conteúdo assistida para professores (p. 441)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 439, Seção IV",
+      "trecho": "The pilot study involved 18 high school students enrolled in an introductory Python course and three teachers.",
+      "obs": "Ensino Médio (high school, Grécia)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 439, Seção IV",
+      "trecho": "Nine learning units were developed, each containing theory, examples, and 15–25 exercises.",
+      "obs": "Curso introdutório de Python no ensino médio; unidades sobre variáveis, condicionais, laços, listas (p. 438)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 441, Seções VI.C e VI.D",
+      "trecho": "These results suggest that PythonTutor led to greater learning gains than traditional instruction alone.",
+      "obs": "Também usabilidade (80% 'Easy'/'Very Easy') e autonomia percebida pelos professores."
+    },
+    "Limitações reportadas": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 442, Seção VII; p. 441, Seção VI.D–E",
+      "trecho": "The small sample size (N=18) and controlled classroom setting limit statistical power and generalizability",
+      "obs": "Limitações são majoritariamente do estudo (amostra, viés das observações). Sobre a abordagem em si, só pontos esparsos: design sem memória, pedidos de 'more precise AI responses', função de chat pouco usada. Não há discussão sistemática de falhas da LLM."
+    },
+    "Avaliação de impacto (sim/não)": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 440, Seção IV",
+      "trecho": "A pre-test was administered before instruction and a standardized post-test afterward to assess group and individual progress.",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 440, Seção VI.B; p. 441, Seção VI.C",
+      "trecho": "The primary measure was Normalized Learning Gain (Hake's g)... Within-group learning gains were assessed using paired samples t-tests.",
+      "obs": "Quase-experimento com grupo de controle (n=10 vs n=8), Welch's t-test, Cohen's d; questionário de percepção. Conteúdo dos testes não é descrito."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 441, Seção VI.C",
+      "trecho": "The PythonTutor group (n = 10) had a mean g of 0.351 (SD = 0.091), while the control group (n = 8) averaged 0.216 (SD = 0.126).",
+      "obs": "t = 2.54, p = 0.0255; d = 4.37 (G1) vs 1.68 (G2)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 438–439, Seção III",
+      "trecho": "Focus solely on syntax and logic errors, avoiding stylistic suggestions unless they impede comprehension.",
+      "obs": "Depuração/correção do código escrito pelo aluno; dúvidas conceituais via chat."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 437, Abstract",
+      "trecho": "PythonTutor, an intelligent tutoring system that supports novice learners through scaffolded, AI-generated feedback.",
+      "obs": "Tutor que avalia o código e gera dicas."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 439, Seção III (lista de instruções do prompt)",
+      "trecho": "Avoid presenting code in the feedback to promote student reasoning.",
+      "obs": "Dicas sem código, só se houver erro; porém o aluno também pode fazer consultas livres ao ChatGPT 'at any point' (p. 439)."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 437, Abstract",
+      "trecho": "promoting independent problem-solving and limiting overreliance on AI",
+      "obs": "Competência declarada como objetivo de design (resolução independente de problemas, fundamentos de Python), não medida separadamente."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nas Seções III, IV e VII menções a alteração do que é ensinado por causa da LLM; o conteúdo das unidades é o tradicional (variáveis, condicionais, laços, listas) e nada é dito sobre mudança."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 439, Seção III",
+      "trecho": "The full chat history is accessible to teachers for monitoring and assessment.",
+      "obs": "Sugere uso do histórico na avaliação, mas não descreve alteração do método de avaliar os alunos; a avaliação do estudo é pré/pós-teste tradicional."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 438, Seção III",
+      "trecho": "This promotes gradual knowledge acquisition and active problem-solving, helping prevent overreliance on AI",
+      "obs": "Overreliance aparece como motivação de design e na revisão (p. 438), mas não é examinado no estudo; o artigo também não declara explicitamente que não investigou."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 439, Seção IV; p. 440, Seção IV",
+      "trecho": "a standardized post-test afterward to assess group and individual progress",
+      "obs": "Há grupo de controle sem LLM (Group 2, instrução tradicional), mas não se informa se o pós-teste do grupo PythonTutor foi feito sem acesso à ferramenta."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 442, Seção VII",
+      "trecho": "Future studies could also examine long-term retention, effectiveness across paradigms",
+      "obs": "Valor negativo: retenção não medida (só pré e pós-teste imediato), indicada como trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 441, Seção VI.D; p. 439, Seção IV",
+      "trecho": "Most students (90%) had minimal prior Python experience, underscoring the need for supportive tools.",
+      "obs": "Experiência prévia e habilidade (usada para balancear grupos) aparecem só como caracterização/controle, sem análise como moderador."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nas Seções VI e VII análises de ganho ou uso por subgrupo (experiência, gênero, idade, habilidade); só há comparação entre grupos experimental e controle."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "LLM claramente informada (ChatGPT 4.0 Mini); a nomenclatura da variante é ambígua, mas é item complementar."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (dicas/feedback sobre código) e nível (ensino médio, curso introdutório de Python) estão explícitos."},
+    "QP3": {"veredito": "PARCIAL", "justificativa": "Benefícios bem reportados; limitações são quase todas do desenho do estudo, com pouco sobre a abordagem baseada em LLM."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Pré/pós-teste com grupo de controle, Hake's g, testes t e resultados numéricos reportados."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividade (depuração do código), papel (tutor de dicas) e restrições do prompt (sem código) descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo declarada (resolução independente de problemas); mudanças de conteúdo ausentes e de avaliação ambíguas (itens complementares)."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência só citada como motivação de design, e não fica claro se o pós-teste do grupo com LLM foi sem a ferramenta; apenas a ausência de retenção é clara."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Experiência prévia só é descrita, sem análise de moderação nem efeito diferencial."}
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "artigo": "26",
+  "arquivo": "26-Empirical insights into the influence of ChatGPT-facilitated programming on primary learners' performances a mixed methods approach.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Empirical insights into the influence of ChatGPT-facilitated programming on primary learners' performances: a mixed methods approach",
+      "estado": "OK",
+      "evidencia": "p. 1, título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Xu, J.; Sun, D.; Feng, Y.; Shadiev, R.; Li, Y.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Jie Xu, Dan Sun, Yue Feng, Rustam Shadiev and Yan Li\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 18: \"Received: 14 August 2025 / Accepted: 27 February 2026 Published online: 16 March 2026\"; cabeçalho \"(2026) 13:18\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "International Journal of STEM Education (v. 13, art. 18)",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Xu et al. International Journal of STEM Education (2026) 13:18\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"This study employed a quasi-experimental design\"; \"A mixed-methods approach was adopted\"; p. 5: \"two randomly selected sixth-grade classes ... The two classes were randomly assigned to either the SDP or CFP condition\"",
+      "obs": "Os autores declaram desenho quase-experimental combinado com métodos mistos (título: 'a mixed methods approach'). O desenho é de duas turmas intactas sorteadas para as condições (controle SDP × experimental CFP), o que sustenta 'quase-experimento'; 'métodos mistos' também se aplica. Há ainda contradição: o resumo diz que 'learners were randomly assigned', mas a Metodologia diz que as turmas é que foram sorteadas.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "quase-experimento"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT (integrado à plataforma CodewithAI)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"The right section integrates ChatGPT (gpt-3.5-turbo) as an instructional assistant.\"",
+      "obs": "CodewithAI é uma plataforma web desenvolvida pela equipe de pesquisa que integra o ChatGPT."
+    },
+    "Versão ou variante": {
+      "valor": "gpt-3.5-turbo",
+      "estado": "OK",
+      "evidencia": "p. 7: \"integrates ChatGPT (gpt-3.5-turbo) as an instructional assistant\"",
+      "obs": ""
+    },
+    "Tarefa pedagógica": {
+      "valor": "explicação da saída do console/mensagens de erro (apoio à depuração); explicação do código atual; avaliação da correção do código submetido (feedback automático); resposta a perguntas livres dos alunos sobre programação (tutoria)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"preset functions as buttons (e.g., 'explain console output', 'explain current code')\"; p. 8, Tabela 2: \"A learner submits their current code to ChatGPT to test its correctness.\"; \"A learner raising their own questions to ChatGPT.\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Ensino Fundamental – anos finais",
+      "estado": "OK",
+      "evidencia": "p. 5: \"Participants were students from two randomly selected sixth-grade classes, aged between 11and 13 years.\"; p. 5: \"at a public primary school in eastern China\"",
+      "obs": "Termos originais: 'primary school', 'primary learners', 'sixth-grade', 'aged between 11 and 13'. Na China o 6º ano ainda é 'primary school' (equivaleria a anos iniciais pelo nome da etapa), mas a série (6º ano) e a idade (11–13) correspondem, na LDB, ao Ensino Fundamental – anos finais.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mapeamento do nível de ensino",
+        "regra": "Mapeamento pela série/idade (LDB); “university” → graduação; sem série nem idade: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Ensino Fundamental – anos finais"
+      }
+    },
+    "Disciplina ou contexto": {
+      "valor": "Disciplina obrigatória 'Information Science and Technology' (programação em Python) em escola pública de ensino primário no leste da China; N=71 (SDP=35; CFP=36); 10 semanas, uma sessão de 45 min por semana (semestre de outono de 2024)",
+      "estado": "OK",
+      "evidencia": "p. 5: \"compulsory course titled Information Science and Technology at a public primary school in eastern China during the fall semester of 2024\"; \"The SDP class consisted of 35 learners ... the CFP class comprised 36 learners\"; \"conducted over 10 weeks, with one 45-minute session each week\"",
+      "obs": "Alunos novatos, sem experiência prévia em Python. Fase II: 8 sessões com tarefas (laços, condicionais, busca binária, enumeração, crivo, congruência)."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] maior nota no pós-teste de conhecimento de programação na turma CFP (M=86,11 vs 79,39; t=-2,11; p=0,039); [medido/autorrelato] maior confiança em programação no pós-teste (4,04 vs 3,54; p=0,036) e no ganho (p=0,021); [percebido] feedback rápido e oportuno que mantém a motivação; [percebido] maior eficácia de aprendizagem e facilidade para superar dificuldades com o código; [percebido] descrição mais estruturada e precisa do conhecimento aprendido; [percebido] maior interesse em continuar a aprender programação; [interpretação dos autores] redução da carga cognitiva ao interpretar mensagens de erro e esclarecer estruturas de código",
+      "estado": "OK",
+      "evidencia": "p. 10, Tabela 3: \"Post-test scores SDP 79.39 ... CFP 86.11 ... -2.11* 0.039\"; p. 12, Tabela 6: Confidence \"-2.15* 0.036\"; p. 13, Tabela 7: \"Receive feedback timely\" (SDP 6; CFP 20); p. 14: \"many learners (N=15) in the CFP class perceived the CodewithAI platform as enhancing their learning efficacy\"; p. 15: \"ChatGPT also appeared to lower learners' cognitive load\"",
+      "obs": "A confiança foi medida por questionário Likert (autorrelato), não por teste de desempenho."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] possibilidade de feedback inconsistente ou errado devido à aleatoriedade da geração; [LLM] ao explicar erros, o ChatGPT frequentemente fornecia soluções diretas, o que pode prejudicar o pensamento independente; [estudantes] uso frequente do ChatGPT reduz oportunidades de resolver problemas sozinhos e pode limitar ganhos em pensamento computacional; [estudantes] pouca pergunta livre, dificuldade de digitar e de se comunicar com o ChatGPT; [LLM] plataforma com desempenho instável, respostas longas, sem entrada por voz, dificuldade de identificar pontos-chave e fonte pequena; [estudo] dados comportamentais não coletados na turma SDP; [estudo] curta duração (10 semanas); [estudo] amostra pequena (71 participantes) e generalização limitada; [estudo] instrumento de pensamento computacional possivelmente pouco sensível; [estudo] contexto específico da China; [estudo] CodewithAI é uma tentativa inicial",
+      "estado": "OK",
+      "evidencia": "p. 7: \"there is a possibility of receiving inconsistent or even erroneous feedback\"; p. 15: \"it may have undermined their independent thinking\"; p. 14: \"unstable performance, lengthy responses, the absence of voice interaction, difficulty identifying key points, and small font sizes\"; p. 18: \"behavioral data were not collected in the SDP class\"; \"the sample size (seventy-one participants) was relatively small\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — efeito no conhecimento de programação e nas habilidades de pensamento computacional (além de atitudes)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"pre- and post-tests were conducted to assess learners' programming knowledge and skills\"",
+      "obs": ""
+    },
+    "Método de avaliação": {
+      "valor": "Grupo controle (SDP, IDLE sem ChatGPT) × experimental (CFP, CodewithAI com ChatGPT); pré e pós-teste de conhecimento (14 questões de múltipla escolha, normalizadas para 100) comparados por teste t independente (pós-teste e ganho); escala de Computational Thinking Skill (19 itens Likert, 5 dimensões, α=0,946) pré e pós; questionário de atitudes (5 itens Likert, α=0,909); análise sequencial de defasagem (LsA) de logs da turma CFP; análise temática de textos de reflexão e entrevistas semiestruturadas (5 alunos por turma)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"The programming knowledge test consisted of 14 multiple-choice questions\"; p. 8: \"The CTS survey comprised nineteen items ... The Cronbach α was 0.946\"; \"The independent t-test was used to compare post-test scores\"",
+      "obs": "A Fig. 1 e a p. 5 citam também 'final programming projects created by learners' como dado de desempenho, mas o artigo não apresenta resultados desses projetos."
+    },
+    "Resultados reportados": {
+      "valor": "misto — Conhecimento: sem diferença no pré-teste (t=-0,46; p=0,65); diferença significativa no pós-teste a favor da CFP (SDP M=79,39, DP=16,32; CFP M=86,11, DP=9,50; t=-2,11; p=0,039); ganho (pós−pré) sem diferença significativa (SDP 6,33; CFP 11,51; t=-1,00; p=0,323). Habilidades de pensamento computacional: sem diferença no pré (t=0,41; p=0,680) nem no pós-teste (SDP 3,76; CFP 3,80; t=-0,19; p=0,850); ganhos 0,22 (SDP) e 0,33 (CFP), sem diferença (t=-0,71; p=0,481). Atitudes: confiança maior na CFP no pós-teste (3,54 vs 4,04; t=-2,15; p=0,036) e no ganho (t=-2,37; p=0,021); prazer (t=-0,54; p=0,590) e interesse futuro (t=-1,60; p=0,114) sem diferença. Comportamento (CFP): predominam execuções de código (NoR=2906), execuções incorretas (RPI=1762) e corretas (RPC=1144); com ChatGPT, mais explicação da saída do console (ECO=131), submissão para correção (SCC=96), explicação de código (ECC=63) e menos perguntas livres (RoQ=48); transição mais forte ECC→RoQ (Yule's Q=0,84)",
+      "estado": "OK",
+      "evidencia": "p. 10, Tabela 3; p. 10: \"a statistically significant difference in post-test scores was observed between the two learning modes (t = -2.11, p=0.039)\"; p. 12, Tabela 6; p. 10, Tabela 4; p. 11, Tabela 5",
+      "obs": "Os autores concluem por diferença em conhecimento e confiança, mas não em habilidades (p. 17: \"but no significant differences in skill improvement\")."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "depuração; explicação/compreensão de código; teste (verificação da correção do código submetido); outra: esclarecimento de dúvidas livres sobre programação",
+      "estado": "OK",
+      "evidencia": "p. 8, Tabela 2: \"Explaining console output in ChatGPT (ECO)\"; \"Explaining current codes in ChatGPT (ECC)\"; \"Submitting current codes to ChatGPT (SCC) ... to test its correctness\"; \"Raising own questions in ChatGPT (RoQ)\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "assistente instrucional/tutor; avaliador/feedback (explica erros e código e avalia a correção do código submetido)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"integrates ChatGPT (gpt-3.5-turbo) as an instructional assistant\"; p. 10: \"when they click the submit button, they will receive ChatGPT's evaluation of the code\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 7: \"CodewithAI integrates the LLM into a constrained, task-focused workspace\"; \"ChatGPT is configured solely to answer programming-related questions\"; \"the platform has implemented a copy-paste restriction\"",
+      "obs": "Prompts ajustados pela equipe, botões pré-definidos ('explain console output', 'explain current code'), respostas só sobre programação e bloqueio de copiar/colar; houve também orientação prévia (demonstração da plataforma e framework de prompts CRISPE na Fase I). O aluno escreve e executa o próprio código Python no editor; a LLM explica erros e código, avalia a submissão e responde perguntas. Os autores notam que, ao explicar erros, o ChatGPT às vezes dava a solução direta (p. 15)."
+    },
+    "Competência-alvo": {
+      "valor": "conhecimento de programação (conceitos e algoritmos); habilidades de pensamento computacional (abstração, decomposição, pensamento algorítmico, avaliação, generalização); atitudes em relação à programação (confiança, prazer, interesse futuro)",
+      "estado": "OK",
+      "evidencia": "p. 2: \"examine the effects of two learning modes on primary learners' programming knowledge, skills, and attitudes\"; p. 8: \"the skills measure included five dimensions (see Table 1): ... (abstraction), ... (decomposition), ... (algorithmic thinking), ... (evaluation), ... (generalization)\"",
+      "obs": ""
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "[recomendada] ensinar os alunos a interagir com o ChatGPT, a projetar prompts, a interpretar as respostas e a avaliar criticamente sua precisão",
+      "estado": "OK",
+      "evidencia": "p. 6: \"the instructor introduced the CRISPE framework (CR: Capacity and Role, I: Insight, S: Statement, P: Personality, E: Experiment)\"; p. 17: \"demonstrating to learners how to engage effectively with ChatGPT and how to design prompts\"",
+      "obs": "Os autores não descrevem isso como mudança no conteúdo curricular de programação; são orientações de uso da ferramenta. O conteúdo de programação foi o mesmo nas duas turmas (\"identical teaching materials and lesson plans\", p. 5).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[efetivada] na Fase I, a turma CFP recebeu demonstração da plataforma e o framework de prompts CRISPE com exemplos; [recomendada] ensinar os alunos a interagir com o ChatGPT, a projetar prompts, a interpretar as respostas e a avaliar criticamente sua precisão",
+        "nota": "Removido o item [efetivada]: demonstração da plataforma e do CRISPE é orientação de uso da ferramenta, não mudança de conteúdo (conteúdo idêntico nas duas turmas)."
+      }
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há proposta de mudança na forma de avaliar os alunos. As implicações (p. 17) sugerem limitar o número de consultas ao ChatGPT por aula, o que é regra de uso, não de avaliação."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 15: \"their frequent reliance on ChatGPT reduced opportunities for problem-solving, potentially limiting gains in CTS\"",
+      "obs": "Dependência não é objetivo, hipótese nem medida explícita (as RQs tratam de conhecimento/habilidades, comportamento e atitudes). Na Discussão, os autores usam os logs (alta frequência de ECO) e o fato de o ChatGPT dar soluções diretas para explicar, de forma especulativa, a ausência de ganho em pensamento computacional. Também mencionado como risco na introdução (p. 2) e nas implicações (p. 17, 'discourage over-reliance').",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "A medida sem LLM existe pelo grupo controle. O artigo não informa se os alunos da turma CFP tinham acesso ao ChatGPT/CodewithAI durante o pós-teste.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — grupo controle SDP (sem ChatGPT, usando IDLE) com o mesmo pré/pós-teste de conhecimento e a mesma escala de pensamento computacional; a CFP superou a SDP no pós-teste de conhecimento (86,11 vs 79,39; p=0,039), sem diferença em pensamento computacional (p=0,850)"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 6: \"In Phase III (one session), learners completed the post-test.\"; p. 18: \"the relatively short duration (ten weeks) may ... limit the ability to capture longer-term learning trends\"",
+      "obs": "Apenas pós-teste imediato na semana 10; os autores recomendam estender a observação no futuro."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 5: \"The SDP class consisted of 35 learners (20 male, 15 female)\"; \"The participants were all novice programmers with no prior experience in Python.\"",
+      "obs": "Gênero e ausência de experiência prévia só descrevem a amostra; cerca de 80% da turma CFP não havia usado ChatGPT (p. 6), também apenas descritivo. Alunos de alto e baixo desempenho foram usados só para amostragem estratificada das entrevistas (p. 9), sem análise comparativa."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator do estudante foi analisado."
+    }
+  },
+  "leitura": {
+    "paginas": 21,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Fig. 3 (p. 7): texto em chinês da interface da CodewithAI em resolução baixa; as legendas em inglês são legíveis e bastam para a extração"
+    ]
+  }
+}

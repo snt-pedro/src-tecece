@@ -1,0 +1,171 @@
+{
+  "artigo": "55",
+  "arquivo": "55-Leveraging Generative AI for Cognitive Skill Enhancement in Low-Performing Programming Learners.pdf",
+  "titulo": "Leveraging Generative AI for Cognitive Skill Enhancement in Low-Performing Programming Learners",
+  "leitura": {
+    "paginas": 8,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3 (1369), Seção 3.1, Layer 3",
+      "trecho": "We utilize a state-of-the-art LLM (e.g., GPT-4 via API) as the underlying reasoning and language generation engine.",
+      "obs": "O 'e.g.' não deixa claro se GPT-4 foi de fato o modelo usado ou só um exemplo. A Tabela 2 cita 'Control (ChatGPT - Freeform)' para o grupo controle, o que conflita com o resumo ('traditional teaching aids')."
+    },
+    "Versão ou variante": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3 (1369), Seção 3.1, Layer 3",
+      "trecho": "a state-of-the-art LLM (e.g., GPT-4 via API)",
+      "obs": "GPT-4 aparece só como exemplo; não há versão/snapshot nem data. Para o ChatGPT do controle (Tabela 2) não há versão."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo",
+      "trecho": "employs prompt engineering to guide the AI in providing Socratic questioning, incremental code generation, and misconception-targeted feedback, rather than direct solutions.",
+      "obs": "Tutoria socrática/scaffolding cognitivo via tutor LLM integrado à disciplina."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 (1370), Seção 4.1",
+      "trecho": "A controlled experiment was conducted with 120 first-year computer science students identified as low-performing",
+      "obs": "Educação Superior – graduação (primeiro ano de Ciência da Computação)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo",
+      "trecho": "integrates a Large Language Model (LLM) tutor into a 12-week introductory Python course.",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo; p. 4 (1370), Tabela 1; p. 5, Tabela 2",
+      "trecho": "Post-test scores for problem decomposition showed an 82.3% accuracy rate (vs. 58.7% control)",
+      "obs": "Também aumento de prompts metacognitivos e redução de pedidos de solução."
+    },
+    "Limitações reportadas": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 6 (1372), Discussion; p. 7 (1373), Conclusion",
+      "trecho": "Future work should explore longitudinal effects on retention and self-efficacy, adapt the framework for more advanced topics",
+      "obs": "Não há seção de limitações. Aponta riscos do uso não estruturado de IA ('peril of unguided use'), mas nenhuma limitação do próprio GAIDCS ou do estudo; só sugestões de trabalhos futuros."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo; p. 4 (1370), Seção 4.1",
+      "trecho": "Cognitive skill proficiency was measured via a validated pre-test and post-test instrument.",
+      "obs": "Sim: experimento com grupo experimental e controle, pré/pós-teste."
+    },
+    "Método de avaliação": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1, Resumo; p. 4 (1370), Seção 4.1; p. 5 (1371), Tabelas 2 e 3",
+      "trecho": "an experimental group (n=60) using the GAIDCS framework and a control group (n=60) using traditional teaching aids.",
+      "obs": "A condição do controle se contradiz: resumo diz 'traditional teaching aids', Tabela 2 diz 'Control (ChatGPT - Freeform)', e a Tabela 3 traz uma terceira condição 'Unstructured AI Use (Observational)' não descrita nos Métodos. O instrumento 'validado' não é descrito. Análises: ANOVA de medidas repetidas e teste t pareado."
+    },
+    "Resultados reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1, Resumo; p. 5 (1371), Tabela 3; p. 7 (1373), Conclusion",
+      "trecho": "A paired samples t-test revealed a large effect size (Cohen's d = 1.45, p < 0.001).",
+      "obs": "Médias pré/pós na Tabela 1 são claras, mas os tamanhos de efeito divergem: resumo d = 1.45; Tabela 3 d = 2.1/1.9/2.3; conclusão 'd > 1.9'. A Figura 2 vai até a semana 10 num curso de 12 semanas; a legenda da Figura 4 ('Debugging Efficiency Over Time') não bate com o conteúdo (tamanhos de efeito)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3 (1369), Seção 3.1, Layer 1",
+      "trecho": "learners interact via predefined buttons like \"[Clarify Problem]\" or \"[Debug My Code]\"",
+      "obs": "Compreender o problema, decompor, depurar e explicar o plano ('[Explain]', '[Plan]', '[Decompose]')."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3 (1369), Seção 3.1, Layer 2",
+      "trecho": "\"You are a Socratic programming tutor. The student is working on sorting a list. DO NOT write the full sorting code.",
+      "obs": "Tutor/coach socrático."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3 (1369), Seção 3.1, Layer 1 e Layer 2",
+      "trecho": "The Response Filter then processes the LLM's output, removing any blocks of full, runnable code before displaying it to the learner.",
+      "obs": "Uso altamente restrito: sem chat livre (botões predefinidos), código oculto, revelado só após engajamento."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo",
+      "trecho": "enhancing cognitive programming skills specifically problem decomposition, algorithmic thinking, and debugging",
+      "obs": "Também metacognição (Seção 5, item 3)."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Introdução, Métodos, Discussão e Conclusão menção a conteúdos acrescentados ou retirados do curso por causa da LLM; não há."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos, Resultados e Conclusão menção a mudanças na forma de avaliar os alunos do curso por causa da LLM; só há os instrumentos de pesquisa (pré/pós-teste)."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 5 (1371), Seção 4.2, Tabela 2; p. 1, Resumo",
+      "trecho": "Solution Requests 4.2 1.1 6.8 (consistent)",
+      "obs": "O estudo afirma mitigar 'over-reliance' e mede pedidos de solução nos logs (queda de 4.2 para 1.1), mas não define nem mede dependência como construto; a interpretação é inferida."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1, Resumo; p. 6 (1372), Seção 5, item 1",
+      "trecho": "only the latter led to significant gains in core competencies like decomposition and debugging, as measured by independent assessments.",
+      "obs": "Há pré/pós-teste, mas o artigo não diz explicitamente que o pós-teste foi feito sem acesso à LLM; 'independent assessments' admite mais de uma leitura."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 (1373), Conclusion",
+      "trecho": "Future work should explore longitudinal effects on retention and self-efficacy",
+      "obs": "Valor negativo: retenção não foi medida (fica para trabalho futuro)."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 4 (1370), Seção 4.1",
+      "trecho": "students identified as low-performing (scoring below 50% in a diagnostic test).",
+      "obs": "Proficiência prévia é usada como critério de seleção da amostra, não como moderador analisado. A correlação r = 0.71 é com comportamento de uso (prompts 'Explain'), não com característica prévia do aluno."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 6 (1372), Seção 5, item 4",
+      "trecho": "The comparative effect sizes in Table 3 show GAIDCS's impact was particularly large for this group",
+      "obs": "Afirma efeito maior para alunos de baixo desempenho, mas a amostra só tem esse grupo; não há comparação com outros níveis de proficiência."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "O modelo é citado apenas como exemplo ('e.g., GPT-4 via API'), e a Tabela 2 menciona ChatGPT no controle sem explicação; não dá para afirmar com segurança qual LLM foi usada."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (tutoria socrática/scaffolding), nível (graduação, primeiro ano de CC) e contexto (curso introdutório de Python de 12 semanas) estão claros."
+    },
+    "QP3": {
+      "veredito": "PARCIAL",
+      "justificativa": "Benefícios bem reportados; não há limitações do próprio estudo/abordagem, apenas riscos do uso não estruturado e trabalhos futuros."
+    },
+    "QP4": {
+      "veredito": "PARCIAL",
+      "justificativa": "Houve avaliação de impacto, mas a condição do grupo controle se contradiz entre resumo e tabelas e os tamanhos de efeito divergem entre resumo, Tabela 3 e conclusão."
+    },
+    "QP5": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Atividades mediadas, papel de tutor socrático e alto grau de restrição (botões, filtro que oculta código) estão bem descritos."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competências-alvo explícitas (decomposição, pensamento algorítmico, depuração, metacognição); mudanças de conteúdo e avaliação não são mencionadas (itens complementares)."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência é tratada só indiretamente (pedidos de solução nos logs) e não fica claro se o pós-teste foi feito sem LLM; retenção não foi medida."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Proficiência prévia é critério de seleção, não moderador analisado; a alegação de efeito maior para alunos fracos não tem grupo de comparação."
+    }
+  }
+}

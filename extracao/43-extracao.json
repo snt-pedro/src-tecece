@@ -1,0 +1,195 @@
+{
+  "artigo": "43",
+  "arquivo": "43-Improving students' programming performance an integrated mind mapping and generative AI chatbot learning approach.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Improving students' programming performance: an integrated mind mapping and generative AI chatbot learning approach",
+      "estado": "OK",
+      "evidencia": "p. 1, título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Ye, X.; Zhang, W.; Zhou, Y.; Li, X.; Zhou, Q.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Xindong Ye, Wenyu Zhang, Yuxin Zhou, Xiaozhi Li & Qiang Zhou\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 11: \"Received: 29 October 2024; Accepted: 1 April 2025; Published online: 20 April 2025\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "Humanities and Social Sciences Communications (12:558)",
+      "estado": "OK",
+      "evidencia": "p. 1, rodapé: \"HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:558 | https://doi.org/10.1057/s41599-025-04846-4\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 3, Method: \"this quasi-experimental study was conducted with three groups of 111 middle school students\"; Participants: \"Two classes were randomly selected as Experimental Group 1 ... and Experimental Group 2 ... and the other class as a control group\"",
+      "obs": "Turmas intactas atribuídas aos grupos (dois experimentais e um controle); pré e pós-teste. Declaração dos autores e desenho coincidem."
+    },
+    "LLM utilizada": {
+      "valor": "Chatbot de GenAI próprio baseado em GPT-4 (via API da OpenAI)",
+      "estado": "OK",
+      "evidencia": "p. 3: \"the research team constructed a GenAI chatbot based on a large language model, choosing GPT-4 as the core model\"; p. 4: \"Interaction with GPT-4 is via OpenAI's API\"",
+      "obs": "Os três grupos (inclusive o controle) usaram o mesmo chatbot."
+    },
+    "Versão ou variante": {
+      "valor": "GPT-4",
+      "estado": "OK",
+      "evidencia": "p. 3: \"choosing GPT-4 as the core model\"",
+      "obs": "Não há snapshot/identificador específico (ex.: gpt-4-0613); apenas 'GPT-4'."
+    },
+    "Tarefa pedagógica": {
+      "valor": "tutoria/assistente de aprendizagem com respostas a perguntas e explicação do problema; sugestões para análise do problema; discussão e avaliação de soluções alternativas; exemplos e correção de erros/sugestões de depuração em tempo real; apoio a resumo e reflexão com sugestões personalizadas",
+      "estado": "OK",
+      "evidencia": "p. 6, Fig. 4: \"Explain the Problem and Answer Questions\"; \"Provide Suggestions to Assist Understanding\"; \"Discuss Solutions to Expand Thinking\"; \"Provide Examples and Correct Errors in Real Time\"; \"Summarize the Conversation and Offer Advice\"; p. 5-6: \"The GenAI chatbot provided debugging suggestions and instant error correction functions in real time\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Ensino Fundamental – anos finais",
+      "estado": "OK",
+      "evidencia": "p. 3, Participants: \"seventh-grade students (11–12 years old) from three classes in a public junior high school in southeastern China\"",
+      "obs": "Termos originais: 'seventh-grade', '11–12 years old', 'junior high school', 'middle school students'. Mapeamento pela série/idade informadas (7º ano)."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Curso de Tecnologia da Informação com programação Python básica (\"Python Programming Basics\" e \"Python Programming Basic Structure\") em escola pública de anos finais na China; N=111 (GE1=36, GE2=36, GC=39); 11 semanas, uma sessão de 40 min por semana (intervenção nas semanas 5-10)",
+      "estado": "OK",
+      "evidencia": "p. 3: \"Students in the three groups completed an 11-week experimental course ... \\\"Python Programming Basics\\\" and \\\"Python Programming Basic Structure\\\"\"; p. 6: \"for a duration of 11 weeks, with one 40-min session per week\"",
+      "obs": "Na seção de limitações (p. 11) os autores dizem que a intervenção durou \"only 6 weeks\" (semanas 5-10); as semanas 1-3 foram de introdução e a 4 e a 11 de testes."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] GE1 (mapa mental progressivo + chatbot) e GE2 (mapa autoconstruído + chatbot) superaram o grupo só com chatbot no desempenho em programação; [medido] maior pensamento computacional total nos grupos com mapa mental, com ganhos em criatividade, pensamento crítico e tendência à resolução de problemas; [medido] mapa mental progressivo superior ao autoconstruído em desempenho, PC total e resolução de problemas; [medido] aumento da autoeficácia em programação nos três grupos (pré × pós); [percebido/interpretação dos autores] o feedback em tempo real do chatbot ajuda a construir confiança e autoeficácia; [percebido/interpretação dos autores] o mapa mental ajuda a formular perguntas mais claras ao chatbot e evita obter respostas diretas",
+      "estado": "OK",
+      "evidencia": "p. 7: \"the teaching method of integrating mind mapping and the GenAI chatbot was beneficial for students' programming learning\"; p. 10: \"The real-time feedback provided by the GenAI chatbot during the learning process can enhance students' programming self-efficacy\"",
+      "obs": "Os benefícios medidos referem-se principalmente ao acréscimo do mapa mental, pois o grupo controle também usou o chatbot GenAI."
+    },
+    "Limitações reportadas": {
+      "valor": "[estudo] intervenção curta (6 semanas); [estudo] amostra pequena e pouco representativa (três turmas de primeiro ano); [estudo] avaliação limitada a testes e escalas, sem avaliar os mapas mentais nem os dados de processo da interação com o chatbot; [estudantes] dependência excessiva do chatbot pode enfraquecer o pensamento independente; [estudantes] obter respostas diretamente da ferramenta prejudica pensamento crítico e criatividade",
+      "estado": "OK",
+      "evidencia": "p. 11: \"the experimental intervention time was short, only 6 weeks\"; \"the sample size and representativeness were limited\"; \"a reasonable evaluation method has not been determined for students' mind mapping works and the process data\"; p. 1: \"Over-reliance on these chatbots may weaken students' ability to think independently\"",
+      "obs": "Os riscos sobre os estudantes aparecem como motivação (resumo/introdução), não como achados do estudo."
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim",
+      "estado": "OK",
+      "evidencia": "p. 7, Instrument: \"we conducted a pretest and posttest of programming knowledge, pre- and post-questionnaire surveys of CT, programming self-efficacy\"",
+      "obs": "Também mencionam questionário de motivação e entrevistas, mas não reportam resultados deles."
+    },
+    "Método de avaliação": {
+      "valor": "Pré e pós-teste de conhecimento de programação (100 pontos, elaborado com base no currículo e revisado por dois professores de TI); questionário de pensamento computacional (CTLS de Korkmaz et al., 22 itens, Likert 5 pontos, α=0,82); escala de autoeficácia em programação adaptada do MSLQ (9 itens, Likert 7 pontos, α=0,835); comparação entre dois grupos experimentais e um controle com ANOVA de uma via, post-hoc de Tukey e teste t pareado (Jamovi 2.3.28)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"The number and type of questions in the pre- and posttests were the same, with a full score of 100\"; \"In this study, one-way analysis of variance (ANOVA) and Tukey post hoc test analysis were used\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "positivo (com resultados mistos nas subdimensões). Pré-teste equivalente (F=0,341; p=0,712; médias 59,75/60,06/58,64). Desempenho no pós-teste: F=13,1, p<0,001; GE1−GE2 = 5,11 (t=2,98; p=0,013); GE1−GC = 9,31 (t=5,34; p<0,001); GE2−GC = 4,20 (t=2,41; p=0,046). PC total: pré sem diferença (F=0,452; p=0,638); pós F=15,9, p<0,001; GE1−GE2 = 3,33 (p=0,047); GE1−GC = 7,63 (p<0,001); GE2−GC = 4,29 (p=0,006). Criatividade: F=4,11, p=0,019 (GE1−GC 1,04, p=0,044; GE2−GC 1,07, p=0,037; GE1×GE2 sem diferença). Pensamento algorítmico: sem diferença (F=1,52; p=0,223). Cooperação: sem diferença (F=0,236; p=0,790). Pensamento crítico: F=6,87, p=0,002 (GE1−GC 1,77, p=0,001; GE2−GC 1,19, p=0,044; GE1×GE2 p=0,475). Resolução de problemas: F=17,1, p<0,001 (GE1−GE2 2,03, p=0,004; GE1−GC 3,54, p<0,001; GE2−GC 1,51, p=0,037). Autoeficácia: sem diferença entre grupos no pós (F=1,39; p=0,253), mas aumento pré→pós em todos (GE1 45,4→48,1, p=0,006, d=0,486; GE2 44,9→47,6, p=0,026, d=0,387; GC 44,5→47,1, p=0,020, d=0,390)",
+      "estado": "OK",
+      "evidencia": "p. 7-8, Tabelas 1-17; p. 9, Discussion: \"the learning method of integrating mind mapping with a GenAI chatbot had a positive impact on students' academic performance, computational thinking, and programming self-efficacy compared with the traditional chatbot-based learning method\"",
+      "obs": "A Discussão afirma efeito positivo na autoeficácia em comparação com o grupo só com chatbot, mas a Tabela 16 não mostra diferença entre grupos (p=0,253); o ganho pré-pós ocorreu nos três grupos. Na Tabela 15 a diferença GC−GE1 aparece como −3,45 enquanto GE1−GC é 3,54. Como todos os grupos usaram o chatbot, o efeito comparado é o do mapa mental somado ao chatbot, não o da LLM isolada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "positivo (com resultados mistos nas subdimensões). Pré-teste equivalente (F=0,341; p=0,712; médias 59,75/60,06/58,64). Desempenho no pós-teste: F=13,1, p<0,001; GE1−GE2 = 5,11 (t=2,98; p=0,013); GE1−GC = 9,31 (t=5,34; p<0,001); GE2−GC = 4,20 (t=2,41; p=0,046). PC total: pré sem diferença (F=0,452; p=0,638); pós F=15,9, p<0,001; GE1−GE2 = 3,33 (p=0,047); GE1−GC = 7,63 (p<0,001); GE2−GC = 4,29 (p=0,006). Criatividade: F=4,11, p=0,019 (GE1−GC 1,04, p=0,044; GE2−GC 1,07, p=0,037; GE1×GE2 sem diferença). Pensamento algorítmico: sem diferença (F=1,52; p=0,223). Cooperação: sem diferença (F=0,236; p=0,790). Pensamento crítico: F=6,87, p=0,002 (GE1−GC 1,77, p=0,001; GE2−GC 1,19, p=0,044; GE1×GE2 p=0,475). Resolução de problemas: F=17,1, p<0,001 (GE1−GE2 2,03, p=0,004; GE1−GC 3,54, p<0,001; GE2−GC 1,51, p=0,037). Autoeficácia: sem diferença entre grupos no pós (F=1,39; p=0,253), mas aumento pré→pós em todos (GE1 45,4→48,1, p=0,006, d=0,486; GE2 44,9→47,6, p=0,026, d=0,387; GC 44,5→47,1, p=0,020, d=0,390)"
+      }
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição",
+      "estado": "OK",
+      "evidencia": "p. 5: \"The GenAI chatbot helped students quickly capture the key issues in a situation\"; \"The GAI chatbot helped students expand their ideas by providing different solution suggestions\"; p. 5-6: \"debugging suggestions and instant error correction functions\"; p. 6: \"the teacher guided the students to use the GAI chatbot to analyze their programming process\"",
+      "obs": "Cinco etapas: definir o problema, analisar o problema, formular a solução, escrever o programa, resumir e refletir."
+    },
+    "Papel da LLM": {
+      "valor": "tutor/assistente de aprendizagem (explica, sugere, discute soluções, corrige erros e apoia a reflexão)",
+      "estado": "OK",
+      "evidencia": "p. 6: \"learned programming only with the assistance of the GenAI chatbot\"; Fig. 5: \"Only GAI Chatbot as learning assistants\"; Fig. 2: \"provide support\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 4: \"a modular hybrid prompt design ... combining general course prompts with stage-specific prompts\"; \"students were free to interact with the GenAI chatbot at various stages\"; p. 5: \"the teacher ... made rounds to supervise the students to see if they were generating code directly\"",
+      "obs": "Ferramenta própria com prompts de sistema por etapa (o que indica 'restrito'), mas o artigo não diz que o chatbot se recusa a entregar código e afirma que os alunos interagiam livremente; nos grupos experimentais o uso também era orientado pelos mapas mentais e pelo professor. O que restou ao aluno: compreender e decompor o problema, construir/preencher o mapa mental, formular perguntas, escrever, depurar e executar o código, refletir e revisar o mapa; o professor supervisionava se os alunos geravam código diretamente.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "restrito"
+      }
+    },
+    "Competência-alvo": {
+      "valor": "desempenho em programação; pensamento computacional (criatividade, pensamento algorítmico, cooperação, pensamento crítico, resolução de problemas); autoeficácia em programação",
+      "estado": "OK",
+      "evidencia": "p. 2, RQ1-RQ3: \"improve students' programming academic performance\"; \"improve students' computational thinking\"; \"improve students' self-efficacy\"",
+      "obs": ""
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores recomendam mudanças de método (orientar o uso razoável da IA, pensar de forma independente antes de usar o chatbot, integrar mapas mentais progressivos), mas não declaram mudança no conteúdo ensinado. Os três grupos tiveram o mesmo conteúdo e professor."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "A recomendação aparece como limitação da avaliação da pesquisa, não claramente como mudança na avaliação dos estudantes motivada pela LLM.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[recomendada] buscar métodos de avaliação mais adequados que considerem os mapas mentais dos alunos e os dados de processo das interações com o chatbot"
+      }
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Over-reliance on these chatbots may weaken students' ability to think independently and affect their learning effectiveness\"",
+      "obs": "Dependência aparece como risco no resumo, introdução e conclusão (motivação do mapa mental como forma de evitar respostas diretas) e o professor supervisionava se os alunos geravam código diretamente (p. 5), mas não houve medida ou análise de dependência.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Há pré e pós-teste de conhecimento de programação, mas o artigo não diz se foram feitos sem acesso ao chatbot. Todos os grupos (inclusive o controle) usaram o chatbot GenAI; não há grupo sem LLM."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 6, Fig. 5: \"week 11 → Post-test & Post-questionnaire\"",
+      "obs": "Só pós-teste imediato na semana 11; os autores apontam a necessidade de estudos de longo prazo (p. 11)."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 7: \"There was no significant difference in the pretest scores of the three classes\"",
+      "obs": "Pré-testes usados só para verificar a equivalência inicial dos grupos; gênero e idade aparecem apenas na descrição da amostra."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator prévio do estudante foi analisado."
+    }
+  },
+  "leitura": {
+    "paginas": 13,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Fig. 1 e Fig. 3 (p. 4-5): textos em chinês das capturas de tela do chatbot e dos mapas mentais não foram usados; legendas em inglês legíveis"
+    ]
+  }
+}

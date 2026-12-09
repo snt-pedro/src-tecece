@@ -1,0 +1,193 @@
+{
+  "artigo": "65",
+  "arquivo": "65-Uma análise do uso de ferramentas de geração de código por alunos de computação.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Uma análise do uso de ferramentas de geração de código por alunos de computação",
+      "estado": "OK",
+      "evidencia": "p. 63 (p. 1 do PDF), título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Lira, W. A. L.; Santos Neto, P. A.; Osorio, L. F. M.",
+      "estado": "OK",
+      "evidencia": "p. 63: \"Werney Ayala Luz Lira ... Pedro de A. dos Santos Neto ... Luiz Fernando Mendes Osorio\"",
+      "obs": "Nomes no artigo: Werney Ayala Luz Lira (IFPI); Pedro de A. dos Santos Neto (UFPI); Luiz Fernando Mendes Osorio (UFPI)."
+    },
+    "Ano": {
+      "valor": "2024",
+      "estado": "OK",
+      "evidencia": "p. 63, rodapé: \"EduComp'24, Abril 22-27, 2024, São Paulo, Brasil (On-line)\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "EduComp'24 (Simpósio Brasileiro de Educação em Computação), SBC",
+      "estado": "OK",
+      "evidencia": "p. 63, rodapé: \"EduComp'24 ... © 2024 Copyright ... Sociedade Brasileira de Computação (SBC)\"",
+      "obs": "O nome por extenso do evento não aparece no artigo; só a sigla EduComp'24 e a SBC."
+    },
+    "Tipo de estudo": {
+      "valor": "experimento",
+      "estado": "OK",
+      "evidencia": "p. 63, Introdução: \"Essa avaliação foi realizada na forma de um experimento controlado\"; p. 67, Seção 4.2: \"divididos em dois grupos (A e B)\"",
+      "obs": "Autores declaram 'experimento controlado'. O desenho é cruzado (cada grupo resolve 3 problemas sem e 3 com Copilot, Tabela 1), mas não há descrição de atribuição aleatória aos grupos nem grupo de controle puro; por isso classificado como quase-experimento.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "quase-experimento"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "GitHub Copilot",
+      "estado": "OK",
+      "evidencia": "p. 63, Resumo: \"alunos de graduação em computação resolveram problemas simples de programação com e sem o auxílio dessa ferramenta\" (GitHub Copilot)",
+      "obs": "Codex e GPT-3 aparecem só no referencial teórico como base do Copilot."
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Só aparece 'GitHub Copilot' (extensão de IDE). O artigo diz que o Copilot usa o Codex como base (Seções 1 e 3.5), mas não informa versão da ferramenta usada no experimento."
+    },
+    "Tarefa pedagógica": {
+      "valor": "geração de código / sugestão de soluções para problemas de programação",
+      "estado": "OK",
+      "evidencia": "p. 67, Seção 4.3: \"destacando sua capacidade de sugerir trechos de código com base no contexto atual ou no prompt informado\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 63, Resumo: \"alunos de graduação em computação\"; p. 69, 6.1: \"20 alunos do terceiro semestre do curso de ciência da computação\"",
+      "obs": "Termo original: 'alunos de graduação em computação', 'curso de ciência da computação'."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Programação orientada a objetos (curso de Ciência da Computação, 3º semestre); 6 problemas do HumanEval traduzidos para português, resolvidos em Java; experimento remoto via Google Meet; N=20; 4 horas",
+      "estado": "OK",
+      "evidencia": "p. 67, 4.2: \"alunos do curso de ciência da computação que estavam cursando a disciplina de programação orientada a objetos. Ao todo 20 alunos\"; p. 68: \"duração total de quatro horas\"",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] mais respostas corretas com Copilot (39 de 60, 65%, vs. 25 de 57, 43%; Qui-quadrado X2 = 5,23, p < 0,05); [medido] menor tempo médio de resolução (10m12s com Copilot vs. 21m24s sem; X2 = 34,36, p < 0,05); [percebido] 100% acharam as dicas úteis ou muito úteis e que o Copilot agilizou o trabalho; [percebido] maioria disse que a qualidade do código melhorou; [percebido pelos autores] a ferramenta pode servir de guia e mostrar maneiras variadas de resolver o mesmo problema",
+      "estado": "OK",
+      "evidencia": "p. 69, Seção 6: \"65% delas estavam corretas para os envios feitos pelos participantes que tiveram auxílio, enquanto que apenas 43%\"; p. 69: \"100% dos participantes responderam que as dicas foram úteis ou muito úteis\"; p. 70, Seção 7: \"podem ser ótimos guias, auxiliando alunos a não só obter respostas\"",
+      "obs": "Números de Tabela 2 e Tabela 4."
+    },
+    "Limitações reportadas": {
+      "valor": "[estudo] amostra pequena (20 alunos do 3º semestre); [estudo] uso de Java limitou o número de participantes disponíveis; [estudo] problemas apenas de programação estruturada, sem orientação a objetos; [estudo] inconsistência na quantidade de respostas (possível erro dos participantes ao informar se usaram ou não o Copilot no formulário); [LLM] dificuldade em sugerir respostas corretas para problemas mais complexos; [LLM] sugestões que resolviam outro problema ou estavam em outra classe; [LLM] cinco participantes precisaram ajustar o código gerado; [estudantes] pouca experiência com a linguagem levou a envios com erro de compilação mesmo com o Copilot; [estudantes] 3 participantes não enviaram resposta a um problema sem a ferramenta (tempo ou conhecimento insuficiente)",
+      "estado": "OK",
+      "evidencia": "p. 69, 6.1: \"A primeira limitação está relacionada à quantidade de participantes\"; p. 69: \"o GitHub Copilot tem dificuldades em sugerir respostas corretas para problemas mais complexos\"; p. 68: \"Isso se deve, principalmente, à pouca experiência dos participantes com a linguagem\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — desempenho na resolução de problemas (corretude e tempo) com vs. sem Copilot",
+      "estado": "OK",
+      "evidencia": "p. 63, Introdução: \"avaliar o quanto a ferramenta Copilot consegue ajudar estudantes de programação ... a resolver problemas simples\"",
+      "obs": "Os autores dizem avaliar o 'impacto ... no processo de ensino/aprendizado', mas o que foi medido é o desempenho imediato em tarefas com a ferramenta disponível vs. sem ela, numa sessão única de 4h; não há medida de aquisição de habilidade. Também foi aplicado questionário de satisfação.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — desempenho na resolução de problemas (corretude e tempo) com vs. sem Copilot"
+      }
+    },
+    "Método de avaliação": {
+      "valor": "Desenho cruzado com dois grupos (A e B): cada participante resolveu 3 problemas sem e 3 com Copilot; correção por testes unitários (corretas, falha nos testes, erro de compilação); tempo de resolução informado em formulário; teste Qui-quadrado (após Kolmogorov-Smirnov indicar não normalidade); questionário de satisfação ao final",
+      "estado": "OK",
+      "evidencia": "p. 67, 4.3: \"Ao final da resolução de cada problema os participantes deveriam responder um formulário informando o problema resolvido, o horário de início e de término\"; p. 69: \"teste não paramétrico de Qui Quadrado\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "positivo — Com Copilot: 60 respostas, 39 corretas, 16 falhas nos testes, 5 erros de compilação; sem Copilot: 57 respostas, 25 corretas, 25 falhas, 7 erros de compilação (65% vs. 43% corretas). Tempo médio 10m12s com vs. 21m24s sem (corretas: 7m40s vs. 19m48s). Diferença de tempo significativa (X2 = 34,36, df = 1, p < 0,05) e de acertos significativa (X2 = 5,23, df = 1, p < 0,05). No problema 4 o grupo sem Copilot teve mais acertos que o com Copilot. Questionário: 100% acharam dicas úteis/muito úteis; 5 de 20 precisaram ajustar o código gerado",
+      "estado": "OK",
+      "evidencia": "p. 68, Tabela 2; p. 69, Tabela 4; p. 69: \"(X2 = 34,36, df = 1, p < 0,05)\" e \"(X2 = 5,23, df = 1, p < 0,05)\"",
+      "obs": "O resumo destaca só a significância dos tempos; as Seções 5 e 7 reportam também diferença significativa nos acertos."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "escrita de código",
+      "estado": "OK",
+      "evidencia": "p. 66, Seção 4: \"Três desses problemas foram resolvidos com o auxílio do GitHub Copilot\"; p. 68: \"os participantes tinham liberdade para fazer alterações nos códigos, até mesmo nos códigos gerados pelo GitHub Copilot\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "gerador de código (assistente de código que sugere trechos/soluções)",
+      "estado": "OK",
+      "evidencia": "p. 67, 4.3: \"sua capacidade de sugerir trechos de código com base no contexto atual ou no prompt informado\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "orientado",
+      "estado": "OK",
+      "evidencia": "p. 67, 4.3: \"os participantes receberam um treinamento ... além de uma apresentação com orientações sobre instalação e uso do GitHub Copilot\"",
+      "obs": "Houve treinamento prévio e demonstração prática; a ferramenta não foi limitada. O aluno escrevia/solicitava código ao Copilot, podia alterar livremente o código gerado e enviava a solução em Java; o Copilot podia gerar a solução inteira."
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo não especifica uma competência além de resolver corretamente e mais rápido problemas simples.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação (resolução de problemas simples de programação)"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há declaração sobre mudança no que é ensinado."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há declaração sobre mudança na forma de avaliar estudantes."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 63, Introdução: \"é importante avaliar o quanto esses geradores de códigos podem ajudar, ou se na verdade estão prejudicando o seu aprendizado\"",
+      "obs": "Prejuízo ao aprendizado é mencionado só como motivação na introdução; dependência excessiva não foi medida nem analisada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — cada participante resolveu 3 problemas sem Copilot (desenho cruzado); sem a ferramenta: 25 corretas de 57 respostas (43%), tempo médio 21m24s",
+      "estado": "OK",
+      "evidencia": "p. 66, Seção 4: \"os outros três foram resolvidos sem esse auxílio\"; p. 68, Tabela 2: \"Sem Copilot 57 25 25 7\"",
+      "obs": "Medida feita na mesma sessão, antes do uso do Copilot (todos começaram sem a ferramenta)."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 68: \"O experimento teve uma duração total de quatro horas\"",
+      "obs": "Sessão única de 4 horas, sem medida posterior."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 67, 4.2: \"possuem pouca experiência com desenvolvimento (entre 1 e 3 anos de experiência na área)\"",
+      "obs": "Idade, sexo e experiência foram apenas descritos para caracterizar a amostra; não foram usados na análise."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator do estudante foi analisado."
+    }
+  },
+  "leitura": {
+    "paginas": 9,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

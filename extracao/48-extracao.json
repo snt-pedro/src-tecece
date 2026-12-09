@@ -1,0 +1,180 @@
+{
+  "artigo": "48",
+  "arquivo": "48-Integrating Game-Based Learning and Generative AI in Programming Education A Study on Automated Question Generation and Learning Outcomes Enhancement.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Integrating Game-Based Learning and Generative AI in Programming Education: A Study on Automated Question Generation and Learning Outcomes Enhancement",
+      "estado": "OK",
+      "evidencia": "p. 1, cabeçalho",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Lai, C.-H.; Chen, Y.-J.; Chen, Z.-P.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Chien-Hung Lai, You-Jen Chen and Ze-Ping Chen\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Published: 18 June 2026\"; \"Appl. Sci. 2026, 16, 6165\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "Applied Sciences (MDPI), v. 16, artigo 6165",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Appl. Sci. 2026, 16, 6165\"; https://doi.org/10.3390/app16126165",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"A quasi-experimental design was employed, involving an experimental group that used a game-based learning system ... and a control group\"; p. 12, Seção 3.4: \"pre-test–post-test nonequivalent control group framework\"",
+      "obs": "Turmas intactas (p. 20), sem atribuição aleatória individual; o desenho coincide com o rótulo declarado. Inclui também desenvolvimento do sistema GBPLS e questionários de percepção/flow só no grupo experimental."
+    },
+    "LLM utilizada": {
+      "valor": "GPT-4o (no sistema GBPLS)",
+      "estado": "OK",
+      "evidencia": "p. 8, Seção 3.3: \"The generative AI component of the GBPLS was implemented using GPT-4o.\"",
+      "obs": "A LLM é usada pelo sistema para gerar questões; os estudantes não interagem diretamente com ela."
+    },
+    "Versão ou variante": {
+      "valor": "GPT-4o",
+      "estado": "OK",
+      "evidencia": "p. 8, Seção 3.3: \"implemented using GPT-4o\"",
+      "obs": "Não há snapshot/data específica do modelo."
+    },
+    "Tarefa pedagógica": {
+      "valor": "geração automática de questões de programação (múltipla escolha) alinhadas ao curso; geração de explicações para cada alternativa (feedback explicativo imediato)",
+      "estado": "OK",
+      "evidencia": "p. 8, Seção 3.3: \"use of generative AI technology to automatically create programming questions closely aligned with course content under teacher supervision\"; \"The output format required the generative AI to provide a complete question, answer options, the correct answer, and an explanation for each option.\"",
+      "obs": "Questões incorporadas a um jogo (\"bomb dodge\"); correção/feedback imediato exibido ao aluno (Tabela 1, p. 9). Os autores afirmam que a IA não atua como tutor autônomo nem avaliador independente (p. 5)."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.1: \"students enrolled in an 'Introduction to Computers' course at a private university in Taiwan\"; p. 20: \"enrolled in a required first-year course\"",
+      "obs": "Termos originais: \"private university\", \"required first-year course\", \"higher education programming courses\"."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Introdução à Computação (\"Introduction to Computers\"), programação introdutória em C; N=68 (experimental n=33; controle n=35); 8 semanas (pré-teste na semana 1, intervenção nas semanas 2–7, pós-teste na semana 8); universidade privada em Taiwan; prática fora das aulas",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.1: \"A total of 68 students ... experimental group (n = 33) and a control group (n = 35)\"; p. 6, Seção 3.2: \"conducted over an eight-week period\"",
+      "obs": "Linguagem C inferida dos exemplos e prompts (\"Generate one C programming multiple-choice question\", Apêndice A, p. 21)."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] grupo experimental com desempenho no pós-teste superior ao controle, condicionado ao conhecimento prévio (Diff ajustada = 14,71 a 46,28 conforme nível do pré-teste); [medido] menor queda do pré ao pós-teste no grupo experimental (M = −0,48 vs. −33,31; d = 1,82); [medido] percepção de uso do sistema acima do ponto neutro (M = 3,48; d = 1,01); [medido] experiência de flow significativamente positiva (M = 3,45; d = 0,75); [percebido] redução da carga do professor na criação de questões; [percebido] questões diversas, alinhadas ao conteúdo e atualizadas dinamicamente",
+      "estado": "OK",
+      "evidencia": "p. 13, Seção 4.1: \"The experimental group showed a substantially smaller decrease from pre-test to post-test (M = −0.48 ...)\"; p. 14, Seção 4.2: \"M = 3.48 (SD = 0.47)\"; p. 15, Seção 4.3: \"M = 3.45 (SD = 0.61)\"; p. 10: \"This approach substantially reduces the manual workload of question creation for instructors\"",
+      "obs": "Percepção e flow foram medidos por questionário (autorrelato) apenas no grupo experimental. Os benefícios de redução de carga docente são afirmações dos autores, não medidas."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] conteúdo gerado por IA pode parecer plausível mas ser conceitualmente enganoso, avançado demais ou desalinhado (risco de alucinação), exigindo supervisão docente; [LLM] qualidade, consistência de dificuldade e alinhamento pedagógico das questões geradas ainda precisam ser examinados; [estudantes] alunos com menor conhecimento prévio podem precisar de mais apoio para lidar com as demandas simultâneas do jogo e do raciocínio de programação; [estudo] desenho não isola os efeitos de gamificação, IA generativa, feedback e mediação docente; [estudo] turmas intactas, professor único, sem variáveis psicológicas/socioeconômicas; [estudo] tamanho de amostra não permite generalização ampla; [estudo] questionário de percepção não padronizado, exploratório; [estudo] logs finos (visualização de feedback, tempo na tarefa) indisponíveis; [estudo] curta duração (8 semanas) e possível efeito novidade",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 2.4: \"an AI-generated item may appear syntactically plausible while still being conceptually misleading, too advanced for the learner\"; p. 20, Seção 6.2: \"this study was not designed as a component-isolation experiment\"; p. 21: \"future research should further examine the quality, difficulty consistency, and pedagogical alignment of AI-generated questions\"; p. 21: \"focused on short-term learning outcomes ... may have been partly influenced by the initial novelty\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — pré-teste e pós-teste de programação comparando grupo experimental (GBPLS com questões geradas por GPT-4o) e controle (tarefas tradicionais)",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"Pre-tests and post-tests were administered to assess learning performance.\"",
+      "obs": "O efeito avaliado é o do ambiente integrado (jogo + IA + feedback + professor), não o da LLM isoladamente (p. 20)."
+    },
+    "Método de avaliação": {
+      "valor": "pré e pós-teste computadorizados (variáveis, condicionais, laços, arrays, estruturas); grupo controle × experimental (quase-experimento, grupos não equivalentes); ANCOVA com teste de interação Grupo × Pré-teste; efeitos condicionais e técnica de Johnson–Neyman; análise de gain scores (inclusive por subgrupos de conhecimento prévio); correlações entre logs de uso e pós-teste; questionários de percepção (11 itens) e de flow (35 itens, Flow State Scale adaptada) no grupo experimental",
+      "estado": "OK",
+      "evidencia": "p. 6: \"both groups completed a computer-based pre-test designed to assess their baseline programming abilities\"; p. 12, Seção 3.4: \"Johnson–Neyman analysis to examine the range of pre-test scores\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "positivo (condicional ao conhecimento prévio). Pré-teste sem diferença: experimental M = 47,79 (DP = 32,27) vs. controle M = 53,86 (DP = 19,51), t(52,03) = −0,93, p = 0,356. Gain score: experimental M = −0,48 (DP = 18,18) vs. controle M = −33,31 (DP = 17,86), t(65,60) = 7,51, p < 0,001, d = 1,82. Interação Grupo × Pré-teste significativa: F(1, 64) = 14,24, p < 0,001, ηp² = 0,182. Diferenças ajustadas no pós-teste: −1DP Diff = 14,71 (p = 0,013); média Diff = 30,49 (p < 0,001); +1DP Diff = 46,28 (p < 0,001). Johnson–Neyman: diferença significativa para pré-teste acima de 20,65. Subgrupos (gain): baixo 0,97 vs. −15,78 (p = 0,028, d = 1,05); médio 1,06 vs. −32,93 (p = 0,002, d = 2,31); alto −3,45 vs. −46,92 (p < 0,001, d = 2,46). Percepção de uso M = 3,48, t(32) = 5,82, p < 0,001, d = 1,01 (α = 0,78); flow M = 3,45, t(32) = 4,28, p < 0,001, d = 0,75 (α = 0,97). Correlações entre uso do sistema e pós-teste não significativas (questões completadas r = −0,16; taxa de acerto r = 0,27; pontuação r = 0,21)",
+      "estado": "OK",
+      "evidencia": "p. 13, Seção 4.1: \"The Group × Pre-test interaction was significant, F(1, 64) = 14.24, p < 0.001, ηp2 = 0.182\"; p. 14: \"statistically significant when students' pre-test score was above 20.65\"; p. 15, Seção 4.4: \"(r = −0.16, p = 0.365), correct rate (r = 0.27, p = 0.125), and game score (r = 0.21, p = 0.249)\"",
+      "obs": "Ambos os grupos tiveram ganho médio negativo ou próximo de zero; o grupo experimental 'manteve' o desempenho, enquanto o controle caiu. Levene violado para o pós-teste: F(1, 66) = 32,65, p < 0,001."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "explicação/compreensão de código; outra: prática de conceitos por questões de múltipla escolha (rastreamento de código, predição de saída, identificação de erros) com feedback explicativo",
+      "estado": "OK",
+      "evidencia": "p. 8, Seção 3.3: \"The expected cognitive operation required the question to focus on concept application, code tracing, output prediction, error identification, or interpretation of program behavior\"",
+      "obs": "Os alunos não escrevem código com a LLM; respondem questões geradas por ela dentro do jogo."
+    },
+    "Papel da LLM": {
+      "valor": "gerador de exercícios (questões de múltipla escolha com resposta correta e explicações), sob supervisão do professor",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 2.4: \"The system did not use AI as an autonomous tutor or independent evaluator. Instead, AI was used to support the production of course-aligned programming practice items under teacher-defined constraints.\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 8, Seção 3.3: \"Each prompt included five components: the target programming concept, the learner level, the expected cognitive operation, the difficulty constraint, and the required output format.\"; \"the question generation process was not based on unrestricted model output\"",
+      "obs": "A LLM é embutida em ferramenta própria (GBPLS), com prompts definidos pelo professor e ancorados em banco de questões; o aluno não interage livremente com a LLM. Ao aluno resta resolver as questões (raciocinar sobre o código, escolher a alternativa) durante o jogo e revisar o feedback e o histórico."
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "A avaliação mede desempenho geral em conceitos de programação; os prompts miram operações cognitivas específicas (rastreamento, predição de saída), e o texto cita também resolução de problemas (p. 10), mas sem medida própria.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação (domínio de conceitos básicos: variáveis, condicionais, laços, arrays, estruturas; aplicação de conceitos, rastreamento de código e predição de saída)"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Ambos os grupos tiveram o mesmo conteúdo; os autores recomendam sequenciar tarefas por complexidade e incluir apoio a iniciantes (p. 16), mas não declaram mudança de conteúdo por causa da LLM."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores mencionam que as pontuações do jogo oferecem ao professor uma referência de desempenho (p. 10), mas não discutem mudança no modo de avaliar os estudantes em razão da LLM."
+    },
+    "Dependência investigada": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "Seções 3–6 (pp. 5–21): não há objetivo, medida ou análise de dependência excessiva",
+      "obs": "O tema não é mencionado nem como risco; os alunos não interagem diretamente com a LLM."
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — pós-teste computadorizado aplicado a ambos os grupos, fora do GBPLS; o grupo controle não usou a LLM. Resultado: vantagem do grupo experimental condicionada ao pré-teste (significativa para pré-teste > 20,65)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"both the experimental group and the control group completed a post-test designed to assess their programming learning outcomes\"; p. 14: \"the GBPLS-supported practice environment produced significantly higher post-test performance\"",
+      "obs": "O artigo não diz explicitamente se havia acesso a ferramentas de IA no pós-teste; mas a LLM só existia dentro do GBPLS (gerando questões) e o grupo controle, avaliado com o mesmo pós-teste, não usou LLM.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — pós-teste computadorizado aplicado a ambos os grupos, fora do GBPLS; o grupo controle não usou a LLM. Resultado: vantagem do grupo experimental condicionada ao pré-teste (significativa para pré-teste > 20,65)"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 21, Seção 6.2: \"this study focused on short-term learning outcomes after an eight-week intervention\"",
+      "obs": "Apenas pós-teste na semana 8; os autores recomendam estudos longitudinais."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "conhecimento/proficiência prévia em programação (pontuação no pré-teste), usado como moderador (interação Grupo × Pré-teste, Johnson–Neyman e subgrupos baixo/médio/alto)",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"conditional effect analyses were conducted to examine whether the instructional effect varied according to students' prior programming knowledge\"",
+      "obs": "Os autores afirmam não ter coletado/analisado variáveis psicológicas e socioeconômicas (p. 20)."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "A vantagem do grupo experimental cresce com o conhecimento prévio: Diff ajustada 14,71 (baixo, −1DP), 30,49 (médio), 46,28 (alto, +1DP); diferença significativa só para pré-teste acima de 20,65 (Johnson–Neyman). Em subgrupos, o grupo experimental teve gain maior em todos os níveis, com d crescente (1,05; 2,31; 2,46). Os autores sugerem que alunos com menos conhecimento prévio precisam de mais andaimes",
+      "estado": "OK",
+      "evidencia": "p. 13: \"with stronger advantages observed among learners with higher baseline programming competence\"; p. 16: \"learners with lower prior programming knowledge may require additional scaffolding when using the GBPLS\"",
+      "obs": "O efeito refere-se ao ambiente integrado (jogo + questões geradas por IA + feedback), não à LLM isoladamente."
+    }
+  },
+  "leitura": {
+    "paginas": 24,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

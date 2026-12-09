@@ -1,0 +1,171 @@
+{
+  "artigo": "42",
+  "arquivo": "42-Impact of Constructive and Blended Video-Based Learning for Programming Using Generative AI.pdf",
+  "titulo": "Impact of Constructive and Blended Video-Based Learning for Programming Using Generative AI",
+  "leitura": {
+    "paginas": 22,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.2 (Curricular Design)",
+      "trecho": "\"The LLMs used to create content in COVIA were GPT-4.1, GPT-5, and Gemini-2.5-Pro.\"",
+      "obs": "Também cita HeyGen (June, 2025) para gerar vídeos com tutor virtual (p. 7). As LLMs são usadas pelos docentes/autores para produzir material, não pelos alunos."
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.2",
+      "trecho": "\"GPT-4.1, GPT-5, and Gemini-2.5-Pro\"",
+      "obs": "Não diz qual modelo gerou cada tipo de material (markdown, exercícios, roteiros)."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7-8, Seção 3.2; Figuras 4 e 5",
+      "trecho": "\"Markdown content was generated with the support of GenAI systems, using existing instructional materials as contextual input and prompt guidance.\"",
+      "obs": "Tarefa: geração de conteúdo instrucional (textos das lições, enunciados de exercícios, roteiros de vídeo) com humano no ciclo."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10-11, Seções 3.3 e 3.4",
+      "trecho": "\"involved undergraduate students enrolled in the Computer Systems Engineering program.\"",
+      "obs": "Educação Superior – graduação (alunos de 17 a 20 anos, primeiro curso de programação)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10, Seção 3.3; Resumo",
+      "trecho": "\"enrolled in the Introduction to Programming course, the first in the school's programming curriculum.\"",
+      "obs": "Introdução à programação em Java, modalidade blended, TecNM-Culiacán (México)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 18, Seção 6; p. 12-14, Tabelas 4-5",
+      "trecho": "\"the use of GenAI within a human-in-the-loop content authoring workflow significantly accelerated the development of curricular materials\"",
+      "obs": "O ganho de produção é afirmado, não medido. Os ganhos de aprendizagem são da plataforma COVIA como um todo (vídeo + notebook + blended), sem isolar o papel da LLM."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.2; p. 17-18, Limitations and Future Work",
+      "trecho": "\"it tends to lack critical reflection and pedagogical depth. This issue raises concerns regarding the accuracy of information, the development of higher-order competencies\"",
+      "obs": "Na p. 8 também cita alucinações, viés algorítmico e perda de naturalidade do conteúdo."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10-11, Seção 3.4; Figura 7",
+      "trecho": "\"this study uses a longitudinal quasi-experimental design to measure learning gains and a survey-based analysis to assess technology acceptance\"",
+      "obs": "Sim. O impacto avaliado é o da plataforma COVIA (cujo conteúdo foi gerado com LLM), não o de uso direto de LLM pelos alunos."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 11, Tabela 3; p. 12, Seções 4.1-4.2",
+      "trecho": "\"For each intervention, a 10-item multiple-choice pre-test and post-test were designed to establish baseline knowledge and quantify learning gains.\"",
+      "obs": "Quase-experimento com 3 grupos experimentais e 2 de controle (147 alunos), Wilcoxon, Mann-Whitney, ANOVA mista; questionário TAM."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12-14, Tabelas 4 e 5, Seção 4.5; p. 15-16, Tabelas 6-7",
+      "trecho": "\"the Experimental Group achieved highly significant learning gains across all three phases (p < 0.001)\"",
+      "obs": "Entre grupos: EG > CG nas fases 1 e 3; sem diferença na fase 2. Os n por fase variam (53/94, 35/82, 49/83) em relação aos 147 citados."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 9, COVIA Teaching Process; p. 7-8, Seção 3.2",
+      "trecho": "\"The student watches the lesson video... The student subsequently uses the notebook to implement the code corresponding to the examples and exercises\"",
+      "obs": "Os alunos não interagem com a LLM; ela só produz o material (enunciados, textos, vídeos). A mediação é indireta, então não fica claro qual atividade do aluno ela medeia."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Figura 4 e Tabela 2; p. 9, Figura 5",
+      "trecho": "\"You are an educational assistant. Based on the following lesson content, generate a programming exercise that enables the student to practice the concepts learned.\"",
+      "obs": "Papel: geradora de conteúdo/autoria para docentes, com validação humana. Agentes conversacionais para alunos aparecem só como trabalho futuro (p. 18)."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 9, Figura 5; p. 8, Figura 4",
+      "trecho": "\"Do not include code; only provide the exercise statement.\"",
+      "obs": "Há restrições no prompt e revisão humana do lado docente, mas não existe uso da LLM pelos alunos; o item, pensado para o uso pelo aluno, admite mais de uma leitura."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 11, Tabela 3; Resumo",
+      "trecho": "\"Conceptual knowledge of syntax and logic\"",
+      "obs": "Competências introdutórias de programação (sintaxe e lógica: elementos da linguagem, seleção, repetição)."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nas Seções 3.2, 5 e 6 alguma mudança no que se ensina por causa da LLM; o currículo vem de síntese de três instituições (p. 6) e a LLM só redige o material."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nas Seções 3.2-3.4 e nas Limitações alguma mudança na avaliação dos alunos por causa da LLM; só aparecem testes unitários automáticos e provas de múltipla escolha, sem relação declarada com a LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 17-18, Limitations and Future Work; p. 8, Seção 3.2",
+      "trecho": "\"This issue raises concerns regarding the accuracy of information, the development of higher-order competencies, and the potential for excessive dependence.\"",
+      "obs": "Dependência é citada só como preocupação, sem análise. Como os alunos não usam a LLM, o item não se aplica diretamente; não conta como investigado."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 10-11, Seção 3.4; p. 12, Tabela 4",
+      "trecho": "\"Each curricular unit included a pre-test and a post-test to assess student performance.\"",
+      "obs": "Os alunos nunca usaram LLM, então todas as medidas são, de fato, sem LLM; mas o artigo não trata essa condição e não diz se havia ferramentas nas provas."
+    },
+    "Retenção": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei pós-teste tardio, follow-up ou 'retention' nas Seções 3.4, 4 e 5; há só pré e pós-teste imediatos por fase."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 17, Limitations and Future Work",
+      "trecho": "\"the experiments were conducted with pre-existing groups that displayed a variety of prior knowledge backgrounds. This limits the ability to determine whether the different pre-existing conditions caused the observed effects\"",
+      "obs": "Valor negativo: nenhum fator individual foi analisado como moderador (só equivalência dos grupos no pré-teste, p. 12; idade 17-20 apenas descrita)."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 17, Limitations and Future Work",
+      "trecho": "\"future interventions should consider the possibility of identifying groups with prior knowledge in programming.\"",
+      "obs": "Valor negativo: como nenhum fator foi analisado, não há efeito diferencial reportado."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "O artigo nomeia as LLMs com versão (GPT-4.1, GPT-5, Gemini-2.5-Pro)."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (geração de material didático), nível (graduação) e disciplina (Introdução à Programação em Java) estão claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios (agilidade na produção de conteúdo) e limitações (alucinação, falta de profundidade, dependência) são declarados; os ganhos de aprendizagem não isolam a LLM."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Quase-experimento com pré/pós-teste e grupos de controle, com resultados estatísticos completos; o impacto avaliado é o da plataforma, não do uso direto da LLM."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "O papel (geradora de conteúdo para docentes) está claro, mas a LLM não é usada pelos alunos, o que torna ambíguas a atividade mediada e o grau de restrição."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "A competência-alvo (sintaxe e lógica introdutórias) é clara; mudanças de conteúdo e de avaliação por causa da LLM não são mencionadas (itens complementares)."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Dependência é só citada como preocupação e os alunos não usam LLM, então os itens-chave ficam ambíguos; não há retenção."
+    },
+    "QP8": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Resposta negativa clara: as Limitações dizem que o conhecimento prévio não foi controlado e nenhum fator do estudante foi analisado como moderador."
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "artigo": "44",
+  "arquivo": "44-Improving Young Learners with Copilot The Influence of Large Language Models (LLMs) on Cognitive Load and Self-Efficacy in K-12 Programming Education.pdf",
+  "titulo": "Improving Young Learners with Copilot: The Influence of Large Language Models (LLMs) on Cognitive Load and Self-Efficacy in K-12 Programming Education",
+  "leitura": {
+    "paginas": 5,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III.B.3 (Step 3. Implementation of Copilot Instruction)",
+      "trecho": "We chose Copilot as the LLM tool since it is free, requires only an Office account for login, and is web-based",
+      "obs": "Microsoft Copilot (identificado no resumo e na introdução)."
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 2, Seção III.B.3; p. 5, Ref. [9]",
+      "trecho": "We chose Copilot as the LLM tool since it is free, requires only an Office account for login, and is web-based",
+      "obs": "Informa apenas Microsoft Copilot na versão gratuita/web; não informa o modelo subjacente nem versão. A menção a ChatGPT-o1 (p. 4) refere-se a outro trabalho, não ao estudo."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção III.B.3 d) e e)",
+      "trecho": "They identified their incorrect responses and used Copilot to analyze and explain the correct answers.",
+      "obs": "Também: gerar questões semelhantes para prática e gerar diálogos para animações no Scratch."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Seção III.A (Research Participants)",
+      "trecho": "The study was conducted in a Macao primary school involving 20 grade three students from age 8 to 9.",
+      "obs": "Corresponde a Ensino Fundamental (anos iniciais)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2-3, Seção III.B.3",
+      "trecho": "Students engaged in a creative programming task using Scratch to develop animations that involved interactions between different characters.",
+      "obs": "Ensino de programação (blocos e texto) no primário; 12 sessões de 40 min em três semanas."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção V.A.1 e V.B.2",
+      "trecho": "The paired sample t-test results of the CCLS revealed a significant reduction in students' cognitive load across all measured dimensions",
+      "obs": "Também aumento da autoeficácia e feedback imediato e personalizado."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção V.A.2; p. 5, Seção VII (Limitation)",
+      "trecho": "Copilot showed limited support for image-based programming tasks, which may have affected student engagement and outcomes in block-based activities.",
+      "obs": "Limitações da ferramenta (blocos/imagens) e do estudo (amostra pequena, curta duração)."
+    },
+    "Avaliação de impacto": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 2-3, Seção III.B.4; p. 5, Seção VI",
+      "trecho": "we conducted a post-test using the CCLS and GSES to assess student cognitive load and learning motivation changes after the Copilot experiment.",
+      "obs": "Há avaliação pré/pós de carga cognitiva e autoeficácia, mas não de desempenho/aprendizagem em programação; a conclusão diz que pesquisas futuras devem explorar efeitos no desenvolvimento de habilidades. Se 'impacto na aprendizagem' incluir construtos afetivo-cognitivos, seria 'sim'."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção III.C (Data Analysis); p. 1, Resumo",
+      "trecho": "paired samples t-tests and Pearson correlation tests were employed to examine variations and correlations in cognitive load and self-efficacy.",
+      "obs": "Quase-experimento de grupo único com pré e pós-teste (CCLS e GSES), sem grupo de controle."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Tabelas I e II; p. 4, Fig. 1",
+      "trecho": "The pre-test scores had a mean of 3.02 (SD = 0.49), which increased to a post-test mean of 3.25 (SD = 0.55).",
+      "obs": "Inconsistência menor: o texto (p. 3) diz que a média pós-teste da carga cognitiva geral 'appears missing from the table', mas a Tabela I mostra 1.79."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção III.B.3 d) e e)",
+      "trecho": "Copilot provided justifications and clarifications for each correct response, allowing students to understand the logic behind the solutions.",
+      "obs": "Compreender/explicar soluções de questões erradas, praticar com questões geradas e gerar diálogos (conteúdo textual) para animações no Scratch."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3, Seção III.B.3 d); p. 4, Seção V.B.2",
+      "trecho": "As a learning tutor, Copilot delivered immediate, personalized feedback tailored to individual student queries",
+      "obs": "Tutor/explicador; também gerador de exercícios e de texto para os projetos."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2-3, Seção III.B.3 b), d) e e)",
+      "trecho": "The teacher provided examples of effective prompts, and students practiced inputting different prompts into Copilot to retrieve relevant information.",
+      "obs": "Uso guiado pelo professor em etapas definidas, com treino de prompts; não há menção a proibições ou formato de dica."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1, Seção I; p. 3, Seção III.B.3 d)",
+      "trecho": "enabling the AI to generate additional similar questions for practice and reinforcing their programming knowledge.",
+      "obs": "Os construtos-alvo declarados são carga cognitiva e autoeficácia; competência de programação aparece apenas de forma genérica ('programming knowledge'), e a avaliação inicial cita 'computational thinking questions' sem que seja alvo explícito."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 2, Seção III.B.3 a) e b)",
+      "trecho": "Students were introduced to LLMs through the instructional videos. ... Students received an explanation of what prompts are and how they function",
+      "obs": "Conteúdo sobre LLMs e prompts foi incluído como parte da intervenção, mas não é apresentado como mudança curricular decorrente da LLM."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos, Discussão e Conclusão menções a alteração na forma de avaliar os estudantes por causa da LLM; não há."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'dependence', 'reliance' e perda de habilidade em todo o texto, Discussão e Limitações; o tema não é mencionado."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 2-3, Seção III.B.3 c); p. 3, Seção III.B.4",
+      "trecho": "This step helped establish a baseline for students' programming proficiency before integrating Copilot into their learning process.",
+      "obs": "Só há avaliação de programação (20 questões) antes do uso do Copilot, como linha de base; o pós-teste mede apenas CCLS e GSES, e não há grupo de controle. Resultados da avaliação inicial não são reportados."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção VII (Limitation)",
+      "trecho": "The short duration restricts insights into long-term effects.",
+      "obs": "Valor negativo: não houve medição após intervalo de tempo."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 2, Seção III.A; p. 3, Seção III.B.3 c)",
+      "trecho": "They had no prior LLMs using experience before participating in the study.",
+      "obs": "Descreve idade/série, ausência de experiência com LLM e coleta linha de base de proficiência, mas nenhum desses fatores é analisado como moderador. A correlação carga cognitiva × autoeficácia não é característica prévia. Fatores individuais aparecem só como pesquisa futura (p. 4)."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Resultados (Tabelas I-II, Fig. 1) e Discussão análises por subgrupo ou moderação; não há."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "O item-chave (LLM utilizada: Microsoft Copilot) está suficiente; a versão/modelo subjacente não é informada (complementar, INCOMPLETO)."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefas (explicação de respostas, geração de exercícios, apoio a projeto Scratch) e nível (3º ano do primário, Ensino Fundamental) estão claros."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios (redução da carga cognitiva, aumento da autoeficácia) e limitações (suporte fraco a programação em blocos/imagens) são reportados."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Método e resultados de pré/pós-teste são claros, mas o impacto medido é sobre carga cognitiva e autoeficácia, não sobre aprendizagem/desempenho em programação."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades mediadas, papel de tutor e uso guiado pelo professor estão descritos nos Métodos."},
+    "QP6": {"veredito": "NAO_RESPONDIVEL", "justificativa": "A competência-alvo de programação é genérica/ambígua (o foco são construtos psicológicos), e não há mudanças de conteúdo ou avaliação declaradas de forma clara."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência não é investigada e o desempenho sem LLM só é medido como linha de base pré-intervenção, sem resultados reportados."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Nenhuma característica prévia dos estudantes é analisada como moderadora do uso ou dos ganhos."}
+  }
+}

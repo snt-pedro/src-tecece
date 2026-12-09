@@ -1,0 +1,42 @@
+{
+  "artigo": "41",
+  "arquivo": "41-How Does LLM-powered Coding Assistance Shape Incidental Learning Exploring Cognitive Forcing Strategies in Programming Education.pdf",
+  "titulo": "How Does LLM-powered Coding Assistance Shape Incidental Learning? Exploring Cognitive Forcing Strategies in Programming Education",
+  "leitura": {
+    "paginas": 9,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {"estado": "SUFICIENTE", "localizacao": "p. 4 (40883), Seção LeetCoach — System", "trecho": "we employed the open-source Gemma 3 (27B) model, accessed through the Ollama REST API", "obs": ""},
+    "Versão ou variante": {"estado": "SUFICIENTE", "localizacao": "p. 4 (40883), Prompt 1", "trecho": "FROM gemma3:27b PARAMETER temperature 0.5", "obs": "Variante 27B e temperatura informadas."},
+    "Tarefa pedagógica": {"estado": "SUFICIENTE", "localizacao": "p. 1 (40880), Abstract; p. 4, Prompt design", "trecho": "an LLM-assisted coding platform that applies a cognitive forcing strategy, prompting learners to reflect and take incremental steps instead of receiving full solutions", "obs": "Assistência guiada (tutoria socrática) na resolução de problemas de estruturas de dados e algoritmos."},
+    "Nível de ensino": {"estado": "AMBIGUO", "localizacao": "p. 4 (40883), Seção User Study", "trecho": "19 participants from diverse academic backgrounds, including undergraduate and graduate computer science students and non-CS students with Python experience", "obs": "Educação Superior, mas mistura graduação e pós-graduação (e alunos não-CS) sem informar a distribuição; classificação LDB única não é possível."},
+    "Disciplina ou contexto": {"estado": "SUFICIENTE", "localizacao": "p. 4 (40883) User Study; p. 5 (40884)", "trecho": "All three problems addressed the same DSA topic at easy-to-medium difficulty", "obs": "Estudo piloto fora de disciplina regular, com problemas estilo LeetCode de Estruturas de Dados e Algoritmos."},
+    "Benefícios reportados": {"estado": "SUFICIENTE", "localizacao": "p. 1 (40880), Abstract; p. 6 (40885), RQ2", "trecho": "Novices showed substantial post-test gains despite receiving AI guidance only during the intervention", "obs": "Também: menos tentativas de depuração no pós-teste e percepções positivas (Fig. 6)."},
+    "Limitações reportadas": {"estado": "SUFICIENTE", "localizacao": "p. 6 (40885), RQ1; p. 7 (40886), Limitations", "trecho": "reasoning-first scaffolding temporarily increases cognitive load and effort as learners adapt to explanation-based strategies", "obs": "Ganhos pequenos para avançados, resultados não significativos e limitações metodológicas (não randomizado, efeito de prática)."},
+    "Avaliação de impacto": {"estado": "SUFICIENTE", "localizacao": "p. 5 (40884), Fig. 3 e texto", "trecho": "In the pre- and post-tests, learners solved problems without assistance to assess the impact of the intervention on incidental learning", "obs": "Sim."},
+    "Método de avaliação": {"estado": "SUFICIENTE", "localizacao": "p. 5 (40884), Evaluation Metrics; p. 6 (40885), RQ1", "trecho": "We applied the normalized change metric c ... to two indicators: (1) the mean percentage of test cases passed ... (2) the mean of debugging attempts", "obs": "Estudo within-subjects pré/intervenção/pós, teste de Wilcoxon e questionário Likert."},
+    "Resultados reportados": {"estado": "SUFICIENTE", "localizacao": "p. 6 (40885), Figs. 4–5 e RQ1/RQ2; p. 7, Fig. 6", "trecho": "novices exhibited large positive gains despite modest immediate benefits", "obs": "Resultados majoritariamente em gráficos; o próprio texto diz que não foram estatisticamente significativos."},
+    "Atividade do aprendiz mediada": {"estado": "SUFICIENTE", "localizacao": "p. 4 (40883), Prompt 1 e Prompt design", "trecho": "By withholding complete solutions and focusing on reasoning, decomposition, and conceptual debugging", "obs": "Compreender o problema, decompor, depurar conceitualmente e dúvidas de sintaxe; o aluno escreve o código."},
+    "Papel da LLM": {"estado": "SUFICIENTE", "localizacao": "p. 4 (40883), Prompt 1", "trecho": "You are a problem-solving assistant designed to guide users ... Use Socratic questioning", "obs": "Tutor socrático; o componente Refine também traduz pseudocódigo para Python, mas a análise foca no Chat."},
+    "Grau de restrição": {"estado": "SUFICIENTE", "localizacao": "p. 4 (40883), Prompt 1; p. 5 (40884)", "trecho": "NEVER provide full solutions such as complete functions, classes, or main logic, even if requested", "obs": "Também disponível só na fase de intervenção."},
+    "Competência-alvo": {"estado": "SUFICIENTE", "localizacao": "p. 2 (40881), Contribuições", "trecho": "such guided AI interaction can lead to incidental gains in debugging skills and algorithmic understanding", "obs": "Resolução de problemas, depuração, compreensão algorítmica; reflexão/metacognição na discussão."},
+    "Mudança de conteúdo declarada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Procurei em Método, Discussão e Limitações alguma mudança de conteúdo curricular; o estudo é piloto fora de disciplina e não trata disso."},
+    "Mudança de avaliação declarada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Procurei em Método e Discussão menções a mudanças na avaliação de estudantes em curso; nada é mencionado."},
+    "Dependência investigada": {"estado": "AMBIGUO", "localizacao": "p. 1 (40880) Introduction; p. 2 (40881) Related Work", "trecho": "concerns that learners' overreliance on LLMs may lead to skill degradation", "obs": "Overreliance/perda de habilidade motiva o design (cognitive forcing), mas o estudo não mede ou analisa dependência explicitamente; mede só aprendizagem sem IA no pós-teste."},
+    "Desempenho medido sem LLM": {"estado": "SUFICIENTE", "localizacao": "p. 3 (40882) RQ2; p. 5 (40884)", "trecho": "post-test problems completed without AI assistance", "obs": ""},
+    "Retenção": {"estado": "SUFICIENTE", "localizacao": "p. 5 (40884), Fig. 3", "trecho": "The total duration was ≈ 40 minutes, with approximate lengths of 5, 10, 10, 10, and 5 minutes", "obs": "Valor negativo: pós-teste logo após a intervenção, sem follow-up. O texto fala em 'durable learning' e 'delayed effects', mas não há medição após intervalo."},
+    "Fatores do estudante analisados": {"estado": "SUFICIENTE", "localizacao": "p. 4 (40883), User Study", "trecho": "Participants who correctly answered fewer than half of the basic DSA questions were classified as novice and others as advanced", "obs": "Proficiência prévia (novato vs avançado)."},
+    "Efeito diferencial reportado": {"estado": "SUFICIENTE", "localizacao": "p. 6 (40885), RQ1/RQ2; Figs. 4–6", "trecho": "Advanced learners exhibited smaller gains, indicating that benefits may be greater for less experienced programmers", "obs": "Diferenças descritivas, sem teste estatístico entre grupos."}
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "Modelo (Gemma 3) e variante (gemma3:27b) explícitos."},
+    "QP2": {"veredito": "PARCIAL", "justificativa": "Tarefa e contexto claros, mas o nível mistura graduação e pós-graduação sem distribuição."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios (ganhos de novatos) e limitações (carga cognitiva, ganhos pequenos para avançados, não significância) reportados."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Há avaliação de impacto pré/pós sem IA, com métricas definidas e resultados em figuras."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades mediadas, papel de tutor socrático e restrições do prompt descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competências-alvo explícitas; mudanças de conteúdo e avaliação (complementares) ausentes."},
+    "QP7": {"veredito": "PARCIAL", "justificativa": "Desempenho sem LLM medido, mas dependência só motiva o estudo e não é analisada; sem retenção tardia."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "Proficiência prévia analisada e efeito diferencial (novatos ganham mais) reportado."}
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "artigo": "03",
+  "arquivo": "3-Adaptive vs. planned metacognitive scaffolding for computational.pdf",
+  "titulo": "Adaptive vs. planned metacognitive scaffolding for computational thinking: Evidence from generative AI-supported programming in elementary education",
+  "leitura": {
+    "paginas": 22,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Materiais suplementares (Tabelas S1-S7, Figs. S1-S3) não estão no PDF"
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 3",
+      "trecho": "Both agents were implemented on the Coze platform using the Dou Bao LLM",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 4, Seção 3",
+      "trecho": "using the Dou Bao LLM",
+      "obs": "Informa 'Dou Bao LLM' sem versão/modelo específico; há dois agentes (Conbot e Xiaotongbao) como variantes de configuração/prompt."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seções 3.1-3.2",
+      "trecho": "Xiaotongbao activated planning prompts (\"What will you do first?\"), followed by monitoring support ... and adjusting suggestions",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 4.1",
+      "trecho": "A total of 74 fifth-grade students (aged 9–11) from an elementary school",
+      "obs": "Ensino Fundamental (anos iniciais), China."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 4.1",
+      "trecho": "The intervention was conducted during regularly scheduled computing classes",
+      "obs": "Scratch (programação visual em blocos), 13 semanas."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 17, Seção 6 e Tabela 6",
+      "trecho": "AMS outperformed PMS on contextualized CT tasks (Bebras; open-ended goal attainment and program size)",
+      "obs": "Também menor carga cognitiva intrínseca (AMS) e maior carga germânea (PMS)."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 19, Seção 6.5",
+      "trecho": "the relatively small and unequal sample sizes may have limited the statistical power",
+      "obs": "Também curta duração, codificação manual, supports conduzidos por pesquisadores, foco em Scratch."
+    },
+    "Avaliação de impacto (sim/não)": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 4.2",
+      "trecho": "pretest–posttest quasi-experimental design involving three independent groups: an AMS group, a PMS group, and a control group",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "pp. 6-7, Seção 4.3.1",
+      "trecho": "a 28-item CT test ... and a 15-item Bebras challenge ... Open-ended programming project",
+      "obs": "Também logs, vídeos, carga cognitiva; ANCOVA, Kruskal-Wallis, ENA (p. 11)."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12, Seção 5.1.1; Tabelas 3-5",
+      "trecho": "significant differences were found on the Bebras posttest, F(2, 70) = 10.298, p < 0.001, ηp² = 0.232",
+      "obs": ""
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 e p. 11, Fig. 2 e Fig. 5",
+      "trecho": "Solving steps: Decomposing the problem, Designing the solutions, Coding, Debugging",
+      "obs": "Planejar, monitorar e ajustar a solução; Q&A de conceitos via Conbot."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.1-3.2",
+      "trecho": "The chatbot was assigned a role (\"fifth-grade programming teacher\")",
+      "obs": "Conbot: Q&A/tutor de conhecimento; Xiaotongbao: coach metacognitivo adaptativo."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 19, Seção 6.4",
+      "trecho": "The agent suppresses direct-answer patterns that short-circuit thinking, and defers to teacher rules",
+      "obs": "Também 'minimal-help rule' (p. 18) e prompts em forma de perguntas; controle e PMS só com Conbot (Q&A)."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6, Seção 4.2",
+      "trecho": "three core dimensions of CT development",
+      "obs": "Pensamento computacional (decomposição, reconhecimento de padrões, abstração, algoritmos, avaliação) e regulação metacognitiva."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "Busca em Seções 4.4.2, 6.4, 7",
+      "trecho": "",
+      "obs": "Busquei menções a mudança no conteúdo ensinado por causa da LLM; o currículo foi mantido igual entre grupos (p. 6); nada declarado."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "Busca em Seções 6.4, 7",
+      "trecho": "",
+      "obs": "Busquei mudança do método de avaliar estudantes por causa da LLM; só menciona uso dos logs como avaliação formativa para o professor (p. 18), não como alteração declarada."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "Busca em Intro, 5, 6, 6.5",
+      "trecho": "",
+      "obs": "Overreliance/automation bias aparecem só na introdução e como motivação/implicação (pp. 2, 18); nenhuma medida ou análise de dependência ou perda de habilidade nos Resultados."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 11, Fase 4; p. 6, Seção 4.3.1",
+      "trecho": "In Weeks 12–13, students took the posttest versions of the CTt and Bebras tests",
+      "obs": "Não é dito se Conbot/agentes estavam disponíveis nos pós-testes ou no projeto final; todos os grupos tinham Conbot nas aulas; não há grupo sem LLM."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 19, Seção 6.5",
+      "trecho": "it remains unclear whether these gains would persist over time or transfer to other learning contexts",
+      "obs": "Não houve pós-teste tardio; ausência declarada."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "Busca em 4.1, 5, 6",
+      "trecho": "",
+      "obs": "Busquei fatores como experiência prévia, gênero, idade, autorregulação; só descreve participantes (gênero por grupo, pouca experiência prévia) sem analisá-los como moderadores."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "Busca em 5, 6",
+      "trecho": "",
+      "obs": "Nenhuma análise de efeito diferencial por característica dos estudantes."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "PARCIAL",
+      "justificativa": "LLM identificada (Doubao via Coze), mas sem versão; item-chave suficiente."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefas (Q&A e scaffolding metacognitivo adaptativo) e nível (5º ano do fundamental) claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios e limitações explícitos nas Seções 6 e 6.5."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Avaliação de impacto quase-experimental com método e resultados estatísticos completos."
+    },
+    "QP5": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Atividades (planejar, monitorar, ajustar), papel (coach/tutor) e restrição (sem resposta direta, ajuda mínima) descritos."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competências-alvo claras (PC e regulação metacognitiva); mudanças de conteúdo/avaliação não declaradas (complementares)."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Não investiga dependência; desempenho sem LLM indeterminado; só a ausência de retenção é declarada."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Características prévias dos estudantes não são analisadas como moderadoras."
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "artigo": "66",
+  "arquivo": "66-UnrealMentor GPT A System for Teaching Programming Based on a Large Language Model.pdf",
+  "titulo": "UnrealMentor GPT: A System for Teaching Programming Based on a Large Language Model",
+  "leitura": {
+    "paginas": 16,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção 2.1 e Tabela 1",
+      "trecho": "this project chooses the API interface of \"GPT3.5 Turbo\" and \"GPT 4,\" the official service of Open Ai.",
+      "obs": "Llama, MiniGPT e Wenxin Yiyin aparecem só na comparação preliminar (Tabela 1)."
+    },
+    "Versão ou variante": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 4, Seção 2.1; p. 16, Conclusão; p. 12, Seção 3.3",
+      "trecho": "UnrealMentor mainly uses GPT3.5 Turbo for tuning, optimization, and structured knowledge base.",
+      "obs": "O texto escolhe GPT3.5 Turbo e GPT 4, diz que usa 'principalmente' GPT3.5 Turbo e na conclusão fala em 'GPT Turbo model'; não fica claro qual variante foi usada nos experimentos. O grupo de controle usa 'ChatGPT or Basic Programming Assistant' sem versão."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 2.7; p. 12-13, Seção 3.3",
+      "trecho": "it uses a hierarchical workflow to provide students with visual and step-by-step debugging guidance.",
+      "obs": "Apoio à depuração de código com feedback automático após submissão em juiz online, com RAG dinâmico."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12, Seção 3.3; p. 14, Seção 3.4",
+      "trecho": "The subjects were recruited from the Computer Science Department, 40 sophomore students (who had learned basic programming)",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 1, Abstract; p. 14, Seção 3.4",
+      "trecho": "Systems incorporating this framework are used in programming courses for university computer-related majors.",
+      "obs": "Contexto genérico (cursos de programação, alunos de CC e IA); a disciplina específica não é nomeada. Problemas vêm de competição de programação da universidade (p. 5)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Abstract; p. 13, Seção 3.3; Tabelas 3-8",
+      "trecho": "students spend less time debugging code in the course, the accuracy of solutions is improved, and the overall learning efficiency is significantly enhanced.",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Abstract; p. 15, Seções 3.5.1 e 3.5.2; p. 12, Seção 3.2",
+      "trecho": "They also emphasized the need for careful knowledge curation to avoid overwhelming or contradictory hints.",
+      "obs": "Também: amostra pequena e intervenção curta (Abstract), interface pouco intuitiva (3.5.1), necessidade de recursos de servidor, modelo sem reforço falha em problemas complexos (p. 12)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12-13, Seção 3.3; p. 14, Seção 3.4",
+      "trecho": "randomly divided into two groups of 20 each. Control Group (Single-LLM Group) ... Experimental Group (Multiagent Group)",
+      "obs": "Sim. Mas mede desempenho na tarefa com a ferramenta (tempo de depuração, acerto) e percepção autorrelatada de compreensão, não aprendizagem medida de forma independente."
+    },
+    "Método de avaliação": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 12-13, Seção 3.3; p. 14, Seção 3.4; p. 15, Seção 3.5",
+      "trecho": "We administered a 10-item questionnaire to 24 student participants immediately after they completed their assigned debugging tasks.",
+      "obs": "Dois experimentos com controle (40 alunos, 4 problemas de 30 min; 60 alunos, 4 semanas), questionários Likert e entrevistas com 3 especialistas. O número de 24 respondentes do questionário não bate com os 40/60 participantes e não se explica de qual grupo vêm; testes estatísticos não são nomeados."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13, Seção 3.3; p. 14-15, Tabelas 3-8",
+      "trecho": "The correctness rate of the experimental group was 85% compared to the control group's 65%, p < 0.05",
+      "obs": ""
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 2.7; p. 13, Seção 3.3",
+      "trecho": "Students modify the code according to the feedback and resubmit it until the test passes or timeout exits.",
+      "obs": "Depuração (localizar e corrigir erros de sintaxe, lógica e desempenho)."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9, Seção 2.7; p. 15, Seção 3.5.2",
+      "trecho": "Experts noted that the multiagent feedback system \"resembles a teaching assistant team,\"",
+      "obs": "Assistente/tutor de depuração com agentes de verificação de sintaxe, análise de algoritmo e otimização."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 13, Seção 3.3; p. 12, Figura 10",
+      "trecho": "the control group can only ask questions to a single LLM if it encounters debugging difficulties; the experimental group automatically triggers multi-role intelligence after submitting an error",
+      "obs": "Descreve como o uso é acionado, mas não diz se a LLM pode entregar código corrigido; a Figura 10 mostra a LLM indicando a linha exata a corrigir. Não há regra explícita de restrição."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 15, Seção 3.5.2; p. 1, Abstract",
+      "trecho": "especially for reinforcing iterative problem-solving habits and systematic debugging strategies.",
+      "obs": "Depuração e compreensão de conceitos de programação."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Introdução, Métodos, Resultados e Conclusão menção a alterações no que é ensinado por causa da LLM; nada encontrado."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "A Seção 2.3 descreve o juiz online (avaliação automática de código), mas não há mudança declarada no método de avaliar estudantes por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'dependence', 'reliance' e discussão de perda de habilidade em todo o texto e nas tabelas; o tema não aparece."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Nos dois experimentos ambos os grupos usam LLM (controle usa LLM única ou RAG estático); não há prova sem ferramenta nem menção explícita a essa ausência."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Abstract",
+      "trecho": "including the small sample size and short intervention time ... conducting longitudinal experiments to verify the effectiveness",
+      "obs": "Valor negativo: não houve medição tardia; o próprio artigo aponta intervenção curta e deixa experimentos longitudinais para trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei análises por proficiência, experiência, gênero ou outros fatores; só há descrição da amostra ('sophomore students who had learned basic programming'), sem análise. A Tabela 4 diferencia por tipo de erro, não por característica do aluno."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Nenhuma análise de efeito por característica do estudante em Resultados ou Tabelas 3-8."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "A LLM (GPT da OpenAI) é identificada; a variante usada nos experimentos é ambígua (GPT3.5 Turbo e/ou GPT 4), mas é item complementar."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (apoio à depuração) e nível (graduação, alunos do 2º ano de CC) estão claros; a disciplina específica não é nomeada."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios e limitações (curadoria da base, recursos de servidor, interface, falhas em problemas complexos) são reportados."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Há avaliação com grupo de controle e resultados numéricos, mas o método tem inconsistência no número de respondentes do questionário (24 vs. 40/60) e mede desempenho com a ferramenta, não aprendizagem independente."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Atividade (depuração) e papel (tutor/assistente multiagente) são claros; o grau de restrição do uso não é explicitado."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "A competência-alvo (depuração, estratégias sistemáticas de resolução) é clara; mudanças de conteúdo e avaliação não são mencionadas."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Não investiga dependência nem mede desempenho sem LLM; só a retenção é inferível (não medida)."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Nenhum fator prévio do estudante é analisado como moderador."}
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "artigo": "38",
+  "arquivo": "38-Generative AI in Introductory Programming Instruction Examining the Assistance Dilemma with LLM-Based Code Generators.pdf",
+  "titulo": "Generative AI in Introductory Programming Instruction: Examining the Assistance Dilemma with LLM-Based Code Generators",
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 187-188, Seção 3 (Methodology); citações dos alunos nas Seções 4.2-4.3",
+      "trecho": "Course policies allowed the use of AI code generators, such as GPT-3.5, to complete assignments",
+      "obs": "Uso livre de 'AI code generators'; GPT-3.5/ChatGPT é o único nomeado e aparece nas falas dos alunos ('ChatGPT also helped me fix this line'). O artigo não exclui outras ferramentas."
+    },
+    "Versão ou variante": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 186, Seção 1; p. 187-188, Seção 3",
+      "trecho": "Large Language Models, such as GPT-3.5 Turbo [9]",
+      "obs": "GPT-3.5 Turbo aparece como exemplo na introdução e GPT-3.5 como exemplo na política do curso; não há confirmação de qual versão os alunos de fato usaram (falas citam só 'ChatGPT')."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 187, Seção 2.2 e Seção 3",
+      "trecho": "we implemented early instruction on problem decomposition with assistance from AI code generators ... worked examples of prompts to generate code associated to subgoals",
+      "obs": "Apoio à resolução de trabalhos (assignments) fora da sala, com instrução em decomposição/refinamento passo a passo."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 187-188, Seção 3",
+      "trecho": "This first-year course focused on Java from a procedural perspective ... 20 (41%) were enrolled in a Computer Science bachelor's degree",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 187, Seção 3",
+      "trecho": "three assignments submitted as part of an introductory programming course. This first-year course focused on Java",
+      "obs": "Dalhousie University; 86 inscritos; biblioteca Java Processing."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 188, Seção 4.1; p. 189, Seção 4.2.4; p. 191, Seção 5",
+      "trecho": "Of those who relied on AI-generated code, 88% mentioned that it was helpful to perform aspects of the task",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 189, Seção 4.3",
+      "trecho": "Among learners who relied on generative AI, 12% of learners mentioned difficulties in performing their tasks",
+      "obs": "Também: código não entendido, prompts pouco contextualizados, soluções que não atendiam à rubrica."
+    },
+    "Avaliação de impacto": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 187, Seção 1 (questões); p. 190, Seção 4.4; p. 191, Seção 5",
+      "trecho": "A limitation of our research design is the absence of subsequent retention and transfer tasks to assess knowledge acquisition.",
+      "obs": "Compara desempenho em trabalhos entre quem dependeu ou não da IA (grupos autosselecionados, observacional), e trata os trabalhos como 'transfer test', mas admite não avaliar aquisição de conhecimento. Não fica claro se conta como avaliação de impacto na aprendizagem."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 188, Seção 3 e Tabela 1; p. 189-190, Seção 4.4",
+      "trecho": "we conducted a Wilcoxon rank-sum test to compare learners that relied or not on AI generated code",
+      "obs": "Questionários de reflexão codificados (Kappa), notas de avaliações somativas, Wilcoxon e regressão."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 190, Seção 4.4, Figuras 1-4",
+      "trecho": "neither reliance on AI generated code (β = 3.62, p = 0.52) nor individual differences in reading proficiency ... significantly predicted score on assignments",
+      "obs": ""
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 188-189, Seção 4.2.1",
+      "trecho": "Generating ... (51%) ... Revising ... (44%) ... Designing ... (19%) ... Explaining ... (15%) ... Reviewing ... (9%) ... Tracing ... (1%)",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 186, Abstract; p. 189, Seção 4.2; p. 191, Seção 5",
+      "trecho": "AI tools were primarily used to translate subgoals into code, fix errors, and explain algorithmic concepts.",
+      "obs": "Principalmente gerador de código; também corretor de erros e explicador."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 187-188, Seção 3",
+      "trecho": "Course policies allowed the use of AI code generators, such as GPT-3.5, to complete assignments, but not for the summative assessments",
+      "obs": "Uso livre nos trabalhos, com instrução prévia de prompting e exigência de citar fontes; proibido nas avaliações somativas."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 186, Abstract; p. 187, Seção 2.2",
+      "trecho": "Problem decomposition is an important skill in programming, allowing learners to break down complex tasks into manageable subgoals.",
+      "obs": "Decomposição de problemas / refinamento passo a passo; também leitura e escrita de código."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 187, Seção 2.2",
+      "trecho": "worked examples of prompts to generate code associated to subgoals ... appended to each lecture slide materials",
+      "obs": "Inclusão de exemplos de prompts e demonstrações de prompting nas aulas."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 187-188, Seção 3; p. 191, Seção 5",
+      "trecho": "Learners first completed summative assessments focusing on reading and writing skills without the use of generative AI",
+      "obs": "Há política de IA (permitida nos trabalhos, proibida nas somativas) e questionário de reflexão no ReadMe, mas o artigo não declara explicitamente que a avaliação foi alterada por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 186, Abstract; p. 188, Seção 4.1; p. 189-190, Seção 4.4",
+      "trecho": "learners frequently relied on AI-generated code when working on assignments outside the classroom, but that the frequency of reliance varied",
+      "obs": "Reliance é variável central (codificada em Tabela 1) e relacionada a proficiência e notas."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 187-188, Seção 3; p. 189-190, Seção 4.4, Figuras 1 e 3",
+      "trecho": "summative assessments of both code reading and writing proficiency ... Course policies allowed ... AI code generators ... but not for the summative",
+      "obs": ""
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 191, Seção 5",
+      "trecho": "A limitation of our research design is the absence of subsequent retention and transfer tasks to assess knowledge acquisition.",
+      "obs": "Valor negativo: não houve medida de retenção."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 188, Seções 3 e 4.1; p. 189-190, Seção 4.4",
+      "trecho": "The reliance on AI-generated code was not correlated with the learners' year in their degree, nor whether they were enrolled in a CS degree",
+      "obs": "Proficiência prévia em leitura e escrita de código, ano no curso, programa (CS ou não). Gênero e idade só descritos."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 189-190, Seção 4.4, Figuras 2 e 4",
+      "trecho": "learners who rely on AI generated code are more likely to be less proficient in program comprehension",
+      "obs": "Também reporta ausência de interação proficiência × reliance sobre as notas dos trabalhos."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "GPT-3.5/ChatGPT é nomeado e confirmado pelas falas dos alunos; a versão efetivamente usada é ambígua, mas é item complementar."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (apoio a trabalhos com decomposição em subobjetivos), nível (graduação, 1º ano) e disciplina (introdução à programação em Java) estão claros."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios (88% acharam útil) e limitações (Seção 4.3) são reportados explicitamente."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Método e resultados estão claros, mas não fica claro se a comparação observacional de notas de trabalhos é avaliação de impacto na aprendizagem; os autores admitem não avaliar aquisição de conhecimento."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades mediadas com frequências, papel de gerador de código e grau de restrição (livre nos trabalhos, proibido nas somativas) estão descritos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo (decomposição de problemas) e mudança de conteúdo estão claras; mudança de avaliação é ambígua, mas complementar."},
+    "QP7": {"veredito": "RESPONDIVEL", "justificativa": "Dependência é variável central, desempenho sem LLM é medido nas avaliações somativas e a ausência de retenção é declarada."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "Proficiência prévia, ano e programa são analisados, com efeito diferencial reportado sobre a dependência e as notas."}
+  }
+}

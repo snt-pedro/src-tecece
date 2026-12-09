@@ -1,0 +1,147 @@
+{
+  "artigo": "35",
+  "arquivo": "35-Examining the Usage of Generative AI Models in Student Learning Activities for Software Programming.pdf",
+  "titulo": "Examining the Usage of Generative AI Models in Student Learning Activities for Software Programming",
+  "leitura": {
+    "paginas": 11,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III.A, Coding Task",
+      "trecho": "Participants in the ChatGPT condition were instructed to use only GPT-3.5-turbo as their external resource during the task.",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III.A, Coding Task",
+      "trecho": "were instructed to use only GPT-3.5-turbo as their external resource during the task.",
+      "obs": ""
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III",
+      "trecho": "We sought to simulate a self-directed learning scenario in programming education, where a student learns a concept and then applies it to solve a relevant programming task",
+      "obs": "Vídeo de 10 min sobre Dynamic Sliding Window seguido de problema estilo LeetCode em 30 min."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III",
+      "trecho": "We recruited undergraduate students from a Canadian university via emails and posters in an introductory and an intermediate-level programming courses.",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III e III.A",
+      "trecho": "The experiment was conducted in a controlled setting ... This concept is not covered in the university's standard curriculum.",
+      "obs": "Experimento controlado fora de disciplina; participantes recrutados de cursos introdutório e intermediário de programação; programas de Engenharia Elétrica/Computação/Software e Ciência da Computação (p. 79)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 83 (pdf p. 8), Finding 2; p. 80, Seção IV.B",
+      "trecho": "While ChatGPT significantly improved task performance for beginners by helping them overcome implementation challenges",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 82 (pdf p. 7), Finding 1; p. 80, Seção IV.B (Q3)",
+      "trecho": "it does not lead to statistically significant improvements in knowledge gains ... Complete Solution Generation may lead to overreliance on the tool",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III",
+      "trecho": "we conducted a 2 × 2 between-subjects experiment with 24 participants: (beginner vs. intermediate programming experience) × (with vs. without ChatGPT).",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 79 (pdf p. 4), Seção III.B (RQ2, RQ3)",
+      "trecho": "We used Randoop [34] to randomly generate 500 test cases ... We used a close coding scheme to categorize knowledge gains into three levels",
+      "obs": "'Knowledge gains' medidos só no pós-estudo (duas perguntas reflexivas codificadas, kappa 0,81/0,84), sem pré-teste; o termo 'gain' não corresponde a ganho pré/pós."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 81 (pdf p. 6), Tabela I, Fig. 3, Fig. 4 (p. 82), Seção IV.C–D",
+      "trecho": "Beginner participants with ChatGPT achieved the highest average score (410.7) ... Their counterparts without ChatGPT scored significantly lower (p = 0.015), averaging just 80.7.",
+      "obs": "Compreensão reportada de forma descritiva (contagens por nível); n = 6 por grupo."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 83 (pdf p. 8), Tabela II; p. 82, Seção IV.E",
+      "trecho": "students primarily focused on code generation and rarely explored GenAI's broader functionalities, such as debugging or test generation",
+      "obs": "Tabela II: geração de solução completa, geração incremental, melhoria, explicação de código, uso de API, explicação de conceito, depuração, geração de testes."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 83 (pdf p. 8), Tabela II; p. 84, Seção VI",
+      "trecho": "Complete Solution Generation — Directly copying the entire task prompt into ChatGPT to generate a complete solution",
+      "obs": "Papéis inferidos dos padrões de interação (gerador de código, explicador, depurador); o artigo recomenda usar 'as a Learning Partner, Not Just a Tool'."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 78 (pdf p. 3), Seção III.A, Coding Task",
+      "trecho": "Participants in the ChatGPT condition were instructed to use only GPT-3.5-turbo as their external resource during the task.",
+      "obs": "Só se restringe a ferramenta (nenhum outro recurso); não se declara explicitamente se houve orientação/limites de uso. Os padrões (cópia do enunciado inteiro) sugerem uso livre, mas isso é inferência."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78–79 (pdf p. 3–4), Seções III.A e III.B (RQ3)",
+      "trecho": "rather to investigate how well they could learn and apply a new programming concept.",
+      "obs": "Compreensão conceitual e da solução (Solution/Concept Understanding)."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Introdução, Seções V–VII (recomendações a educadores) por mudança no que se ensina; só há recomendações genéricas ('help students use GenAI as a structured learning aid'), sem mudança de conteúdo declarada. Estudo de laboratório, fora de disciplina."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'assess', 'exam', 'evaluation' na Introdução e Seções V–VII; o artigo cita a preocupação de como avaliar ganhos de conhecimento (p. 76), mas não declara mudança no método de avaliar estudantes."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 83–84 (pdf p. 8–9), Seção V.C e Finding 4; p. 82, Finding 1",
+      "trecho": "Both over-reliance and minimal use proved ineffective. These patterns were consistent across beginner and intermediate participants.",
+      "obs": "Overreliance examinado como análise explícita dos padrões de uso e da compreensão."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III; Tabela I (p. 81)",
+      "trecho": "Participants in the non-ChatGPT condition were allowed to use conventional online resources ... but not AI-based assistants.",
+      "obs": "Há grupos de controle sem LLM (Beginner/Intermediate w/o ChatGPT). Não há prova sem ferramenta para os grupos com ChatGPT; não fica claro se as perguntas pós-estudo foram respondidas com ou sem acesso ao ChatGPT."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III.A, Study Procedure",
+      "trecho": "Upon completing the coding task, participants filled out a post-study survey assessing: Their understanding of the concept.",
+      "obs": "Valor negativo: sessão única com survey imediatamente após a tarefa; nenhuma medição tardia/follow-up descrita."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 78 (pdf p. 3), Seção III",
+      "trecho": "Participants were classified as intermediate if they met either of the following criteria: (1) enrolled in a third or fourth-year ... or (2) reported 3+ years of coding experience.",
+      "obs": "Nível de proficiência (iniciante × intermediário); também discute o momento da exposição à GenAI em relação ao aprendizado de programação (Finding 3)."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 83 (pdf p. 8), Seção V.B, Findings 2 e 3",
+      "trecho": "While ChatGPT significantly improved task performance for beginners ... Conversely, intermediates without ChatGPT exhibited stronger conceptual and solution understanding",
+      "obs": "n = 6 por célula; diferenças de compreensão apenas descritivas."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "ChatGPT com versão explícita (GPT-3.5-turbo)."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (aprender conceito e resolver problema) e nível (graduação) claros; contexto é experimento controlado fora de disciplina."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios (desempenho na tarefa para iniciantes) e limitações (sem ganho de compreensão, overreliance) explícitos."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Experimento 2×2 com testes automáticos e codificação de compreensão, com resultados por grupo; ressalva: sem pré-teste."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Atividades e papéis bem descritos (Tabela II), mas o grau de restrição só indica a ferramenta permitida, sem dizer se o uso foi livre ou orientado."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo (compreensão conceitual/da solução) clara; mudanças de conteúdo e avaliação não são tratadas (complementares)."},
+    "QP7": {"veredito": "RESPONDIVEL", "justificativa": "Overreliance analisado explicitamente e grupos sem ChatGPT medidos; sem retenção (sessão única)."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "Proficiência prévia é fator do desenho e efeitos diferenciais são reportados (Findings 2 e 3)."}
+  }
+}

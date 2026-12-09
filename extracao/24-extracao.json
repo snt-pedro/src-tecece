@@ -1,0 +1,195 @@
+{
+  "artigo": "24",
+  "arquivo": "24-DevCoach Supporting Students Learning the Software Development Life Cycle with a Generative AI powered Multi-Agent System.pdf",
+  "campos": {
+    "Título": {
+      "valor": "DevCoach: Supporting Students Learning the Software Development Life Cycle with a Generative AI Powered Multi-Agent System",
+      "estado": "OK",
+      "evidencia": "p. 987 (p. 1), cabeçalho do artigo",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Wang, T.; Trimble, M.; Brown, C.",
+      "estado": "OK",
+      "evidencia": "p. 987: \"Tianjia Wang, Matthew Trimble, and Chris Brown. 2025.\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 987, ACM Reference Format: \"Tianjia Wang, Matthew Trimble, and Chris Brown. 2025. DevCoach...\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion '25), Trondheim, Noruega",
+      "estado": "OK",
+      "evidencia": "p. 987: \"In 33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion '25), June 23–28, 2025, Trondheim, Norway\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "estudo de desenvolvimento de ferramenta com avaliação",
+      "estado": "OK",
+      "evidencia": "p. 990, Seção 4: \"we conducted a between-subject user study with 20 students in-person sessions to compare the baseline and DevCoach\"; \"The participants were randomly divided into two groups of 10\"",
+      "obs": "Os autores apresentam o sistema DevCoach e o avaliam em um 'user study'. O desenho, porém, é entre sujeitos, com atribuição aleatória a grupo baseline (sem DevCoach) e tratamento (DevCoach), o que também se encaixaria em 'experimento'; usa ainda dados qualitativos (survey e entrevistas), aproximando-se de métodos mistos. Escolhido o rótulo de desenvolvimento de ferramenta com avaliação por ser o foco declarado do trabalho.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "estudo de desenvolvimento de ferramenta com avaliação"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "GPT-4o (via API da OpenAI, no DevCoach); ChatGPT (permitido como recurso na condição baseline)",
+      "estado": "OK",
+      "evidencia": "p. 989, Seção 3: \"the generative AI agents built with the AutoGen [57] framework, powered by the gpt-4o model provided by the OpenAI API\"; p. 991, Seção 4.2: \"Participants could access any online resources ... including AI assistants such as ChatGPT\"",
+      "obs": "No baseline, o uso de ChatGPT era permitido mas não obrigatório; ao menos P5 relata tê-lo usado (p. 992). O DevCoach usa AutoGen (framework multiagente) e Mem0 (camada de memória), que não são LLMs."
+    },
+    "Versão ou variante": {
+      "valor": "gpt-4o (DevCoach); ChatGPT (baseline): NÃO INFORMADO",
+      "estado": "OK",
+      "evidencia": "p. 989, Seção 3: \"powered by the gpt-4o model provided by the OpenAI API\"",
+      "obs": "A versão do ChatGPT usada pelos participantes da condição baseline não é informada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "gpt-4o (DevCoach); ChatGPT sem versão informada (baseline)"
+      }
+    },
+    "Tarefa pedagógica": {
+      "valor": "simulação de papéis de uma equipe de desenvolvimento (multiagente) para apoiar a aprendizagem do SDLC; tutoria/orientação com dicas sem entregar a resposta; feedback em tempo real e contextualizado sobre os entregáveis; resposta a dúvidas; análise multimodal de diagramas de classe UML",
+      "estado": "OK",
+      "evidencia": "p. 987, Introdução: \"Students can seek guidance, practice skills, ask questions, and receive real-time feedback\"; p. 989, Seção 3.2: \"The prompts were designed to allow the agents to provide guidance ... rather than offering direct answers\"; p. 990: \"The software architect agent involved in the design phase are provided multi-modal capability to analyze the UML class diagram\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 996, Seção 7: \"we evaluate DevCoach on a limited sample (n = 20) of university-level CS students from our institution\"; p. 988: \"we conduct a user study with university students\"",
+      "obs": "Termo original: \"university students\" / \"university-level CS students\" (mapeamento university → graduação). O artigo não diz explicitamente 'undergraduate'."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Engenharia de software / ciclo de vida de desenvolvimento de software (SDLC, abordagem ágil com fases Requisitos, Design, Desenvolvimento, Teste e Revisão); projeto de backend de site de avaliação de filmes em Python; estudo de usuário presencial fora de disciplina; N=20 (10 baseline, 10 DevCoach); sessão única de 60–90 min (10 min por fase e 5 min para revisão)",
+      "estado": "OK",
+      "evidencia": "p. 990, Seção 4: \"a between-subject user study with 20 students\"; p. 991, Seção 4.2: \"Study sessions lasted 60–90 minutes\"; \"given 10 minutes for each SDLC phase—requirement, design, develop, and test—and 5 minutes for the review phase\"; p. 990, Seção 4.1: \"developing a movie review website backend\"",
+      "obs": "Participantes recrutados via redes sociais e listas de e-mail; alunos com habilidade em Python, mas novatos em SDLC (p. 992, Seção 4.3)."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] maior ganho de aprendizagem com DevCoach (melhoria média de 2,2 vs 0,2 no baseline; Mann-Whitney U = 22.0, p = 0.034); [medido] maiores taxas de conclusão de tarefas em todas as fases do SDLC (ex.: Req1 100% vs 80%; Des1 80% vs 60%; Dev1 70% vs 40%; Dev2 80% vs 30%; Tes1 30% vs 10%; Tes2 50% vs 20%); [percebido] feedback útil, imediato e contextualizado; [percebido] ambiente de aprendizagem ativo, interativo e estruturado; [percebido] expertise diversa dos papéis e conversas multi-rodada que validam informação e geram confiança; [percebido] maior presença social (4.0 vs 2.8), cognitiva (4.6 vs 4.3) e de ensino (4.4 vs 4.1); [percebido] menos pressão/medo de julgamento ao fazer perguntas; [percebido] usabilidade e qualidade do conteúdo ligeiramente maiores (4.3 vs 4.0; 4.5 vs 4.3)",
+      "estado": "OK",
+      "evidencia": "p. 992, Seção 5.1: \"the Mann-Whitney U test results indicate a significant difference ... (U = 22.0, p = 0.034)\"; p. 993, Tabela 1; p. 994, Tabela 2; p. 995, Seção 5.3.2: \"the treatment group scored 4.0\"; p. 996: \"Students have less pressure when asking questions\"",
+      "obs": "A percepção de eficácia ('how effectively the learning approach helped') foi ligeiramente menor no DevCoach (4.4 vs 4.6), ver Limitações."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] respostas às vezes longas, demoradas de ler e difíceis de compreender; [LLM] possibilidade de informação incorreta/enganosa e limitações na geração de diagramas UML; [estudantes] confiança elevada nos agentes pode levar a excesso de confiança (overtrust/overreliance), aceitando feedback sem crítica quando falta conhecimento para verificar; [estudantes] novatos podem não conseguir verificar a informação fornecida; [estudantes] dependência dos agentes pode reduzir oportunidades de praticar soft skills do trabalho em equipe humana; [estudo] amostra pequena (n = 20) de uma única instituição, pouco generalizável; [estudo] apenas um projeto (site de avaliação de filmes); [estudo] pré e pós-quiz podem não medir bem o conhecimento e podem ter diferido em dificuldade; [estudo] sessão curta pode ter limitado o engajamento; [estudo] entregáveis avaliados só por conclusão, sem avaliar qualidade em profundidade",
+      "estado": "OK",
+      "evidencia": "p. 993: \"Some responses are lengthy, making them time-consuming to read and difficult to comprehend\"; p. 996, Seção 6: \"it also risks overtrust and overreliance, as some students are inclined to accept feedback uncritically\"; p. 996, Seção 7: \"we evaluate DevCoach on a limited sample (n = 20)\"; \"cannot sufficiently determine participants' knowledge of the content and could have differed slightly in difficulty level\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim",
+      "estado": "OK",
+      "evidencia": "p. 992, Seção 4.4.1: \"the quiz data was analyzed by calculating the average score improvements between pre-quiz and post-quiz results and conducting a Mann-Whitney U test\"",
+      "obs": "Também avaliou conclusão de tarefas por rubrica e percepções (usabilidade, eficácia, CoI) via Likert e entrevistas."
+    },
+    "Método de avaliação": {
+      "valor": "pré e pós-quiz (11 questões cada, ordem contrabalanceada) com grupo baseline × grupo DevCoach (entre sujeitos, atribuição aleatória) e teste de Mann-Whitney U; análise dos entregáveis por fase com rubrica (Req1, Req2, Des1, Des2, Dev1, Dev2, Tes1, Tes2) corrigida manualmente pelo primeiro autor; survey Likert de 5 pontos e entrevistas semiestruturadas (análise qualitativa)",
+      "estado": "OK",
+      "evidencia": "p. 990, Seção 4: \"we administered two quizzes of similar difficulty level each with 11 questions ... using a counterbalanced schedule\"; p. 992, Seção 4.4.2: \"A tailored rubric was designed to align with the specific tasks proposed for each SDLC phase\"",
+      "obs": "A fase de revisão foi excluída da avaliação de ganho e conclusão de tarefas."
+    },
+    "Resultados reportados": {
+      "valor": "positivo — Quiz: baseline pré 8.2, pós 8.4 (melhoria média 0.2); DevCoach pré 7.8, pós 10 (melhoria média 2.2); Mann-Whitney U = 22.0, p = 0.034 (N = 20, 10 por grupo). Conclusão de tarefas (baseline vs DevCoach): Req1 80% vs 100%; Req2 30% vs 50%; Des1 60% vs 80%; Des2 20% vs 30%; Dev1 40% vs 70%; Dev2 30% vs 80%; Tes1 10% vs 30%; Tes2 20% vs 50%. Likert (baseline vs DevCoach): usabilidade 4.0 vs 4.3; qualidade do conteúdo/feedback 4.3 vs 4.5; eficácia percebida 4.6 vs 4.4; experiência geral 4.2 vs 4.5; presença cognitiva 4.3 vs 4.6; social 2.8 vs 4.0; de ensino 4.1 vs 4.4",
+      "estado": "OK",
+      "evidencia": "p. 993, Tabela 1: \"Average 8.2 8.4 0.2 ... Average 7.8 10 2.2\"; p. 994, Tabela 2: \"Completion Rate 80.0% 30.0% 60.0% 20.0% 40.0% 30.0% 10.0% 20.0%\" / \"100.0% 50.0% 80.0% 30.0% 70.0% 80.0% 30.0% 50.0%\"; p. 992: \"(U = 22.0, p = 0.034)\"",
+      "obs": "Não há teste estatístico para as taxas de conclusão nem para as escalas Likert; só médias/percentuais."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "compreensão do problema; planejamento/decomposição; escrita de código; teste; depuração; reflexão/metacognição",
+      "estado": "OK",
+      "evidencia": "p. 987, Introdução: \"allow students to gather project requirements, draw design diagrams, write codes, and implement test cases with support from generative AI agents\"; p. 993 (t8): \"I actually made an error. I forgot to rename one of the variables. It[The generative AI agent] got that and it explained why\"; p. 991: \"in the review phase, students were asked to reflect on their work and plan for the next sprint\"",
+      "obs": "Compreensão do problema = levantamento de requisitos; planejamento/decomposição = design com diagrama de classes UML; reflexão = fase de revisão (planejamento do próximo sprint), que não entrou na avaliação. Depuração aparece em relato de participante, não como fase própria."
+    },
+    "Papel da LLM": {
+      "valor": "membros virtuais de equipe de desenvolvimento (Team Lead, Product Manager, Stakeholder, Software Architect, Senior Developer, Quality Assurance), atuando como colegas/tutores que orientam com dicas e dão feedback (avaliador/feedback); um agente principal coordena quem fala",
+      "estado": "OK",
+      "evidencia": "p. 989, Seção 3.1: \"we leveraged six typical roles in SE teams ... Team Lead, Product Manager, Stakeholder, Software Architect, Senior Developer, and Quality Assurance\"; Listing 1: \"Your goal is to guide the novice student in finalizing the UML class diagram\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 989, Listing 2: \"Do not simply provide the final deliverables outright. Instead, discuss with the team and guide the novice student to come up with the final deliverables. When the novice student struggles, give hints\"",
+      "obs": "Ferramenta própria com prompts de sistema por papel e por fase, configurados para dar dicas e não entregar os entregáveis. O aluno escreve os requisitos, desenha o diagrama UML, implementa a classe em Python, escreve os testes unitários e o relatório de revisão; os agentes orientam, respondem dúvidas e dão feedback. No baseline o uso de recursos online e ChatGPT era livre."
+    },
+    "Competência-alvo": {
+      "valor": "compreensão de conceitos do SDLC e execução de tarefas das fases (levantamento de requisitos funcionais e não funcionais, modelagem com diagrama de classes UML, implementação de código a partir do design, escrita de testes unitários); colaboração/trabalho em equipe em engenharia de software",
+      "estado": "OK",
+      "evidencia": "p. 988, RQ1: \"How effective is DevCoach in supporting students learning SDLC concepts?\"; RQ2: \"What impact does DevCoach have on the completion of deliverables across SDLC phases?\"",
+      "obs": "Colaboração é perseguida pelo desenho (equipe simulada) e avaliada via presença social (CoI), não como habilidade medida diretamente."
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores não declaram mudança no que se ensina por causa da LLM; trabalhos futuros mencionam aplicar o DevCoach a outros tópicos (DevOps, padrões de projeto, CI/CD), o que não é mudança de conteúdo."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há declaração sobre alterar a avaliação dos estudantes por causa da LLM. A sugestão de avaliar a qualidade dos entregáveis por rubrica (p. 996) refere-se ao método do próprio estudo."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 996, Seção 6: \"over-reliance on generative AI agents may reduce opportunities for students to practice critical soft skills\"; \"it also risks overtrust and overreliance\"",
+      "obs": "A dependência excessiva só aparece como risco na Discussão. O estudo coletou percepções sobre confiança na informação dos agentes (7/10 cientes de possível desinformação, todos expressaram confiança; p. 993), mas não mediu nem analisou dependência ou perda de habilidade.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O artigo não afirma explicitamente que o pós-quiz foi feito sem acesso ao DevCoach/ChatGPT; a leitura de que foi feito após a sessão e sem a ferramenta é a mais provável, mas não confirmada. O grupo baseline podia usar ChatGPT durante a sessão, então não há grupo controle totalmente sem LLM.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — pós-quiz de 10 minutos aplicado após a sessão de aprendizagem (DevCoach: média 7.8 → 10; baseline: 8.2 → 8.4)"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 996, Seção 7: \"Future work can explore longitudinal studies to understand the long term effects of DevCoach on learning\"",
+      "obs": "Apenas pós-quiz imediato, na mesma sessão."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 992, Seção 4.3: \"a gender distribution of 60% male and 40% female, with an average of 2.125 years of Python experience\"",
+      "obs": "Gênero e experiência em Python só descrevem a amostra; não foram usados para comparar ou segmentar resultados."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator prévio do estudante foi analisado."
+    }
+  },
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Figura 2 (p. 991): captura da interface com texto muito pequeno; conteúdo detalhado das telas ilegível, mas a legenda descreve os painéis e não traz dados para extração"
+    ]
+  }
+}

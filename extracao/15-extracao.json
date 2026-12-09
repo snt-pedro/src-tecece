@@ -1,0 +1,174 @@
+{
+  "artigo": "15",
+  "arquivo": "15-ChatGPT-enhanced-self-regulated-learning-in-programming-education-impacts-on-motivation-self.pdf",
+  "campos": {
+    "Título": {
+      "valor": "ChatGPT-enhanced self-regulated learning in programming education: impacts on motivation, self-efficacy, and learning outcomes",
+      "estado": "OK",
+      "evidencia": "p. 3041 (PDF p. 2), cabeçalho",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Wang, Z.; Zou, D.; Zhang, R.; Lee, L.-K.; Xie, H.; Wang, F. L.",
+      "estado": "OK",
+      "evidencia": "p. 3041 (PDF p. 2): \"Zilin Wang, Di Zou, Ruofei Zhang, Lap-Kei Lee, Haoran Xie and Fu Lee Wang\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "PDF p. 1: \"(2026) ... Interactive Learning Environments, 34:5, 3041-3066\"",
+      "obs": "Publicado online em 06 out. 2025; volume/fascículo de 2026 (vol. 34, n. 5). Aceito em 4 set. 2025."
+    },
+    "Veículo": {
+      "valor": "Interactive Learning Environments",
+      "estado": "OK",
+      "evidencia": "PDF p. 1: \"Interactive Learning Environments, 34:5, 3041-3066, DOI: 10.1080/10494820.2025.2559919\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "experimento",
+      "estado": "OK",
+      "evidencia": "p. 3049, Seção 4.1: \"The students were randomly assigned to three groups: Control Group (CG) (N = 27), Experimental Group 1 (EG1) (N = 30), and Experimental Group 2 (EG2) (N = 26)\"",
+      "obs": "Desenho pré/pós-teste com três grupos (controle sem ChatGPT; ChatGPT; ChatGPT+SRL), atribuição aleatória por sequência de números aleatórios; análise por ANCOVA de dois fatores. Grupos eram turmas separadas."
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT",
+      "estado": "OK",
+      "evidencia": "p. 3051, Seção 4.4: \"students completed coding tasks with help from the ChatGPT-4 web portal\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "valor": "ChatGPT-4 (GPT-4, via portal web)",
+      "estado": "OK",
+      "evidencia": "p. 3051: \"ChatGPT-4 web portal\"; Fig. 7 e 8 (pp. 3052-3053): \"ChatGPT-4.0\"",
+      "obs": "O artigo usa 'ChatGPT-4' e 'ChatGPT-4.0'; não informa snapshot/data do modelo."
+    },
+    "Tarefa pedagógica": {
+      "valor": "apoio à depuração (identificação e correção de erros); tradução das instruções das tarefas; consulta/definição de sintaxe; suporte técnico durante exercícios de programação",
+      "estado": "OK",
+      "evidencia": "p. 3051: \"This tool assisted them in translating instructions, finding syntax, and debugging errors\"; p. 3053: \"translating the instructions, providing syntax definition, and examining and debugging students' code\"",
+      "obs": "A Fig. 1 (p. 3046) propõe funções mais amplas no modelo SRL (ajudar a definir tarefas, prompts reflexivos), mas no desenho executado (Fig. 7 e 8) o ChatGPT só traduz instruções, busca sintaxe e depura; as fases de planejamento e reflexão do EG2 são conduzidas pelo professor."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 3048, Seção 4.1: \"We recruited 90 sophomore students from a Java Programming Fundamentals course at a university in Hong Kong\"; p. 3046: \"face-to-face undergraduate programming classes\"",
+      "obs": "Termo original: 'sophomore students', 'undergraduate'."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Java Programming Fundamentals (tutoriais presenciais em laboratório, NetBeans); universidade em Hong Kong; N=83 concluintes (90 recrutados; CG=27, EG1=30, EG2=26); intervenção de 7 semanas (2 h/semana), estudo total de 10 semanas",
+      "estado": "OK",
+      "evidencia": "p. 3050, Seção 4.4: \"The experiment lasted for ten weeks\"; \"From weeks 2 to 9, students attended weekly 2-hour programming tutorials in computer labs\"; Fig. 3: \"2h per week; 7 weeks in total\"",
+      "obs": "Conteúdo: métodos, condicionais, laços, coleções, arrays e tratamento de exceções (p. 3049). Participantes com 1 a 2 anos de experiência prévia em programação."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] maior motivação nos grupos com ChatGPT (F(1,79)=4.30, p<.05, η²=.052); [medido] maior engajamento com ChatGPT (F(1,79)=10.44, p<.05, η²=.117); [medido] integração de SRL elevou autoeficácia (F(1,79)=14.21, p<.001, η²=.152) e motivação (F(1,79)=8.19, η²=.094); [percebido/observado pelos professores] alunos mais inclinados a fazer perguntas de acompanhamento e ambiente menos estressante; [percebido] maior autonomia na busca de informação, sobretudo no EG2",
+      "estado": "OK",
+      "evidencia": "Resumo (p. 3041): \"ChatGPT-supported groups reported higher motivation (p < .05, η2 = .052) and engagement (p < .01, η2 = .117)\"; p. 3058: \"students were more inclined to ask follow-up questions when they did not fully understand GAI's responses\"",
+      "obs": "Motivação, autoeficácia e engajamento foram medidos por questionário autorrelatado (Likert 5 pontos)."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] imprecisões ocasionais de sintaxe e lógica e sugestões de código incorretas/ineficientes, que confundiram iniciantes; [estudantes] frustração quando sugestões do ChatGPT levavam a erros persistentes; [estudantes] carga cognitiva extra ao conciliar codificação com estratégias SRL (EG2); [LLM] sem ganho significativo de conhecimento de programação; [estudo] desequilíbrio de gênero (66 homens, 17 mulheres); [estudo] amostra de uma única universidade em Hong Kong, sem randomização estratificada; [estudo] uso possível de SRL espontâneo no EG1 não controlado; [estudo] dependência de medidas autorrelatadas e de instrumentos pré/pós que podem não captar mudanças sutis; [estudo] curta duração / desenho não longitudinal",
+      "estado": "OK",
+      "evidencia": "p. 3058: \"Teachers observed that ChatGPT sometimes provided incorrect or inefficient code suggestions, which confused novice learners\"; p. 3062: \"an important limitation of the study is the gender imbalance\"; p. 3062: \"our reliance on self-report measures ... presents a potential drawback\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — conhecimento de programação Java medido por pré e pós-teste",
+      "estado": "OK",
+      "evidencia": "p. 3049, Seção 4.3.1: \"To measure students' Java programming knowledge, we applied pre- and post-test knowledge tests, each with a total score of 50\"",
+      "obs": ""
+    },
+    "Método de avaliação": {
+      "valor": "Pré e pós-teste de conhecimento em Java (50 pontos; questões abertas curtas, múltipla escolha e escrita de código; 70 min) com grupo controle × dois grupos experimentais; ANCOVA de dois fatores (codificação dummy ChatGPT/SRL) com pré-teste como covariável; testes pareados por grupo; pré/pós-questionário Likert (39 itens) para motivação, autoeficácia e engajamento",
+      "estado": "OK",
+      "evidencia": "p. 3053, Seção 4.5: \"we conducted a two-way ANCOVA ... using the pretest and pre-questionnaire scores as covariates\"; p. 3049: \"short answer questions, multiple-choice questions, and code-writing tasks\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "sem diferença no conhecimento de programação: ChatGPT F=.073, p=.788, η²=.001; SRL F=.618, p=.434, η²=.008; só o pré-teste foi preditor (p<.001, η²=.306). Médias pré/pós: CG 37.019→36.389; EG1 37.783→37.333; EG2 31.308→31.442; testes pareados não significativos (CG p=.261; EG1 p=.400; EG2 p=.456). Desfechos afetivos positivos: motivação (ChatGPT p=.041, η²=.052; SRL p=.005, η²=.094), autoeficácia (SRL p<.001, η²=.152; ChatGPT p=.072, n.s.), engajamento (ChatGPT p=.002, η²=.117; SRL p=.055, n.s.). Direção geral: misto (aprendizagem: sem diferença)",
+      "estado": "OK",
+      "evidencia": "Tabela 5 (p. 3057): \"Application of ChatGPT 1 3.360 .073 .788 .001\"; p. 3057: \"CG = .261, EG1 = .400, EG2 = .456\"; Tabelas 2-4 (pp. 3055-3056)",
+      "obs": "No texto de 5.4 o grupo EG1 aparece como 'B' (p. 3056). Há pequena inconsistência textual: Tabela 2 dá p=.005 para SRL na motivação, texto diz 'p < .05'."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "compreensão do problema; escrita de código; depuração",
+      "estado": "OK",
+      "evidencia": "p. 3051: \"This tool assisted them in translating instructions, finding syntax, and debugging errors\"",
+      "obs": "'Compreensão do problema' refere-se à tradução das instruções das tarefas; 'escrita de código' refere-se à consulta de sintaxe. Planejamento e reflexão (EG2) foram mediados pelo professor, não pela LLM."
+    },
+    "Papel da LLM": {
+      "valor": "assistente de suporte técnico (tradução de instruções, consulta de sintaxe e depuração)",
+      "estado": "OK",
+      "evidencia": "p. 3052: \"ensuring that students were using ChatGPT as a resource for solving coding issues, rather than for self-regulating their learning\"",
+      "obs": "Os autores, no enquadramento conceitual, descrevem o ChatGPT também como 'metacognitive scaffold' (p. 3047), mas o desenho executado o restringe a suporte técnico."
+    },
+    "Grau de restrição": {
+      "valor": "orientado",
+      "estado": "OK",
+      "evidencia": "p. 3051: \"the teacher kept monitoring students' engagement and ensured that students used ChatGPT primarily for technical support—such as syntax guidance and debugging\"",
+      "obs": "ChatGPT usado via portal web padrão, sem configuração. O professor orientava/monitorava o uso para suporte técnico; no EG2 o uso ocorria dentro de um ciclo SRL guiado pelo professor (plano de aprendizagem, tarefas, perguntas reflexivas). O aluno escrevia o código no NetBeans e resolvia as tarefas; o ChatGPT traduzia instruções, indicava sintaxe e ajudava a depurar. O artigo não diz se pedir soluções completas era proibido."
+    },
+    "Competência-alvo": {
+      "valor": "autorregulação da aprendizagem (definição de metas, planejamento, monitoramento, reflexão); motivação; autoeficácia; engajamento; conhecimento de programação Java",
+      "estado": "OK",
+      "evidencia": "p. 3048, H3: \"Combining ChatGPT with SRL instructions will yield greater improvements in learning performance, motivation, self-efficacy, and engagement\"",
+      "obs": "As medidas efetivas são o teste de conhecimento em Java e o questionário de motivação/autoeficácia/engajamento; o SRL é a intervenção, não uma medida de resultado (embora se diga que o engajamento SRL foi checado no pós-questionário, p. 3052)."
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "[recomendada] incluir módulos de letramento em IA (reconhecer vieses, verificar saídas, limitações da IA generativa) e orientações éticas; estruturar as aulas no ciclo SRL de Zimmerman com uso guiado do ChatGPT",
+      "estado": "OK",
+      "evidencia": "p. 3061: \"Educational programs should include modules on AI literacy, teaching students to recognize biases, verify outputs, and understand the limitations of generative AI\"",
+      "obs": "Recomendações para o futuro (Seções 6.4-6.5), não mudanças efetivadas no conteúdo de Java do estudo."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há mudança declarada no modo de avaliar os estudantes. Em 6.4 (p. 3060) recomenda-se pedir que alunos expliquem o raciocínio do código gerado com ChatGPT e recolher transcrições, mas como monitoramento/feedback, não como avaliação."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 3060: \"teachers should monitor ChatGPT use to reduce overreliance and correct misconceptions\"",
+      "obs": "Dependência/overreliance só é citada na revisão de literatura (pp. 3041, 3044) e nas recomendações (pp. 3060-3061); não foi medida nem analisada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — o grupo controle (sem ChatGPT) fez o mesmo pré/pós-teste de conhecimento em Java; sem diferença significativa entre grupos (ChatGPT p=.788)",
+      "estado": "OK",
+      "evidencia": "Fig. 3 (p. 3050): \"CG Traditional teaching and learning\"; Tabela 5 (p. 3057): \"Application of ChatGPT ... .788\"",
+      "obs": "O artigo não informa se o ChatGPT estava disponível para EG1/EG2 durante o pós-teste da semana 10; a medida sem LLM vem do grupo controle."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 3048: \"The study's timeframe, which was constrained by the academic semester, made a longitudinal design impractical\"",
+      "obs": "Apenas pós-teste imediato na semana 10."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "conhecimento prévio de programação (pré-teste); motivação, autoeficácia e engajamento prévios (pré-questionário) — usados como covariáveis na ANCOVA",
+      "estado": "OK",
+      "evidencia": "p. 3049: \"pretest scores of programming knowledge, motivation, self-efficacy, and engagement were included as covariates in subsequent ANCOVA analyses\"",
+      "obs": "Gênero e experiência prévia (1-2 anos) foram só descritos; os autores dizem que gênero, desempenho prévio e hábitos de estudo não foram controlados (p. 3062)."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "Nenhum efeito diferencial significativo: interações covariável × grupo não significativas (homogeneidade de inclinações, p > .05); o desenvolvimento do conhecimento foi influenciado apenas pelo conhecimento inicial",
+      "estado": "OK",
+      "evidencia": "p. 3054: \"The covariate-outcome interactions were insignificant, confirming homogeneity of regression slopes (p > .05)\"; p. 3057: \"development was significantly influenced only by their original knowledge\"",
+      "obs": "Na conclusão (p. 3061) os autores especulam que o impacto pode depender do conhecimento prévio, mas não testam isso."
+    }
+  },
+  "leitura": {
+    "paginas": 27,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Fig. 6 (p. 3052): texto da tela do ChatGPT na foto ilegível (não relevante para os dados)"
+    ]
+  }
+}

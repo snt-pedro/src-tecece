@@ -1,0 +1,214 @@
+{
+  "artigo": "39",
+  "arquivo": "39-Generative AI in Programming Education An Empirical Analysis of Student Performance and Assessment Challenges in the LLM Era.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Generative AI in Programming Education: An Empirical Analysis of Student Performance and Assessment Challenges in the LLM Era",
+      "estado": "OK",
+      "evidencia": "p. 26 (1), título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Zhu, S.; Liu, Z.",
+      "estado": "OK",
+      "evidencia": "p. 26 (1), cabeçalho: \"Suyang Zhu ... Zhengtao Liu*\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 26 (1), ACM Reference Format: \"Suyang Zhu and Zhengtao Liu. 2026. Generative AI in Programming Education...\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "2026 International Conference on Big Data and Informatization Education (ICBDIE 2026), Beijing, China — ACM",
+      "estado": "OK",
+      "evidencia": "p. 26 (1): \"In 2026 International Conference on Big Data and Informatization Education (ICBDIE 2026), February 06–08, 2026, Beijing, China. ACM\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "métodos mistos",
+      "estado": "OK",
+      "evidencia": "p. 26 (1), Abstract: \"This study presents a longitudinal analysis of 412 undergraduate students across three semesters ... Utilizing a mixed-method approach with questionnaires, code submissions, and examination data\"",
+      "obs": "Os autores declaram abordagem de métodos mistos (questionários + submissões + provas), mas o desenho é observacional longitudinal em contexto naturalístico, sem intervenção nem atribuição controlada: compara coortes pré e pós 'watershed' (início de 2025, popularização do DeepSeek) e submissões autoescritas × geradas por IA. A parte qualitativa se limita a perguntas abertas do questionário.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "estudo observacional/exploratório"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "DeepSeek; ChatGPT; Ernie; Qwen; Dola (Doubao); outros (não especificados)",
+      "estado": "OK",
+      "evidencia": "p. 29, Seção 4.1.2 e Figura 2: \"ChatGPT, as the single largest tool, accounted for 43.48%... domestic models, such as Ernie and Qwen\"; \"DeepSeek captured 40.19% ... followed closely by Dola (Doubao, 29.28%)\"",
+      "obs": "Ferramentas usadas livremente pelos estudantes, levantadas por questionário. A categoria 'Others' (17.4% pré; 10.3% pós) não é detalhada. IDEs com IA (ex.: Cursor) foram contadas pelo modelo subjacente (p. 28, Seção 3.3)."
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Só aparecem os nomes das ferramentas (DeepSeek, ChatGPT, Ernie, Qwen, Doubao); nenhuma versão é informada em Métodos, Resultados ou figuras."
+    },
+    "Tarefa pedagógica": {
+      "valor": "geração de código para tarefas de programação (uso pelos estudantes como assistente de programação); uso geral não relacionado a código",
+      "estado": "OK",
+      "evidencia": "p. 29, Seção 4.2.1: \"submissions where the student clearly leveraged the LLM for full code generation (\"Applied in Programming\")\"; Figura 1: \"General Usage Only (Non-Coding)\"",
+      "obs": "O estudo não implanta uma tarefa pedagógica com LLM; observa o uso espontâneo pelos estudantes nas tarefas de programação. Debugging e explicação são citados apenas de forma genérica na introdução."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 26 (1), Abstract: \"412 undergraduate students across three semesters\"",
+      "obs": "Termo original: \"undergraduate students\" (Suzhou City University, China)."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Disciplinas de Natural Language Processing (NLP), Data Mining e Python Programming na Suzhou City University (China); N=412 (89 pré-watershed + 323 pós-watershed); três semestres consecutivos (24-25(1), 24-25(2), 25-26(1))",
+      "estado": "OK",
+      "evidencia": "p. 28, Tabela 1: \"Pre-Watershed NLP 24-25 (1) 89 ... Python Prog. 24-25 (2) 60, Data Mining 60, NLP 25-26 (1) 69, Data Mining 134 ... Total 412\"",
+      "obs": "A introdução fala em \"approximately 400 undergraduate students\"; a Tabela 1 totaliza 412. Não há intervenção com duração definida: é coleta longitudinal ao longo de três semestres."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] maior acurácia nas tarefas: MSR do código gerado por IA 0,803 (SD=0,094; 2352 submissões) × 0,644 (SD=0,179; 1172 submissões) do código autoescrito, p < .01; [medido] quase eliminação de erros de sintaxe (Tipo S = 0,7% das falhas em código gerado por IA); [medido] redução marginal no tempo de submissão (TtC 0,855 × 0,872); [percebido] acessibilidade, baixo custo e melhor tratamento de prompts em chinês como motivos para adoção de LLMs domésticas",
+      "estado": "OK",
+      "evidencia": "p. 29, Tabela 2 / Seção 4.2.1: \"The aggregated MSR for AI-Generated code was 0.803 (SD = 0.094) ... higher than the MSR of 0.644 (SD = 0.179)\"; p. 29: \"The negligible proportion of Type S errors (0.7%)\"; p. 30, Tabela 3; p. 29, Seção 4.1.2: \"(1) Accessibility; (2) Cost-effectiveness ... (3) Linguistic Optimization\"",
+      "obs": "Os motivos de adoção vêm de perguntas abertas do questionário e explicam a migração de ferramenta, mais do que benefício pedagógico."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] erros de uso indevido de API/bibliotecas, incluindo métodos alucinados (Tipo A, 55,9% das falhas); [LLM] erros de lógica por prompts vagos ou falhas de raciocínio do modelo (Tipo L, 43,4%); [estudantes] má interpretação do enunciado, levando a prompts inadequados; [estudantes] submissão de saídas da LLM sem verificação adequada; [estudantes] 'competency hollowing': desempenho em prova sem LLM não melhora; [estudantes] falta de habilidades de validação/depuração para revisar código gerado; [estudantes] possível procrastinação por trivialização da tarefa; [estudantes] dependência de infraestrutura (uso frequente subiu de 4,5% para 89,5%)",
+      "estado": "OK",
+      "evidencia": "p. 29, Seção 4.2.2: \"hallucinated method names\"; p. 27: \"misinterpretations of problem statements ... tendency among some students to submit LLM-generated outputs without adequate verification\"; p. 30: \"This phenomenon confirms the hypothesis of potential competency hollowing\"; p. 31: \"most novices currently lack the validation skills\"",
+      "obs": "Os autores não apresentam seção de limitações do próprio estudo. Aspectos metodológicos aparecem só na descrição dos dados (ex.: no pré-watershed só 89 questionários válidos e quem não respondeu foi excluído; Data Mining sem prova formal), sem serem tratados como limitações; por isso não foram listados como [estudo]."
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — comparação de desempenho (MSR) em tarefas e em provas presenciais sem LLM entre estudantes/submissões com e sem uso de IA",
+      "estado": "OK",
+      "evidencia": "p. 28, Seção 3.3: \"Longitudinal comparison of pure ability scores to determine if reliance on LLMs in assignments correlates with degradation in fundamental programming skills\"",
+      "obs": "Também foi medida a eficiência temporal (TtC) e o perfil de erros do código gerado."
+    },
+    "Método de avaliação": {
+      "valor": "Análise de dados das plataformas de submissão: Mean Score Rate (proporção de casos de teste aprovados) de submissões autoescritas × geradas por IA, com teste t independente; Time-to-Completion normalizado; classificação de erros em código gerado por IA (Tipos A, L, S); MSR em questões de programação de provas presenciais sem qualquer ferramenta, comparando grupo Self-Sufficient (pré-watershed) × AI-Reliant (pós-watershed); questionários sobre uso de LLM",
+      "estado": "OK",
+      "evidencia": "p. 28, Seção 3.3: \"Mean Score Rate (MSR) ... proportion of successfully passed test cases\"; \"MSR obtained exclusively from the programming-specific questions in high-stakes, invigilated examinations where access to any external tool, including LLMs, was strictly prohibited\"",
+      "obs": "A comparação de provas exclui Data Mining (sem prova formal) e usa NLP e Python Programming."
+    },
+    "Resultados reportados": {
+      "valor": "misto — Tarefas: MSR 0,803 (SD=0,094; n=2352) com IA × 0,644 (SD=0,179; n=1172) sem IA, p < .01 (positivo). Tempo: TtC 0,855 (SD=0,109) × 0,872 (SD=0,131), redução de apenas 0,017 (marginal). Provas sem LLM: AI-Reliant MSR=0,630 (SD=0,167; N=129) × Self-Sufficient MSR=0,632 (SD=0,171; N=89), diferença de 0,002 'statistically negligible' (sem diferença). Erros no código de IA: Tipo A 55,9%, Tipo L 43,4%, Tipo S 0,7%. Uso frequente de IA em programação: 4,5% → 89,5% (p < .01)",
+      "estado": "OK",
+      "evidencia": "p. 30, Seção 4.4: \"the AI-Reliant group scored MSR = 0.630 (SD = 0.167) while the Self-Sufficient group scored MSR = 0.632 (SD = 0.171). This mere 0.002 difference is statistically negligible\"",
+      "obs": "Divergência interna nos desvios-padrão das provas: o texto (p. 30) dá SD=0,167 (AI-Reliant) e 0,171 (Self-Sufficient), mas a Tabela 4 dá 0,109 e 0,131. Os valores da Tabela 4 coincidem com os SDs de TtC da Tabela 3, sugerindo erro em uma das fontes. Médias e N coincidem.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "misto — Tarefas: MSR 0,803 (SD=0,094; n=2352) com IA × 0,644 (SD=0,179; n=1172) sem IA, p < .01 (positivo). Tempo: TtC 0,855 (SD=0,109) × 0,872 (SD=0,131), redução de apenas 0,017 (marginal). Provas sem LLM: AI-Reliant MSR=0,630 (SD=0,167; N=129) × Self-Sufficient MSR=0,632 (SD=0,171; N=89), diferença de 0,002 'statistically negligible' (sem diferença). Erros no código de IA: Tipo A 55,9%, Tipo L 43,4%, Tipo S 0,7%. Uso frequente de IA em programação: 4,5% → 89,5% (p < .01)"
+      }
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "escrita de código",
+      "estado": "OK",
+      "evidencia": "p. 29, Seção 4.2.1: \"leveraged the LLM for full code generation\"; p. 30, Seção 4.3: \"students are spending the saved time on critical review, integration, and detailed debugging of the complex, yet flawed, AI-generated output\"",
+      "obs": "Escrita de código é o uso medido. Depuração e revisão/integração são inferências dos autores ('most plausible explanation') para o tempo gasto, não foram observadas diretamente.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "escrita de código; depuração; outra (integração/validação do código gerado pela IA)"
+      }
+    },
+    "Papel da LLM": {
+      "valor": "gerador de código",
+      "estado": "OK",
+      "evidencia": "p. 29, Seção 4.2.1: \"submissions where the student clearly leveraged the LLM for full code generation\"",
+      "obs": "Os autores descrevem a LLM como \"high-functioning cognitive prosthetic\" e \"powerful external scaffolding\" (p. 30-31)."
+    },
+    "Grau de restrição": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Estudo naturalístico: nas tarefas os estudantes escolhiam a ferramenta e o modo de uso, sem orientação descrita; só era obrigatório declarar o uso no pós-watershed. Nas provas o uso era proibido. O artigo não afirma explicitamente a ausência de regras de uso nas tarefas. Para o aluno restava formular prompts, verificar, integrar e depurar o código gerado (ou escrever o código sozinho, no caso dos não usuários).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "livre"
+      }
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo não busca desenvolver uma competência com a LLM; verifica se o uso afeta habilidades fundamentais, medidas pelo MSR em prova sem ferramenta.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "habilidades fundamentais de programação e resolução de problemas de forma independente (pensamento computacional)"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "[recomendada] estrutura curricular em 3 camadas: (1) zonas 'No-AI' nas primeiras 4-6 semanas para sintaxe e lógica básicas; (2) projetos 'AI-Assisted' para problemas complexos; (3) validação manual/refatoração do código gerado sob restrições; [recomendada] tarefas adversariais de 'reverse engineering' (identificar e corrigir falhas em código de IA); [recomendada] passar de ensinar a escrever código para ensinar a avaliar, integrar e corrigir código produzido por IA",
+      "estado": "OK",
+      "evidencia": "p. 31, Seção 4.5.3: \"Layer 1 (The Foundation): Strict \"No-AI\" zones for the first 4-6 weeks\"; p. 32: \"must evolve from teaching students how to write code, to teaching them how to evaluate, integrate, and rectify the code produced by AI-assistants\"",
+      "obs": "Todas são recomendações; o estudo não relata mudança de conteúdo efetivada."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "[recomendada] avaliação orientada a processo em vez de só pelo resultado final (MSR); [recomendada] defesa oral obrigatória do código (sem crédito se não explicar a função gerada por LLM); [recomendada] rastreamento do processo via histórico de commits Git; [recomendada] tarefa de 'reverse engineering' em que a nota depende de identificar, explicar e corrigir a falha em código de IA",
+      "estado": "OK",
+      "evidencia": "p. 28, Seção 3.1: \"reporting the use of generative AI was made a mandatory component of the assignment submission process\"; p. 31, Seção 4.5.3: \"Oral Code Defense ... Git-based Process Tracking\"; \"The curriculum must shift towards process-oriented assessment\"",
+      "obs": "A declaração obrigatória do uso de IA é descrita como parte da coleta de dados; não fica claro se foi motivada como mudança de avaliação. As provas presenciais sem ferramenta já existiam nos dois períodos. As demais mudanças são apenas recomendações.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[efetivada] declaração obrigatória do uso de IA generativa na submissão das tarefas (coortes pós-watershed); [recomendada] avaliação orientada a processo em vez de só pelo resultado final (MSR); [recomendada] defesa oral obrigatória do código (sem crédito se não explicar a função gerada por LLM); [recomendada] rastreamento do processo via histórico de commits Git; [recomendada] tarefa de 'reverse engineering' em que a nota depende de identificar, explicar e corrigir a falha em código de IA"
+      }
+    },
+    "Dependência investigada": {
+      "valor": "Sim [analisada] — investigou dependência de LLM e 'competency hollowing' comparando, em provas sem LLM, estudantes AI-Reliant × Self-Sufficient, além da frequência de uso",
+      "estado": "OK",
+      "evidencia": "p. 28, Seção 3.3: \"to determine if reliance on LLMs in assignments correlates with degradation in fundamental programming skills\"; p. 30: \"This phenomenon confirms the hypothesis of potential competency hollowing for the AI-Reliant group\"",
+      "obs": "Como: questionários de uso (uso frequente em programação 4,5% → 89,5%; não usuários 74,2% → 0,6%) e comparação de MSR em provas sem ferramenta. Achado: AI-Reliant tiveram notas bem maiores nas tarefas, mas desempenho praticamente igual em prova (0,630 × 0,632), o que os autores interpretam como desacoplamento entre desempenho assistido e competência internalizada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Sim — investigou dependência de LLM e 'competency hollowing' comparando, em provas sem LLM, estudantes AI-Reliant × Self-Sufficient, além da frequência de uso",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — MSR em questões de programação de provas presenciais com qualquer ferramenta proibida: AI-Reliant 0,630 (N=129) × Self-Sufficient 0,632 (N=89), diferença desprezível",
+      "estado": "OK",
+      "evidencia": "p. 30, Seção 4.4: \"their average performance in the closed-book exam was virtually identical to the Self-Sufficient group (N = 89)\"",
+      "obs": "Também há o MSR de submissões autoescritas (0,644), mas é de tarefas em casa e não garante ausência de LLM."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 30, Seção 4.4: \"revealing the degree to which generative AI use during assignments contributes to (or detracts from) core knowledge retention\"",
+      "obs": "Os autores falam em 'retention', mas a medida é a prova da própria disciplina, sem intervalo após a intervenção nem follow-up ou disciplina posterior."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 28, Seções 3.2 e 3.3 (segmentação apenas por coorte temporal e por fonte do código/uso de IA)",
+      "obs": "As análises segmentam por período (pré/pós-watershed), por fonte do código (autoescrito × IA) e por grau de uso de IA (AI-Reliant × Self-Sufficient). O uso de IA é comportamento durante o estudo, não característica prévia. Não foram analisados experiência prévia, desempenho anterior, gênero, idade etc."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhuma característica prévia dos estudantes foi analisada."
+    }
+  },
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "artigo": "45",
+  "arquivo": "45-Integrating-a-ChatGPT-enhanced-error-feedback-system-with-epistemic-network-analysis-to-explore.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Integrating a ChatGPT-enhanced error feedback system with epistemic network analysis to explore students' learning programming behaviors",
+      "estado": "OK",
+      "evidencia": "p. 4662 (p. 2 do PDF), cabeçalho",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Su, Y.-S.; Hsu, W.-Y.; Chen, J.-A.",
+      "estado": "OK",
+      "evidencia": "p. 4662: \"Yu-Sheng Su, Wan-Ying Hsu and Jou-An Chen\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 4662: \"2026, VOL. 34, NO. 7, 4662–4682\"; capa: \"Published online: 06 Jan 2026\"",
+      "obs": "Recebido em 29/07/2025, aceito em 23/12/2025."
+    },
+    "Veículo": {
+      "valor": "Interactive Learning Environments",
+      "estado": "OK",
+      "evidencia": "p. 4662: \"INTERACTIVE LEARNING ENVIRONMENTS 2026, VOL. 34, NO. 7\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 4667, Seção 3.1: \"This study employed a quasi-experimental design to recruit undergraduate students from two intact classes\"",
+      "obs": "Duas turmas intactas de anos acadêmicos diferentes (controle e experimental), sem atribuição aleatória; análise complementar com ENA."
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT",
+      "estado": "OK",
+      "evidencia": "p. 4669, Seção 3.4.1: \"instructors utilize ChatGPT to transform technical compiler messages into student-friendly explanations\"",
+      "obs": "Os estudantes não interagem diretamente com o ChatGPT: o professor gera as mensagens, revisa e as salva no banco; o sistema entrega via LINE Bot."
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Só aparece 'ChatGPT'; verificado em Métodos (3.4.1), Resultados e Discussão."
+    },
+    "Tarefa pedagógica": {
+      "valor": "feedback automático de erros (reescrita de mensagens de erro do compilador em explicações compreensíveis); apoio à depuração",
+      "estado": "OK",
+      "evidencia": "p. 4669, Seção 3.4.1: \"Teachers input original compilation errors with corresponding error types, allowing ChatGPT to generate comprehensible feedback messages\"",
+      "obs": "Mensagens geradas previamente pelo professor com ChatGPT, editadas e associadas a 13 tipos de erro; entregues automaticamente via Online Judge + LINE Bot."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 4667, Seção 3.1: \"recruit undergraduate students from two intact classes enrolled in a C/C++ programming course at a university in Taiwan\"",
+      "obs": "Termo original: 'undergraduate students' (Fig. 1: 'college students'). Controle do 1º ano, experimental do 2º ano."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Curso de programação C/C++ (universidade em Taiwan), com Online Judge e LINE Bot; N=94 (controle 49, experimental 45); 7 semanas (1 aula semanal de 6 h); 14 exercícios práticos + teste prático na 7ª semana",
+      "estado": "OK",
+      "evidencia": "p. 4667: \"a total of 94 valid participants... control group consisted of 49 students... experimental group included 45\"; p. 4668: \"The experiment lasted for 7 weeks, with one class per week, each lasting 6 h\"",
+      "obs": "Na p. 4671 o texto fala em 'six-week instructional experiment' (6 semanas de exercícios + teste na 7ª)."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] menos erros totais no grupo experimental (M=10,289 vs 18,633; p<0,001); [medido] menos erros de compilação (M=7,378 vs 11,980; p=0,018); [medido] menos erros lógicos (M=2,911 vs 6,653; p=0,002); [medido] maior taxa de acerto nos exercícios (42,35% vs 35,23%); [medido] menor interdependência entre tipos de erro (ENA), com rede menos densa; [percebido/declarado pelos autores] redução da carga de trabalho do professor e estímulo à aprendizagem autodirigida; [declarado] CEF atua como andaime cognitivo, deslocando o foco para erros de maior nível",
+      "estado": "OK",
+      "evidencia": "p. 4673, Tabela 5: \"Control Group 49 18.633... Experimental Group 45 10.289... 0.000***\"; p. 4678: \"The experimental group achieved 42.35% accuracy compared to the control group's 35.23%\"; Resumo: \"alleviate instructors' workload, and foster students' self-directed learning\"",
+      "obs": "Os benefícios de carga docente e autodireção são afirmados no resumo, sem medida específica."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] o CEF ainda precisa de melhor orientação em uso de funções e referência a bibliotecas (persistem co-ocorrências Err2–Err6–Err11–Err13); [LLM] ChatGPT tem eficácia limitada em erros lógicos complexos; [estudantes] descrições de problemas complexas causaram confusão e ansiedade, levando a erros de sintaxe simples; [estudantes] erros por descuido por falta de práticas consistentes de codificação; [estudo] variáveis não analisadas (frequência de submissão, taxa de conclusão, uso de recursos externos, tempo de resolução); [estudo] turmas intactas de anos diferentes (efeito de coorte, diferenças de base não medidas); [estudo] não usou TOST para garantir equivalência entre versões do teste",
+      "estado": "OK",
+      "evidencia": "p. 4680, Seção 6.5: \"The control and experimental groups comprised intact classes drawn from different academic years, which introduced the potential for a cohort effect\"; p. 4678: \"complex problem descriptions or insufficient reference test data caused confusion and anxiety\"; p. 4678: \"CEF requires enhanced guidance in function usage and library reference domains\"; p. 4662: \"GAI has shown limited effectiveness in terms of addressing complex logical errors\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — desempenho medido por frequência de erros (compilação e lógicos) e taxa de acerto nos exercícios/teste prático, grupo experimental × controle",
+      "estado": "OK",
+      "evidencia": "p. 4671, Seção 4.1: \"we conducted an independent samples t test on the total number of 10 types of compilation errors and three types of logical errors\"",
+      "obs": "As medidas são de desempenho na prática de programação (erros registrados nos logs e taxa de acerto), não de teste de conhecimento conceitual separado."
+    },
+    "Método de avaliação": {
+      "valor": "Quase-experimento grupo controle × experimental (turmas intactas); contagem de erros por tipo (13 tipos) a partir dos logs do sistema; teste t de amostras independentes; taxa de acerto por exercício (fórmula de Kuo et al., 2022); teste prático na 7ª semana com versões paralelas (índices de dificuldade e discriminação, revisão por especialistas); Epistemic Network Analysis das co-ocorrências de erros",
+      "estado": "OK",
+      "evidencia": "p. 4670, Seção 3.4.2: \"Each item was scored out of 100 points, and accuracy rates, as well as types and frequencies of errors, were recorded\"; p. 4672: \"ENA was employed to analyze the frequency of the 13 error types\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "positivo — erros totais: controle M=18,633 (DP=11,879) vs experimental M=10,289 (DP=8,153), t=3,839, p<0,001; compilação: 11,980 vs 7,378, t=2,418, p=0,018; lógicos: 6,653 vs 2,911, t=3,208, p=0,002; total de erros 913 vs 463; taxa de acerto média 35,23% vs 42,35%; ENA: diferença significativa no eixo X (experimental M=0,10, DP=0,13 vs controle M=−0,10, DP=0,14; p<0,001), sem diferença no eixo Y; rede de co-ocorrência menos densa no experimental; Err10 foi o único tipo mais frequente no experimental (5 vs 2)",
+      "estado": "OK",
+      "evidencia": "p. 4672, Tabela 3; p. 4673, Tabela 5; p. 4671, Tabela 2; p. 4672: \"The mean value for students in the experimental group (M = 0.10, SD = 0.13, N = 45) was significantly higher\"",
+      "obs": "As notas do teste prático da 7ª semana (itens pontuados de 0 a 100) não são reportadas separadamente; só aparecem os índices de dificuldade (0,423 controle; 0,526 experimental) e discriminação (0,420; 0,455) dos itens.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "positivo — erros totais: controle M=18,633 (DP=11,879) vs experimental M=10,289 (DP=8,153), t=3,839, p<0,001; compilação: 11,980 vs 7,378, t=2,418, p=0,018; lógicos: 6,653 vs 2,911, t=3,208, p=0,002; total de erros 913 vs 463; taxa de acerto média 35,23% vs 42,35%; ENA: diferença significativa no eixo X (experimental M=0,10, DP=0,13 vs controle M=−0,10, DP=0,14; p<0,001), sem diferença no eixo Y; rede de co-ocorrência menos densa no experimental; Err10 foi o único tipo mais frequente no experimental (5 vs 2)"
+      }
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "depuração; outra (compreensão das mensagens de erro do compilador)",
+      "estado": "OK",
+      "evidencia": "p. 4669, Step D: \"Students in the experimental group could use the system to check the error details and modify their solution accordingly\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "avaliador/feedback (gerador de mensagens de erro aprimoradas, usado pelo professor)",
+      "estado": "OK",
+      "evidencia": "p. 4669, Seção 3.4.1: \"CEF operates through a teacher management interface of the programming assistance system where instructors utilize ChatGPT\"",
+      "obs": "A LLM atua nos bastidores: o professor a usa para produzir explicações que o sistema entrega automaticamente aos alunos."
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 4669: \"After reviewing and editing the generated content, teachers save these enhanced messages to the system database\"",
+      "obs": "O aluno escreve e corrige o próprio código; recebe apenas mensagens de erro pré-geradas (via ChatGPT, revisadas pelo professor) associadas ao tipo de erro, sem conversar com a LLM nem receber código pronto."
+    },
+    "Competência-alvo": {
+      "valor": "depuração / correção de erros (compreensão de mensagens de erro de compilação); pensamento computacional como objetivo do curso",
+      "estado": "OK",
+      "evidencia": "p. 4663: \"explore the impact of a ChatGPT-enhanced error feedback (CEF) mechanism on students' programming skills and error correction abilities\"; p. 4668: \"The primary teaching objective was to develop students' computational thinking skills\"",
+      "obs": "A avaliação mede erros e acerto (correção de erros); pensamento computacional é o objetivo declarado do curso para ambos os grupos, não o alvo da intervenção com LLM."
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Ambos os grupos tiveram o mesmo conteúdo e materiais; os autores não declaram mudança de conteúdo por causa da LLM."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há declaração sobre mudança na forma de avaliar os alunos; as implicações (p. 4679) falam em feedback de IA e atividades de reflexão, não em avaliação."
+    },
+    "Dependência investigada": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "",
+      "obs": "Dependência excessiva não é investigada nem mencionada no artigo."
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há medida do grupo experimental sem acesso ao CEF; o artigo não esclarece se o CEF estava disponível ao grupo experimental durante o teste prático da 7ª semana.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — apenas via grupo controle (sem CEF), que fez os mesmos exercícios e um teste prático paralelo na 7ª semana; desempenho do grupo controle foi inferior (mais erros, acerto 35,23% vs 42,35%)"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 4668: \"Both groups took a practical programming test in the 7th week\"",
+      "obs": "Não há pós-teste tardio nem follow-up; o teste ocorre ao final da intervenção. Estudos longitudinais aparecem só como trabalho futuro (p. 4680)."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "",
+      "obs": "Os grupos vêm de anos acadêmicos diferentes (1º e 2º ano), mas isso aparece apenas como limitação (efeito de coorte), sem análise segmentada por características prévias."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator do estudante foi analisado."
+    }
+  },
+  "leitura": {
+    "paginas": 22,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Tabela 6 (p. 4675): trechos de código dos alunos em resolução baixa; causas e linhas dos erros legíveis na coluna de texto"
+    ]
+  }
+}

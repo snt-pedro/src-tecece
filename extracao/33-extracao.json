@@ -1,0 +1,200 @@
+{
+  "artigo": "33",
+  "arquivo": "33-Evaluating the Impact of ChatGPT on Programming Learning Outcomes in a Big Data Course.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Evaluating ChatGPT Impact on the Programming Learning Outcomes of Students in a Big Data Course",
+      "estado": "OK",
+      "evidencia": "p. 2 (cabeçalho do artigo); p. 1 (folha de rosto do postprint)",
+      "obs": "O nome do arquivo PDF usa um título ligeiramente diferente; foi usado o título que consta no artigo."
+    },
+    "Autores": {
+      "valor": "Callejo, P.; Alario-Hoyos, C.; Delgado-Kloos, C.",
+      "estado": "OK",
+      "evidencia": "p. 2: \"PATRICIA CALLEJO, CARLOS ALARIO-HOYOS, CARLOS DELGADO-KLOOS\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2024",
+      "estado": "OK",
+      "evidencia": "p. 1: \"(2024). Evaluating ChatGPT Impact on the Programming Learning Outcomes of Students in a Big Data Course\"",
+      "obs": "PDF é a versão postprint depositada no repositório e-Archivo (UC3M). Coleta de dados em julho de 2023."
+    },
+    "Veículo": {
+      "valor": "International Journal of Engineering Education, 40(4), pp. 863-872",
+      "estado": "OK",
+      "evidencia": "p. 1: \"International Journal of Engineering Education, 40 (4), pp. 863-872.\"",
+      "obs": "Versão postprint obtida no repositório institucional e-Archivo (Universidad Carlos III de Madrid)."
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 3: \"This paper conducts a quasi-experimental study within a cross-curricular program called Digital Backpack\"",
+      "obs": "Desenho: pré-teste e pós-teste em dois grupos (Entry level e In-depth level), ambos usando ChatGPT; não há grupo de controle sem ChatGPT (os autores reconhecem isso na p. 8). Rótulo declarado e desenho são compatíveis, embora seja um pré/pós sem controle."
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 3.1: \"Both groups had to solve a challenge in one of the sessions using ChatGPT.\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "A versão aparece na seção de Background, como foco do artigo; a seção de Metodologia diz apenas 'ChatGPT' e não confirma explicitamente que os estudantes usaram o GPT-3.5.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "GPT-3.5 (versão gratuita do ChatGPT)"
+      }
+    },
+    "Tarefa pedagógica": {
+      "valor": "explicação de código (explicar o código-exemplo linha a linha, em substituição à explicação do professor); apoio à resolução de exercício de programação (assistente de programação)",
+      "estado": "OK",
+      "evidencia": "p. 6: \"The first step of the experiment was that they had to understand the example code with the assistance of ChatGPT, instead of with that of the teacher\"; \"(d) Ask ChatGPT to explain the sample code provided line by line.\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 2.2: \"the authors of this paper will answer the research question through real and empirical measurements with undergraduate students.\"",
+      "obs": "Termo original: 'undergraduate students'; estudantes de cursos de graduação diversos (Direito, Economia, Jornalismo, Engenharias) em programa transversal da universidade."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Curso de Big Data (3 ECTS, 20 h em 2 semanas, julho de 2023) do programa transversal opcional 'Digital Backpack' da Universidad Carlos III de Madrid; desafio de programação com PySpark em uma única aula de 110 min (pré-teste 10 min, exercício 90 min, pós-teste 10 min); N=31 (Entry level: 22 estudantes de cursos não técnicos; In-depth level: 9 estudantes de engenharias)",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 3: \"the Big Data course that took place in the first 2 weeks of July 2023, with a total of 20 hours\"; p. 5: \"In total, the challenge lasted 110 minutes\"; p. 7: \"The Entry level included 22 students\"; \"The In-depth level included 9 students\"",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] aumento das notas do pré para o pós-teste (escala 0–10): ganho médio de 4.88 no Entry level e 5.48 no In-depth level; [medido] todos os estudantes foram aprovados no pós-teste, enquanto a maioria reprovou no pré-teste; [medido] notas melhoraram em média 50% segundo os autores; [percebido] ChatGPT útil como assistente de aprendizagem/autoaprendizagem em programação e Big Data; [percebido] acelera a aprendizagem e ajuda a entender conceitos com mais clareza; [percebido] mais útil para estudantes com menos conhecimento técnico (Entry level); [percebido] útil para estudantes de qualquer área, não só engenharia",
+      "estado": "OK",
+      "evidencia": "p. 7, Tabela 2 (Learning effect Mean 4.88 / 5.48); p. 8: \"all the students passed the post-test after using ChatGPT as assistant, while the pre-test most of the students had failed\"; p. 8: \"their grades improved by an average of 50%\"; p. 9: \"In the Entry level group, everyone found it more useful when they had less technical knowledge\"",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "valor": "[estudo] número pequeno de participantes; resultados preliminares; [estudo] ausência de grupo de controle (necessário para validar os efeitos); [estudo] nenhum estudante atingiu a nota máxima, possivelmente por falta das explicações tradicionais do professor (suposição dos autores); [estudo] notas de pré-teste mais baixas no In-depth level possivelmente por efeito do tamanho da amostra; [LLM] não é confiável para todos os tipos de tarefa (ex.: levantamento bibliográfico), com fontes não rastreáveis e informação limitada até 2021 (opiniões dos estudantes); [estudantes] estudantes do grupo de entrada precisaram de ajuda para usar o ChatGPT e formular prompts; [estudantes] necessidade de o professor orientar o uso correto e desenvolver pensamento crítico sobre a ferramenta; [estudantes] risco de uso para trapaça (cheating), mencionado na introdução",
+      "estado": "OK",
+      "evidencia": "p. 8, Seção 5: \"the authors acknowledge the limitations of the study due to the small number of participants\"; \"It will be necessary to conduct a study with a control and an experimental group\"; p. 9: \"Some students believe that it is not reliable for all types of tasks, such as gathering bibliographic data\"; p. 2, Resumo: \"It is important not to forget the role of the professor in guiding the students towards the correct use of these GenAI tools.\"",
+      "obs": "As limitações sobre confiabilidade da LLM vêm de respostas dos estudantes (Tabelas 3 e 4) sintetizadas pelos autores. O risco de trapaça aparece apenas na introdução, como contexto."
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim",
+      "estado": "OK",
+      "evidencia": "p. 5: \"Pre- and post-tests were carried out to assess students' knowledge before and after the exercise\"",
+      "obs": "Também foram coletadas opiniões dos estudantes sobre o ChatGPT antes e depois do exercício."
+    },
+    "Método de avaliação": {
+      "valor": "pré-teste e pós-teste idênticos (questões técnicas de múltipla escolha sobre PySpark, nota 0–10) aplicados antes e depois do exercício; cálculo do 'learning effect' (pós − pré) por nível; questões abertas de opinião antes e depois",
+      "estado": "OK",
+      "evidencia": "p. 6: \"The post-test was identical to the pre-test in terms of content and difficulty\"; p. 7, Seção 4: \"the authors measured what is called the learning effect by comparing the scores of the post-tests and the pre-tests\"",
+      "obs": "Sem grupo de controle e sem teste estatístico de significância reportado."
+    },
+    "Resultados reportados": {
+      "valor": "positivo — Entry level (N=22): pré-teste média 2.227 (DP 1.71), pós-teste 7.11 (DP 1.88), learning effect 4.88 (DP 1.88; máx. 8; mín. 2). In-depth level (N=9): pré-teste 1.55 (DP 1.88), pós-teste 7.04 (DP 1.29), learning effect 5.48 (DP 1.66; máx. 7.66; mín. 3). Todos aprovados no pós-teste; melhora média declarada de 50% nas notas",
+      "estado": "OK",
+      "evidencia": "p. 7, Tabela 2; p. 8: \"The minimum increase observed was 2 points, while the maximum improvement reached up to 8 points\"; \"The minimum gain observed in this group was 3 points, and the maximum reached 7.66 points\"",
+      "obs": "Os autores usam o termo 'significant', mas nenhum p-valor ou tamanho de efeito é reportado."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "explicação/compreensão de código",
+      "estado": "OK",
+      "evidencia": "p. 6: \"Ask ChatGPT to explain the sample code provided line by line.\"; \"students were free to use the chat as they wanted [...] The objective was to understand the example code and then solve a very similar exercise.\"",
+      "obs": "A explicação do código-exemplo é a mediação explícita do desenho. Os estudantes podiam usar o chat livremente durante a resolução do exercício, mas o artigo não detalha se/como o ChatGPT foi usado na escrita do código.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "explicação/compreensão de código; escrita de código"
+      }
+    },
+    "Papel da LLM": {
+      "valor": "tutor/assistente de ensino (substitui o professor na explicação do código; instruído a agir como 'programador de Data Science')",
+      "estado": "OK",
+      "evidencia": "p. 6: \"they had to understand the example code with the assistance of ChatGPT, instead of with that of the teacher\"; \"(a) Open a chat and ask ChatGPT to act as a Data Science programmer.\"; p. 7: \"impact of ChatGPT as a teaching assistant\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "orientado",
+      "estado": "OK",
+      "evidencia": "p. 6: \"Below is an example of the guidelines provided to students in the exercise on how to use ChatGPT\"; \"screenshots of examples of ChatGPT prompts were also given [...] Subsequently, students were free to use the chat as they wanted, following the indicated guidelines or not.\"",
+      "obs": "Os estudantes receberam roteiro de passos/prompts e capturas de tela de exemplo, explicados em aula; o ChatGPT não foi configurado nem limitado. O que restou ao aluno: compreender o código-exemplo com ajuda do ChatGPT e escrever, num Jupyter Notebook, o código PySpark do exercício semelhante."
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo mira conhecimentos básicos de PySpark/ciência de dados e 'digital skills', sem especificar uma competência mais específica.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação (processamento de dados com PySpark/Big Data; competências digitais)"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores só recomendam de forma genérica que educadores revisem seus métodos de ensino e orientem o uso adequado da GenAI (p. 9: \"educators should review their teaching methods, incorporating the advantages of GenAI tools\"), sem declarar mudança de conteúdo."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Mudanças de avaliação aparecem só na revisão de literatura (p. 4, Rudolph et al. sobre avaliações mais autênticas), não como declaração dos autores."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 2.2: \"as it could negatively affect students' learning [39]\"",
+      "obs": "Riscos aparecem apenas como menção genérica na revisão de literatura (p. 4) e na recomendação de desenvolver pensamento crítico (p. 9); o estudo não mediu dependência.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "A frase 'with the help of ChatGPT' pode se referir ao conhecimento adquirido com ajuda do ChatGPT ou ao pós-teste feito com a ferramenta disponível. Não há grupo de controle sem LLM.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Não — o pré-teste (antes do uso do ChatGPT) é apenas linha de base; o artigo não informa se o pós-teste foi feito sem acesso ao ChatGPT"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 6: \"Post-Test (10 minutes): The students took the post-test after completing the in-class exercise.\"",
+      "obs": "Apenas pós-teste imediato, na mesma aula."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "experiência/formação prévia em programação (Entry level, cursos não técnicos × In-depth level, engenharias)",
+      "estado": "OK",
+      "evidencia": "p. 7, Tabela 2 (resultados por nível); p. 8: \"The results obtained for each level and the comparison of both levels in terms of learning effect are discussed below\"",
+      "obs": "Frequência de uso do ChatGPT foi coletada (Tabela 1, p. 7), mas usada apenas para descrever a amostra."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "Ganhos positivos nos dois níveis; ganho médio ligeiramente maior no In-depth level (5.48) que no Entry level (4.88), e pré-teste mais baixo no In-depth level, que os autores atribuem possivelmente ao tamanho da amostra; os autores concluem impacto positivo 'regardless of their initial level of knowledge'; estudantes avançados usaram o ChatGPT com autonomia, enquanto o grupo de entrada precisou de ajuda para gerar prompts; o grupo de entrada achou a ferramenta mais útil (percepção)",
+      "estado": "OK",
+      "evidencia": "p. 8: \"ChatGPT has a significant positive impact on student learning outcomes, regardless of their initial level of knowledge\"; \"students in the advanced group were able to follow the exercise with complete autonomy, without needing help to learn how to use ChatGPT\"",
+      "obs": "Comparação apenas descritiva, sem teste estatístico. Na p. 8 o texto fala em 'intermediate group' ao se referir ao grupo que precisou de ajuda, provavelmente o Entry level."
+    }
+  },
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

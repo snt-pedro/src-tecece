@@ -1,0 +1,42 @@
+{
+  "artigo": "53",
+  "arquivo": "53-Learning Programming with Generative AI A Pre-University Pilot Study.pdf",
+  "titulo": "Learning Programming with Generative AI: A Pre-University Pilot Study",
+  "leitura": {
+    "paginas": 5,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {"estado": "SUFICIENTE", "localizacao": "p. 27, Abstract; p. 28, Seção II.A", "trecho": "This research examines students' experiences with ChatGPT-4 and Microsoft Copilot in programming education.", "obs": ""},
+    "Versão ou variante": {"estado": "INCOMPLETO", "localizacao": "p. 27, Abstract; p. 28, Seção I", "trecho": "Copilot is developed by GitHub in partnership with OpenAI, which is intended to support programming.", "obs": "ChatGPT-4 identifica a variante; para o Copilot não há versão/modelo, e o texto oscila entre 'Microsoft Copilot' e a descrição do GitHub Copilot."},
+    "Tarefa pedagógica": {"estado": "SUFICIENTE", "localizacao": "p. 28, Seção II.A e II.B (Programming exercises)", "trecho": "students were guided to use the GenAI assistants for code generations, code explanations, debugging guidance, and code completions.", "obs": ""},
+    "Nível de ensino": {"estado": "AMBIGUO", "localizacao": "p. 28, Seção II.A", "trecho": "A total of 148 pre-university students were enrolled in a MATLAB programming course during a 10-week semester in 2024.", "obs": "'Pre-university' (curso oferecido na universidade, Malásia) não se encaixa diretamente nas categorias da LDB; pode ser lido como Ensino Médio ou como programa preparatório de Educação Superior."},
+    "Disciplina ou contexto": {"estado": "SUFICIENTE", "localizacao": "p. 28, Seção II.A", "trecho": "enrolled in a MATLAB programming course during a 10-week semester in 2024. All the participants were at beginner level", "obs": ""},
+    "Benefícios reportados": {"estado": "SUFICIENTE", "localizacao": "p. 29, Seção III.B; p. 30, Seção IV", "trecho": "Code generation: time saving, quality coding, clear explanation, error free.", "obs": ""},
+    "Limitações reportadas": {"estado": "SUFICIENTE", "localizacao": "p. 29, Seção III.B (Bug Fixing, Partial Code Completion); p. 30, Seção IV", "trecho": "sometimes the information can be unreliable as sometimes ChatGPT-4 is wrong", "obs": "Também: explicações excessivamente detalhadas, código incompatível com requisitos e conceitos fora do programa."},
+    "Avaliação de impacto": {"estado": "SUFICIENTE", "localizacao": "p. 28, Seção I (RQ1) e Seção III.A", "trecho": "RQ1: How does the use of ChatGPT-4 and Microsoft Copilot impact students' programming performance?", "obs": "Sim, mas mede desempenho em exercícios feitos com as ferramentas, comparando grupos por ferramenta; não há pré-teste nem grupo sem LLM."},
+    "Método de avaliação": {"estado": "AMBIGUO", "localizacao": "p. 28, Seção II.B e II.C", "trecho": "After conducting a normality test, the t-test or Kruskal-Wallis test was used to compare the groups.", "obs": "Não fica claro como os alunos foram alocados nos grupos (ChatGPT-4, Copilot, ambos), nem como as questões de múltipla escolha entram na medida; o texto diz 't-test or Kruskal-Wallis' e só relata Kruskal-Wallis."},
+    "Resultados reportados": {"estado": "SUFICIENTE", "localizacao": "p. 28, Tabelas I e II, Fig. 1, Seção III.A", "trecho": "indicated no statistically significant differences (p>0.05) across different experimental groups: CG: H = 0.126, p = 0.939", "obs": "Ranks médios e H/p por domínio; resultados das questões de múltipla escolha não aparecem separados."},
+    "Atividade do aprendiz mediada": {"estado": "SUFICIENTE", "localizacao": "p. 28, Seção II.B", "trecho": "The tasks were classified into four dimensions – code generation (CG), code explanation (CE), bug fixing (BF) and partial code completion (PC).", "obs": "Escrever código, explicar código, depurar e completar código."},
+    "Papel da LLM": {"estado": "SUFICIENTE", "localizacao": "p. 28, Seção II.A; p. 30, Seção IV", "trecho": "In pair programming, GenAI assistants represent the drivers in writing code, while program developers function as navigators", "obs": "Papéis de gerador de código, explicador e depurador; a metáfora driver/navigator aparece na discussão."},
+    "Grau de restrição": {"estado": "INCOMPLETO", "localizacao": "p. 28, Seção II.A", "trecho": "During the semester, students were guided to use the GenAI assistants for code generations, code explanations, debugging guidance, and code completions.", "obs": "Diz que houve orientação de uso, mas não descreve regras, limites ou instruções específicas; uso aparentemente livre."},
+    "Competência-alvo": {"estado": "AMBIGUO", "localizacao": "p. 28, Seção II.B; p. 30-31, Seção V", "trecho": "The findings underscore the importance of prompt engineering, and the skills required as a navigator.", "obs": "O estudo mede conhecimento de conceitos de programação; engenharia de prompt, pensamento crítico e metacognição aparecem como recomendações, não como competências trabalhadas na intervenção."},
+    "Mudança de conteúdo declarada": {"estado": "AMBIGUO", "localizacao": "p. 30, Seção V", "trecho": "Integrating prompting skills into both teacher professional development and curriculum is essential", "obs": "Só há recomendação de mudança curricular; o artigo não declara o que mudou no conteúdo do curso de MATLAB."},
+    "Mudança de avaliação declarada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei 'assessment', 'exam', 'grading' em Métodos, Discussão e Conclusão; não há menção a alteração no modo de avaliar os alunos por causa da LLM."},
+    "Dependência investigada": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei 'overreliance', 'dependence', 'reliance'; só aparece 'avoid overreliance on a single tool' (p. 30, Discussão) como recomendação, sem análise no estudo."},
+    "Desempenho medido sem LLM": {"estado": "SUFICIENTE", "localizacao": "p. 31, Seção V (limitações)", "trecho": "The final instance would be the absence of a control group as it would be unethical to disadvantage one group by restricting access to GenAI tools", "obs": "Valor negativo: não houve medida sem LLM; os exercícios foram feitos usando as ferramentas."},
+    "Retenção": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei pós-teste tardio ou follow-up de desempenho em Métodos e Resultados; dados coletados só ao fim do semestre, e o follow-up é apenas entrevista de percepção."},
+    "Fatores do estudante analisados": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Busquei análises por gênero, idade, experiência prévia ou proficiência; o artigo só descreve todos como iniciantes ('minimal or no prior knowledge'), sem usar isso como fator."},
+    "Efeito diferencial reportado": {"estado": "AUSENTE", "localizacao": "", "trecho": "", "obs": "Sem fatores do estudante analisados, não há efeito diferencial; as comparações são apenas entre ferramentas."}
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "LLMs claramente identificadas (ChatGPT-4 e Microsoft Copilot); versão do Copilot falta, mas é item complementar."},
+    "QP2": {"veredito": "PARCIAL", "justificativa": "Tarefas e contexto claros, mas 'pre-university' é ambíguo frente às categorias da LDB."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios e limitações descritos com detalhe nas entrevistas e na discussão."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Houve avaliação de desempenho com resultados estatísticos, mas o método (alocação dos grupos, papel das questões objetivas) é ambíguo."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Atividades e papel da LLM claros; grau de restrição só mencionado como 'guided', sem detalhes."},
+    "QP6": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Competências aparecem apenas como recomendações finais, não como alvo declarado da intervenção."},
+    "QP7": {"veredito": "PARCIAL", "justificativa": "Artigo declara não ter grupo sem LLM (resposta negativa clara), mas não investiga dependência."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Nenhum fator prévio do estudante é analisado como moderador."}
+  }
+}

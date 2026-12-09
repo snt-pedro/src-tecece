@@ -1,0 +1,171 @@
+{
+  "artigo": "61",
+  "arquivo": "61-The effectiveness of ChatGPT in assisting high school students in programming learning evidence from a quasi-experimental research.pdf",
+  "titulo": "The effectiveness of ChatGPT in assisting high school students in programming learning: evidence from a quasi-experimental research",
+  "leitura": {
+    "paginas": 19,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 do PDF (p. 3731), Experimental design",
+      "trecho": "the experimental group engaged with ChatGPT for programming support regarding issues such as syntax, example provision, and code verification",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 3 do PDF (p. 3727), Introduction; p. 7 (p. 3731), Experimental design",
+      "trecho": "Recently, Generative AI \"ChatGPT,\" initially introduced as a chatbot ... possessing over 175 billion parameters",
+      "obs": "O artigo só diz 'ChatGPT'. A menção a 175 bilhões de parâmetros está na introdução, como descrição geral, e não identifica a versão/modelo usado no experimento."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7-8 do PDF (p. 3731-3732), Experimental design",
+      "trecho": "using ChatGPT as a virtual teaching assistant, primarily assisting with syntax clarification, debugging, and providing conceptual explanations",
+      "obs": "Apoio à prática de programação em aula expositiva (exercícios, exemplos, verificação de código)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6 do PDF (p. 3730), Participant; p. 8 (p. 3732), Figura 1",
+      "trecho": "This study involved 153 s-grade students in six classes at a senior high school for girls in northern Taiwan.",
+      "obs": "Ensino Médio (2º ano do senior high school, Taiwan; Figura 1: 'second year of high school')."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6 do PDF (p. 3730), Instruments/Learning achievement; p. 8 (p. 3732), Figura 1",
+      "trecho": "The programming language employed in this study is C++.",
+      "obs": "Ensino de programação introdutória em C++ (Figura 1: 'Introduction to C++ fundamentals'), em turmas de educação geral, escola feminina."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10 do PDF (p. 3734), Results – Semi-structured interview",
+      "trecho": "some students reported that ChatGPT was helpful because it was \"always available\" and \"convenient and flexible.\"",
+      "obs": "Benefícios vêm só de percepções qualitativas (6 de 11 entrevistados); os resultados quantitativos foram desfavoráveis ao ChatGPT."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10 do PDF (p. 3734), Semi-structured interview e Discussion; p. 11 (p. 3735)",
+      "trecho": "others found ChatGPT to be unhelpful because \"occasionally there are mistakes,\" and \"it usually changes its answer right away, when asked 'Are you sure?'\"",
+      "obs": "Também: menor flow, autoeficácia e desempenho no grupo com ChatGPT; respostas difíceis de entender; necessidade de repetir pedidos."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 do PDF (p. 3728), RQ3; p. 9-10 (p. 3733-3734), Results",
+      "trecho": "RQ3: Does using ChatGPT enhance HS students' programming learning achievement?",
+      "obs": "Sim: quase-experimento com grupo controle."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6 do PDF (p. 3730), Learning achievement; p. 9 (p. 3733), Results",
+      "trecho": "This study assessed learning achievement using a pre-test and post-test, each comprising three tasks, designed by a high school teacher and a professor",
+      "obs": "Pré/pós-teste de programação (100 min), questionários de flow e autoeficácia, MANCOVA/ANCOVA com pré-teste como covariável e entrevistas semiestruturadas."
+    },
+    "Resultados reportados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 9 do PDF (p. 3733), Tabelas 1, 2 e 3; p. 6 (p. 3730), Participant; p. 8 (p. 3732), Figura 1",
+      "trecho": "students in the EG demonstrated significantly lower learning achievement than students in the CG (F = 3.96, p = .048)",
+      "obs": "Direção dos resultados é clara, mas há inconsistências internas: o texto diz EG n = 77 e CG n = 76, enquanto a Figura 1 e a Tabela 1 dão CG n = 77 e EG n = 76; os valores F da Tabela 2 (28.32; 53.0; 4.36) diferem dos da Tabela 3 (9.20; 15.78; 3.96) para os mesmos efeitos de grupo. Requer revisão humana."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7-8 do PDF (p. 3731-3732), Experimental design",
+      "trecho": "primarily assisting with syntax clarification, debugging, and providing conceptual explanations",
+      "obs": "Escrever código (sintaxe, exemplos), depurar, verificar código, compreender conceitos."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 do PDF (p. 3731), Experimental design",
+      "trecho": "using ChatGPT as a virtual teaching assistant",
+      "obs": "Assistente de ensino/tutor virtual."
+    },
+    "Grau de restrição": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 7 do PDF (p. 3731), Experimental design; p. 11 (p. 3735), Discussion",
+      "trecho": "the experimental group engaged with ChatGPT for programming support regarding issues such as syntax, example provision, and code verification",
+      "obs": "O artigo indica o escopo pretendido do uso, mas não descreve regras, instruções de uso ou proibições; entrevistas sugerem uso livre ('it gave me direct answers'). Pode ser lido como uso orientado ou livre."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 6 do PDF (p. 3730), Instruments/Learning achievement; p. 4 (p. 3728), RQs",
+      "trecho": "It evaluates whether students can construct accurate programs to address specific problems, assess the performance of their programs, and determine their readability and modularity.",
+      "obs": "Proficiência em programação (C++), além de autoeficácia e experiência de flow como construtos afetivos."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8 do PDF (p. 3732), Experimental design",
+      "trecho": "received identical materials, and completed the same weekly assignments within the same curriculum, with the primary difference being the additional use of ChatGPT",
+      "obs": "Valor negativo: não houve mudança de conteúdo. O modelo G–P–T (p. 13, Fig. 3) e a sugestão de rever o escopo de CT são propostas futuras, não mudanças aplicadas."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 8 do PDF (p. 3732), Experimental design; p. 12 (p. 3736), Discussion",
+      "trecho": "we can ensure a fair comparison of learning achievement between the two student groups when subjected to post-tests of the same difficulty level",
+      "obs": "Não há declaração explícita sobre mudança na forma de avaliar; infere-se que não houve (mesmo pós-teste e mesmas tarefas para ambos os grupos), mas o artigo não trata do tema diretamente."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 11 do PDF (p. 3735), Discussion – ChatGPT use in self-efficacy",
+      "trecho": "As ChatGPT consistently produces solutions, learners may be prone to attribute their learning success to AI, undermining their self-efficacy",
+      "obs": "Dependência não foi objetivo nem variável medida; aparece como interpretação post hoc da queda de autoeficácia, apoiada em falas de entrevista ('Though it gave me direct answers, I lacked the process of thinking'). Conservadoramente AMBIGUO."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7-8 do PDF (p. 3731-3732), Experimental design e Figura 1; p. 9 (p. 3733), Tabela 3",
+      "trecho": "In the second three-week phase, the control group continued the conventional approach, while the experimental group engaged with ChatGPT",
+      "obs": "Há grupo de controle sem LLM com pós-teste final (100 min). O artigo não informa se o grupo experimental podia usar o ChatGPT durante o pós-teste."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8 do PDF (p. 3732), Figura 1 e Experimental design",
+      "trecho": "Posttests and post-questionnaires were administered after this phase.",
+      "obs": "Valor negativo: o procedimento termina no pós-teste imediato; não há pós-teste tardio nem follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 9 do PDF (p. 3733), Results; p. 13-14 (p. 3737-3738), Limitations and Future Works",
+      "trecho": "pre-test scores for flow, self-efficacy, and learning achievement were used as covariates to analyze differences between these three variables on the post-test",
+      "obs": "Proficiência prévia entra só como covariável de controle, não como moderador; amostra só de meninas (gênero constante). Diversidade de backgrounds é citada apenas como pesquisa futura."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei análises por subgrupo, interação ou moderação (nível prévio, gênero, experiência) em Results, Tabelas 1–3 e Discussion; não há. Diferenças de background só aparecem nos trabalhos futuros (p. 14, p. 3738)."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "A LLM (ChatGPT) é identificada claramente; a versão não é informada, mas é item complementar."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (assistente virtual para sintaxe, depuração e explicações), nível (Ensino Médio, 2º ano) e contexto (C++ introdutório) são explícitos."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios e limitações são reportados nas entrevistas e nos resultados quantitativos."
+    },
+    "QP4": {
+      "veredito": "PARCIAL",
+      "justificativa": "Há avaliação de impacto com método claro (quase-experimento, ANCOVA), mas os resultados têm inconsistências internas (tamanhos dos grupos e valores F entre Tabelas 2 e 3)."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Atividades mediadas e papel da LLM são claros; o grau de restrição do uso não é descrito."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competência-alvo (proficiência em programação, além de autoeficácia e flow) é explícita; o artigo declara currículo e materiais idênticos, sem mudança de conteúdo; mudança de avaliação só é inferível."
+    },
+    "QP7": {
+      "veredito": "PARCIAL",
+      "justificativa": "Há grupo de controle sem LLM no pós-teste, mas a dependência só aparece como interpretação post hoc, sem investigação explícita; não há medida de retenção."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Características prévias só entram como covariáveis de controle; não há análise de moderação nem efeito diferencial."
+    }
+  }
+}

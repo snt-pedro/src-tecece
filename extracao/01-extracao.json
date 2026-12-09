@@ -1,0 +1,193 @@
+{
+ "artigo": "01",
+ "arquivo": "1-A_Comparative_Study_on_the_Effectiveness_of_Generative_AI_Tools_and_Pair_Programming_in_College_Students_Programming_Learning.pdf",
+ "campos": {
+  "Título": {
+   "valor": "A Comparative Study on the Effectiveness of Generative AI Tools and Pair Programming in College Students' Programming Learning",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Autores": {
+   "valor": "He, H.; Li, X.",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": "Nomes completos: Hui He, Xing Li (Jianghan University)"
+  },
+  "Ano": {
+   "valor": "2025",
+   "estado": "OK",
+   "evidencia": "p. 1: \"2025 the 10th International Conference on Distance Education and Learning\"",
+   "obs": ""
+  },
+  "Veículo": {
+   "valor": "2025 10th International Conference on Distance Education and Learning (ICDEL), IEEE",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Tipo de estudo": {
+   "valor": "quase-experimento",
+   "estado": "OK",
+   "evidencia": "p. 1, Resumo; p. 2, Seção III.A: \"adopted a quasi-experimental design\"",
+   "obs": "Duas turmas intactas, sem randomização individual; o resumo diz 'randomly assigned' às condições (turmas), mas o desenho é quase-experimental."
+  },
+  "LLM utilizada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Fig. 1 mostra logos de LLMs, mas o texto não nomeia modelo nem ferramenta.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+    "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "Ferramenta de IA generativa baseada em LLM (não nomeada)"
+   }
+  },
+  "Versão ou variante": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "O texto não informa modelo nem versão."
+  },
+  "Tarefa pedagógica": {
+   "valor": "Perguntas e respostas sobre conhecimento (conceitos e algoritmos); correção de erros e depuração de código; interpretação de código com exemplos",
+   "estado": "OK",
+   "evidencia": "p. 2, Seção III.B: \"Knowledge Q&A... Code error correction and debugging... code interpretation and providing examples\"",
+   "obs": ""
+  },
+  "Nível de ensino": {
+   "valor": "Educação Superior – graduação",
+   "estado": "OK",
+   "evidencia": "p. 2, Seção III.A / p. 3, IV.A: \"80 undergraduate students\"",
+   "obs": "Termo original: undergraduate / college students."
+  },
+  "Disciplina ou contexto": {
+   "valor": "Curso de programação em linguagem C (curso de Digital Media Technology, universidade em Wuhan); N=80 (IA n=38; pareamento n=42); 8 semanas, 90 min por semana",
+   "estado": "OK",
+   "evidencia": "p. 2-3, Seções III.A e III.B: \"entire experiment lasted for 8 weeks, with 90 minutes\"",
+   "obs": ""
+  },
+  "Benefícios reportados": {
+   "valor": "[medido] melhor desempenho de aprendizagem (pós-teste 34.34 vs 25.47); [medido] maior autoeficácia (3.63 vs 3.19); [medido] maior interesse (3.54 vs 3.22); [percebido pelos autores] feedback imediato e personalizado, redução da frustração",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção V: \"AI tools to assist learning has a significant positive impact on students' programming ability, programming interest and self-efficacy\"",
+   "obs": "Explicações do mecanismo (feedback imediato, frustração) são atribuídas pelos autores, sem medição direta."
+  },
+  "Limitações reportadas": {
+   "valor": "[estudo] possível efeito de novidade que pode diminuir com o tempo; [estudo] escopo restrito a um curso de C em uma universidade, limitando generalização; [estudo] necessidade de estudos longitudinais",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção V: \"the observed improvements may be influenced by the novelty effect\"",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "valor": "Sim — desempenho em pré e pós-teste de programação, além de autoeficácia e interesse",
+   "estado": "OK",
+   "evidencia": "p. 3, Seção IV.B: \"post-test score ... significantly greater than the pre-test score (t=-6.478, p<0.001)\"",
+   "obs": ""
+  },
+  "Método de avaliação": {
+   "valor": "Quase-experimento com grupo de IA e grupo de pareamento humano; pré e pós-teste de proficiência (9 questões de múltipla escolha + 1 questão de programação, 50 pontos); questionários Likert de 5 pontos de autoeficácia e interesse; t pareado, t independente, ANCOVA",
+   "estado": "OK",
+   "evidencia": "p. 3, Seção III.C: \"9 multiple-choice questions and 1 programming question, with a total score of 50 points\"",
+   "obs": ""
+  },
+  "Resultados reportados": {
+   "valor": "Positivo. Desempenho: grupo IA 24.34 (SD 5.83) para 34.34 (SD 8.31); grupo PP 25.59 (SD 5.86) para 25.47 (SD 6.02); t pareado IA t=-6.478 p<0.001, PP t=0.087 p>0.05; diferença entre grupos no pós-teste t=5.496 p<0.001. Interesse: IA 3.54 (SD 0.36) vs PP 3.22 (SD 0.30), ANCOVA p<0.001, η²=0.171. Autoeficácia: IA 3.63 (SD 0.18) vs PP 3.19 (SD 0.22), F(1,77)=101.17 p<0.001, η²=0.575.",
+   "estado": "OK",
+   "evidencia": "p. 3-4, Tabelas I-III",
+   "obs": "A tabela I mostra diferença de 0.16 para PP, conforme impresso. No texto, o parágrafo sob 'C. Programming Interest' fala em autoeficácia (provável erro de redação); os números 3.54 vs 3.22 pertencem ao interesse (Tabela II)."
+  },
+  "Atividade do aprendiz mediada": {
+   "valor": "compreensão do problema (conhecimento básico/conceitos); escrita de código (apoio ao design); depuração; explicação/compreensão de código",
+   "estado": "OK",
+   "evidencia": "p. 3, Fig. 2: \"Use AI to understand the basic knowledge... assist in code design... assist in debugging code\"",
+   "obs": ""
+  },
+  "Papel da LLM": {
+   "valor": "Parceiro virtual (par de programação com IA): tutor de perguntas e respostas, corretor/depurador e explicador de código",
+   "estado": "OK",
+   "evidencia": "p. 2, Seção III.B: \"the AI virtual partner provides support in three major modules\"",
+   "obs": ""
+  },
+  "Grau de restrição": {
+   "valor": "restrito",
+   "estado": "OK",
+   "evidencia": "p. 2, Seção III.B: \"a refined hierarchical guidance strategy was innovatively introduced\"",
+   "obs": "Ferramenta com três módulos de orientação hierárquica, projetada para evitar respostas completas (II.B); porém não é detalhado se há bloqueio de código. Aos alunos restou escrever o código inicial, testar e depurar com apoio da IA; os alunos tiveram familiarização com a ferramenta na 1ª semana.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "restrito"
+   }
+  },
+  "Competência-alvo": {
+   "valor": "Habilidade de programação (desempenho), autoeficácia em programação e interesse em aprendizagem de programação",
+   "estado": "OK",
+   "evidencia": "p. 1, Resumo: \"students' academic performance, self-efficacy, and learning interest\"",
+   "obs": ""
+  },
+  "Mudança de conteúdo declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há declaração de mudança de conteúdo."
+  },
+  "Mudança de avaliação declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há declaração de mudança no método de avaliar estudantes."
+  },
+  "Dependência investigada": {
+   "valor": "Sim [citada] — mencionada apenas como motivação",
+   "estado": "OK",
+   "evidencia": "p. 2, Seção II.B: \"students directly receive complete answers... excessive reliance on AI and weakens learners' willingness to explore independently\"",
+   "obs": "Citada na revisão de literatura para justificar a estratégia hierárquica; não foi medida.",
+   "revisao": {
+    "data": "2026-11-05",
+    "estado_anterior": "OK",
+    "valor_anterior": "Não — mencionada apenas como motivação",
+    "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+   }
+  },
+  "Desempenho medido sem LLM": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "O artigo não diz se o pós-teste foi feito com ou sem a IA. Embora o grupo de pareamento humano seja comparação, o grupo PP também não usou LLM, mas o grupo IA não é medido sem LLM de forma explícita.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+    "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Não — pós-teste de programação aplicado sem informação de acesso à LLM"
+   }
+  },
+  "Retenção": {
+   "valor": "Não — pós-teste na semana 8, imediatamente após a intervenção",
+   "estado": "OK",
+   "evidencia": "p. 3, Fig. 2: \"Week 8 Learning Performance Post-Test\"",
+   "obs": "Autores recomendam estudos longitudinais (p. 4)."
+  },
+  "Fatores do estudante analisados": {
+   "valor": "Nenhum",
+   "estado": "OK",
+   "evidencia": "p. 3, Seções IV.A-D",
+   "obs": "Pré-teste de proficiência, autoeficácia e interesse foram usados como covariáveis na ANCOVA (controle) e para homogeneidade de grupos; não houve análise por subgrupos de estudantes."
+  },
+  "Efeito diferencial reportado": {
+   "valor": "NÃO SE APLICA",
+   "estado": "NÃO SE APLICA",
+   "evidencia": "",
+   "obs": "Nenhum fator do estudante analisado para efeito diferencial."
+  }
+ },
+ "leitura": {
+  "paginas": 5,
+  "tabelas_ou_figuras_ilegiveis": []
+ }
+}

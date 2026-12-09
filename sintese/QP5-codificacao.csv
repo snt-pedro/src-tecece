@@ -1,0 +1,653 @@
+artigo;campo;valor_original;categoria
+01;Atividade do aprendiz mediada;"compreensão do problema (conhecimento básico/conceitos); escrita de código (apoio ao design); depuração; explicação/compreensão de código";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+01;Atividade do aprendiz mediada;"compreensão do problema (conhecimento básico/conceitos); escrita de código (apoio ao design); depuração; explicação/compreensão de código";Escrita de código
+01;Atividade do aprendiz mediada;"compreensão do problema (conhecimento básico/conceitos); escrita de código (apoio ao design); depuração; explicação/compreensão de código";Depuração
+01;Atividade do aprendiz mediada;"compreensão do problema (conhecimento básico/conceitos); escrita de código (apoio ao design); depuração; explicação/compreensão de código";Explicação/compreensão de código
+01;Papel da LLM;Parceiro virtual (par de programação com IA): tutor de perguntas e respostas, corretor/depurador e explicador de código;"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+01;Papel da LLM;Parceiro virtual (par de programação com IA): tutor de perguntas e respostas, corretor/depurador e explicador de código;Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+01;Papel da LLM;Parceiro virtual (par de programação com IA): tutor de perguntas e respostas, corretor/depurador e explicador de código;Dar dicas ou passos graduais, sem a solução
+01;Grau de restrição;restrito;restrito
+01;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+01;Grau de restrição (obs: o que restou ao aluno);"Ferramenta com três módulos de orientação hierárquica, projetada para evitar respostas completas (II.B); porém não é detalhado se há bloqueio de código. Aos alunos restou escrever o código inicial, testar e depurar com apoio da IA; os alunos tiveram familiarização com a ferramenta na 1ª semana.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+01;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+02;Atividade do aprendiz mediada;NÃO INFORMADO;NÃO INFORMADO
+02;Papel da LLM;"Mediador cognitivo / colaborador (""cognitive mediator""); ferramenta de baixo código que entrega resultado imediato (análise de sentimentos pré-configurada); professor como facilitador da colaboração humano-IA";Outro (aluno simulado, membro de equipe, mediador, tradutor de mídia)
+02;Grau de restrição;orientado;orientado
+02;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+02;Grau de restrição (obs: o que restou ao aluno);Uso guiado pelo professor: código mínimo (<=10 linhas) em ambiente pré-configurado, 'primeiro rodar, depois entender', log obrigatório de interações, proibição de cópia sem compreensão e verificação oral. Ao aluno cabe executar/modificar o código, formular perguntas à IA, registrar modificações e justificá-las e apresentar oralmente a lógica. Classificação inferida.;Revisa, integra ou corrige código gerado pela LLM
+02;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+03;Atividade do aprendiz mediada;"planejamento/decomposição; depuração; reflexão/metacognição; explicação/compreensão de código; compreensão do problema";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+03;Atividade do aprendiz mediada;"planejamento/decomposição; depuração; reflexão/metacognição; explicação/compreensão de código; compreensão do problema";Planejamento/decomposição (plano, algoritmo, design)
+03;Atividade do aprendiz mediada;"planejamento/decomposição; depuração; reflexão/metacognição; explicação/compreensão de código; compreensão do problema";Depuração
+03;Atividade do aprendiz mediada;"planejamento/decomposição; depuração; reflexão/metacognição; explicação/compreensão de código; compreensão do problema";Explicação/compreensão de código
+03;Atividade do aprendiz mediada;"planejamento/decomposição; depuração; reflexão/metacognição; explicação/compreensão de código; compreensão do problema";Reflexão/metacognição
+03;Papel da LLM;"Conbot: assistente de perguntas e respostas / professor de programação virtual (todos os grupos); Xiaotongbao: coach metacognitivo adaptativo (grupo AMS)";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+03;Papel da LLM;"Conbot: assistente de perguntas e respostas / professor de programação virtual (todos os grupos); Xiaotongbao: coach metacognitivo adaptativo (grupo AMS)";Questionar (socrático, coach metacognitivo, perguntas-guia)
+03;Grau de restrição;restrito;restrito
+03;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+03;Grau de restrição (obs: o que restou ao aluno);"Agentes configurados (papel, restrições, base de conhecimento, prompts em momentos definidos por comportamento); alunos treinados previamente. O aluno escreve o código no Scratch e responde às perguntas de planejamento, monitoramento e ajuste; a LLM só orienta e explica, sem entregar solução.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+03;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+04;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; planejamento/decomposição (recomendações algorítmicas)";Planejamento/decomposição (plano, algoritmo, design)
+04;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; planejamento/decomposição (recomendações algorítmicas)";Escrita de código
+04;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; planejamento/decomposição (recomendações algorítmicas)";Depuração
+04;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; planejamento/decomposição (recomendações algorítmicas)";Explicação/compreensão de código
+04;Papel da LLM;Assistente de ensino (teaching assistant) virtual: tutor/apoio à depuração e explicação conceitual;"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+04;Papel da LLM;Assistente de ensino (teaching assistant) virtual: tutor/apoio à depuração e explicação conceitual;Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+04;Grau de restrição;restrito;restrito
+04;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+04;Grau de restrição (obs: o que restou ao aluno);"Plataforma própria com prompt de papel e prompts de recuperação de estado (código, erros, estado do agente). O aluno escreve e testa o código na simulação; a LLM orienta, depura e explica. O texto não afirma que a LLM não entrega código, apenas que é pedagógica e passo a passo. Avaliação final com assistente desativado (p. 207).";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+04;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+05;Atividade do aprendiz mediada;"escrita de código; depuração; revisão/refatoração; explicação/compreensão de código; compreensão do problema; planejamento/decomposição";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+05;Atividade do aprendiz mediada;"escrita de código; depuração; revisão/refatoração; explicação/compreensão de código; compreensão do problema; planejamento/decomposição";Planejamento/decomposição (plano, algoritmo, design)
+05;Atividade do aprendiz mediada;"escrita de código; depuração; revisão/refatoração; explicação/compreensão de código; compreensão do problema; planejamento/decomposição";Escrita de código
+05;Atividade do aprendiz mediada;"escrita de código; depuração; revisão/refatoração; explicação/compreensão de código; compreensão do problema; planejamento/decomposição";Depuração
+05;Atividade do aprendiz mediada;"escrita de código; depuração; revisão/refatoração; explicação/compreensão de código; compreensão do problema; planejamento/decomposição";Explicação/compreensão de código
+05;Atividade do aprendiz mediada;"escrita de código; depuração; revisão/refatoração; explicação/compreensão de código; compreensão do problema; planejamento/decomposição";Revisão/refatoração
+05;Papel da LLM;"Assistente de programação sob demanda: gerador de código, apoio à revisão/depuração, explicador; nas sessões 2 e 3 buscado como parceiro colaborativo (hints, revisão de código do aluno)";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+05;Papel da LLM;"Assistente de programação sob demanda: gerador de código, apoio à revisão/depuração, explicador; nas sessões 2 e 3 buscado como parceiro colaborativo (hints, revisão de código do aluno)";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+05;Papel da LLM;"Assistente de programação sob demanda: gerador de código, apoio à revisão/depuração, explicador; nas sessões 2 e 3 buscado como parceiro colaborativo (hints, revisão de código do aluno)";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+05;Papel da LLM;"Assistente de programação sob demanda: gerador de código, apoio à revisão/depuração, explicador; nas sessões 2 e 3 buscado como parceiro colaborativo (hints, revisão de código do aluno)";Dar dicas ou passos graduais, sem a solução
+05;Grau de restrição;"livre (sessão 1); orientado (sessões 2 e 3)";orientado
+05;Grau de restrição;"livre (sessão 1); orientado (sessões 2 e 3)";livre
+05;Grau de restrição;"livre (sessão 1); orientado (sessões 2 e 3)";grau mais restrito entre os braços com LLM: orientado
+05;Grau de restrição (obs: o que restou ao aluno);"Sessão 1: sem restrição ou orientação. Sessão 2: treinamento de 20 min em prompts. Sessão 3: guia de laboratório com prompts de exemplo; estudantes livres para usar ou não os exemplos. Ao aluno cabia resolver a tarefa de programação em Python (sem restrição de entrega de código pela LLM) e responder pós-teste sem ChatGPT.";Varia por aluno (uso livre: de escrever tudo a colar a resposta)
+05;Forma de contato (dimensão extra);"livre (sessão 1); orientado (sessões 2 e 3)";Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+05;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+06;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código";Escrita de código
+06;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código";Depuração
+06;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código";Explicação/compreensão de código
+06;Papel da LLM;Assistente/'outro mais conhecedor' (ZPD) e gerador de código/soluções, de uso autodirigido;Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+06;Grau de restrição;livre;livre
+06;Grau de restrição;livre;grau mais restrito entre os braços com LLM: livre
+06;Grau de restrição (obs: o que restou ao aluno);"Uso livre de ChatGPT e Internet por 50 min, sem instruções de uso. Os alunos podiam rodar o código e testar em ambiente da escola. Ao aluno cabia decidir se e como usar o ChatGPT; muitos colaram a tarefa e submeteram a resposta com poucas edições (p. 15).";Varia por aluno (uso livre: de escrever tudo a colar a resposta)
+06;Forma de contato (dimensão extra);livre;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+06;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+07;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição; explicação/compreensão de código";Planejamento/decomposição (plano, algoritmo, design)
+07;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição; explicação/compreensão de código";Escrita de código
+07;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição; explicação/compreensão de código";Depuração
+07;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição; explicação/compreensão de código";Teste
+07;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição; explicação/compreensão de código";Explicação/compreensão de código
+07;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição; explicação/compreensão de código";Reflexão/metacognição
+07;Papel da LLM;Assistente de programação sob demanda (ChatGPT) usado como andaime cognitivo/par de diálogo, com roteiro Plan-Monitor-Reflect no grupo experimental;Assistente geral sob demanda, sem papel específico descrito
+07;Grau de restrição;"orientado (grupo experimental); livre (grupo controle)";orientado
+07;Grau de restrição;"orientado (grupo experimental); livre (grupo controle)";livre
+07;Grau de restrição;"orientado (grupo experimental); livre (grupo controle)";grau mais restrito entre os braços com LLM: orientado
+07;Grau de restrição (obs: o que restou ao aluno);"O ChatGPT não foi configurado nem limitado; o experimental recebeu treinamento e scaffolding com redução gradual de apoio do instrutor. O aluno escreve os prompts, verifica e revisa as saídas, justifica revisões e finaliza soluções (semana 6: projeto independente).";Revisa, integra ou corrige código gerado pela LLM
+07;Forma de contato (dimensão extra);"orientado (grupo experimental); livre (grupo controle)";Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+08;Atividade do aprendiz mediada;NÃO INFORMADO;NÃO INFORMADO
+08;Papel da LLM;NÃO INFORMADO;NÃO INFORMADO
+08;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+08;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+08;Grau de restrição (obs: o que restou ao aluno);"Não há descrição de restrições ou orientação sobre o uso; o aluno resolveu a questão do teste intermediário com a ferramenta disponível. O que restou ao aluno não é descrito.";Não descrito
+08;Forma de contato (dimensão extra);NÃO INFORMADO;Não descrito
+09;Atividade do aprendiz mediada;NÃO INFORMADO;NÃO INFORMADO
+09;Papel da LLM;NÃO INFORMADO;NÃO INFORMADO
+09;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+09;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+09;Grau de restrição (obs: o que restou ao aluno);"O artigo não descreve como os alunos usaram ou foram orientados a usar o ChatGPT; as estratégias de uso orientado (Conceptual Explorers, aula invertida) são recomendações futuras, não implementadas.";Não descrito
+09;Forma de contato (dimensão extra);NÃO INFORMADO;Não descrito
+12;Atividade do aprendiz mediada;NÃO INFORMADO;NÃO INFORMADO
+12;Papel da LLM;Par/colega virtual (virtual peer) de estudo e fonte de informação, com o professor como mediador;"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+12;Grau de restrição;orientado;orientado
+12;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+12;Grau de restrição (obs: o que restou ao aluno);"Não há configuração do ChatGPT nem roteiro de prompts descritos; a única restrição é a mediação do professor, que validava interações e intervinha quando faltavam habilidades básicas ou a IA falhava. O que restou ao aluno: realizar as atividades e avaliações individualmente, formular perguntas ao ChatGPT e interpretar as respostas. As avaliações foram individuais, sem materiais de referência ou ajuda externa (p. 4, Seção III.F).";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+12;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+13;Atividade do aprendiz mediada;"escrita de código; depuração (segundo a percepção dos alunos)";Escrita de código
+13;Atividade do aprendiz mediada;"escrita de código; depuração (segundo a percepção dos alunos)";Depuração
+13;Papel da LLM;NÃO INFORMADO;NÃO INFORMADO
+13;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+13;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+13;Grau de restrição (obs: o que restou ao aluno);"Não há descrição de configuração, roteiro de prompts ou restrições; o aluno poderia usar o ChatGPT à vontade nas tarefas. O que restou ao aluno não é detalhado.";Não descrito
+13;Forma de contato (dimensão extra);NÃO INFORMADO;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+13;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+14;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração (otimização); planejamento/decomposição (ideias para começar o projeto, design); compreensão do problema (uso como recurso para conceitos)";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+14;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração (otimização); planejamento/decomposição (ideias para começar o projeto, design); compreensão do problema (uso como recurso para conceitos)";Planejamento/decomposição (plano, algoritmo, design)
+14;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração (otimização); planejamento/decomposição (ideias para começar o projeto, design); compreensão do problema (uso como recurso para conceitos)";Escrita de código
+14;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração (otimização); planejamento/decomposição (ideias para começar o projeto, design); compreensão do problema (uso como recurso para conceitos)";Depuração
+14;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração (otimização); planejamento/decomposição (ideias para começar o projeto, design); compreensão do problema (uso como recurso para conceitos)";Explicação/compreensão de código
+14;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração (otimização); planejamento/decomposição (ideias para começar o projeto, design); compreensão do problema (uso como recurso para conceitos)";Revisão/refatoração
+14;Papel da LLM;NÃO INFORMADO;NÃO INFORMADO
+14;Grau de restrição;"orientado (Estudo 1); livre (Estudo 2)";orientado
+14;Grau de restrição;"orientado (Estudo 1); livre (Estudo 2)";livre
+14;Grau de restrição;"orientado (Estudo 1); livre (Estudo 2)";grau mais restrito entre os braços com LLM: orientado
+14;Grau de restrição (obs: o que restou ao aluno);Estudo 1: uso livre, sem restrição. Os alunos receberam instrução inicial sobre prompts e uso responsável (leve orientação). Estudo 2: acesso à versão gratuita padrão e livre, alternando com condição sem ChatGPT. O aluno desenvolvia o projeto inteiro, podendo aceitar código pronto da LLM.;Varia por aluno (uso livre: de escrever tudo a colar a resposta)
+14;Forma de contato (dimensão extra);"orientado (Estudo 1); livre (Estudo 2)";Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+14;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+15;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+15;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração";Escrita de código
+15;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração";Depuração
+15;Papel da LLM;assistente de suporte técnico (tradução de instruções, consulta de sintaxe e depuração);"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+15;Papel da LLM;assistente de suporte técnico (tradução de instruções, consulta de sintaxe e depuração);Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+15;Grau de restrição;orientado;orientado
+15;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+15;Grau de restrição (obs: o que restou ao aluno);"ChatGPT usado via portal web padrão, sem configuração. O professor orientava/monitorava o uso para suporte técnico; no EG2 o uso ocorria dentro de um ciclo SRL guiado pelo professor (plano de aprendizagem, tarefas, perguntas reflexivas). O aluno escrevia o código no NetBeans e resolvia as tarefas; o ChatGPT traduzia instruções, indicava sintaxe e ajudava a depurar. O artigo não diz se pedir soluções completas era proibido.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+15;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+16;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; explicação/compreensão de código; depuração";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+16;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; explicação/compreensão de código; depuração";Escrita de código
+16;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; explicação/compreensão de código; depuração";Depuração
+16;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; explicação/compreensão de código; depuração";Explicação/compreensão de código
+16;Papel da LLM;tutor/assistente de aprendizagem e 'companheiro' (par virtual) que explica conceitos e fornece exemplos de código;"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+16;Grau de restrição;livre;livre
+16;Grau de restrição;livre;grau mais restrito entre os braços com LLM: livre
+16;Grau de restrição (obs: o que restou ao aluno);"Estudantes usaram a versão gratuita do ChatGPT sem treinamento de prompts, apenas informados dos riscos de alucinação; em uma aula foi abordado o uso do ChatGPT (Fig. 1 referenciada, mas a figura trata de população escolar). Não está claro se havia restrições durante os quizzes (o texto diz que não recebiam assistência do ChatGPT durante os quizzes). O aluno escreve os scripts R e usa o ChatGPT como consulta.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+16;Forma de contato (dimensão extra);livre;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+17;Atividade do aprendiz mediada;"depuração; escrita de código; compreensão do problema/solução (leitura e ordenação de blocos)";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+17;Atividade do aprendiz mediada;"depuração; escrita de código; compreensão do problema/solução (leitura e ordenação de blocos)";Escrita de código
+17;Atividade do aprendiz mediada;"depuração; escrita de código; compreensão do problema/solução (leitura e ordenação de blocos)";Depuração
+17;Papel da LLM;"Gerador de solução corrigida e de blocos/distratores para puzzles Parsons personalizados (scaffolding); suporte/tutor sob demanda";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+17;Papel da LLM;"Gerador de solução corrigida e de blocos/distratores para puzzles Parsons personalizados (scaffolding); suporte/tutor sob demanda";Dar dicas ou passos graduais, sem a solução
+17;Grau de restrição;restrito;restrito
+17;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+17;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria com pipeline de validação; o aluno não recebe o código diretamente: precisa montar o puzzle (blocos, distratores) e só então copia a solução. Restou ao aluno ordenar blocos, resolver distratores e submeter. Na condição baseline, substitutivo (solução direta).";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+17;Forma de contato (dimensão extra);restrito;Acionamento sem conversa livre (botões, dicas ou relatório automáticos na ferramenta)
+18;Atividade do aprendiz mediada;"reflexão/metacognição; depuração";Depuração
+18;Atividade do aprendiz mediada;"reflexão/metacognição; depuração";Reflexão/metacognição
+18;Papel da LLM;Gerador de relatórios reflexivos/feedback personalizado sobre erros (avaliador/feedback);Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+18;Papel da LLM;Gerador de relatórios reflexivos/feedback personalizado sobre erros (avaliador/feedback);Dar dicas ou passos graduais, sem a solução
+18;Grau de restrição;restrito;restrito
+18;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+18;Grau de restrição (obs: o que restou ao aluno);"O aluno resolve os problemas sozinho; depois de concluir a lição, solicita o relatório com um botão e a LLM só analisa os erros registrados e dá dicas; sem interação livre com o ChatGPT.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+18;Forma de contato (dimensão extra);restrito;Acionamento sem conversa livre (botões, dicas ou relatório automáticos na ferramenta)
+19;Atividade do aprendiz mediada;"revisão/refatoração; depuração; reflexão/metacognição";Depuração
+19;Atividade do aprendiz mediada;"revisão/refatoração; depuração; reflexão/metacognição";Revisão/refatoração
+19;Atividade do aprendiz mediada;"revisão/refatoração; depuração; reflexão/metacognição";Reflexão/metacognição
+19;Papel da LLM;avaliador/feedback (geração de feedback sobre o código dos grupos, apresentado por personagem virtual em vídeo);Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+19;Grau de restrição;restrito;restrito
+19;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+19;Grau de restrição (obs: o que restou ao aluno);"Os estudantes não acessavam o ChatGPT; recebiam apenas o feedback gerado com prompt fixo (nota e sugestões por cinco dimensões). Restou ao aluno programar em grupo, ler o feedback e revisar o código. O artigo sugere que o uso era devido a restrição de política ('Due to policy restriction').";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+19;Forma de contato (dimensão extra);restrito;Indireto: a LLM é usada pelo professor/equipe e o aluno recebe o artefato
+20;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração (avaliação e refinamento de planos)";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+20;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração (avaliação e refinamento de planos)";Planejamento/decomposição (plano, algoritmo, design)
+20;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração (avaliação e refinamento de planos)";Escrita de código
+20;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração (avaliação e refinamento de planos)";Depuração
+20;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração (avaliação e refinamento de planos)";Revisão/refatoração
+20;Papel da LLM;Parceiro/colaborador e apoio a cada estágio do CIDI: questionador que promove reflexão (para experientes), fonte de perspectivas adicionais para planos (para novatos), guia do plano de desenvolvimento e fornecedor de trechos de código/explicações/depuração;Questionar (socrático, coach metacognitivo, perguntas-guia)
+20;Papel da LLM;Parceiro/colaborador e apoio a cada estágio do CIDI: questionador que promove reflexão (para experientes), fonte de perspectivas adicionais para planos (para novatos), guia do plano de desenvolvimento e fornecedor de trechos de código/explicações/depuração;Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+20;Papel da LLM;Parceiro/colaborador e apoio a cada estágio do CIDI: questionador que promove reflexão (para experientes), fonte de perspectivas adicionais para planos (para novatos), guia do plano de desenvolvimento e fornecedor de trechos de código/explicações/depuração;"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+20;Papel da LLM;Parceiro/colaborador e apoio a cada estágio do CIDI: questionador que promove reflexão (para experientes), fonte de perspectivas adicionais para planos (para novatos), guia do plano de desenvolvimento e fornecedor de trechos de código/explicações/depuração;Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+20;Grau de restrição;orientado;orientado
+20;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+20;Grau de restrição (obs: o que restou ao aluno);"Houve aula introdutória sobre IA generativa e uso de ChatGPT, e o uso seguiu o modelo CIDI em quatro estágios com papéis definidos para professor, aluno e ChatGPT. O aluno propõe ideias, avalia planos, divide o projeto, escreve e refina o código e apresenta o site; o ChatGPT apoia. Não está claro se o ChatGPT foi configurado tecnicamente (prompt de sistema).";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+20;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+21;Atividade do aprendiz mediada;"escrita de código; revisão/refatoração (otimização e comparação de código); explicação/compreensão de código";Escrita de código
+21;Atividade do aprendiz mediada;"escrita de código; revisão/refatoração (otimização e comparação de código); explicação/compreensão de código";Explicação/compreensão de código
+21;Atividade do aprendiz mediada;"escrita de código; revisão/refatoração (otimização e comparação de código); explicação/compreensão de código";Revisão/refatoração
+21;Papel da LLM;assistente de programação de uso opcional (ferramenta de apoio ao aluno nos trabalhos práticos em casa);Assistente geral sob demanda, sem papel específico descrito
+21;Grau de restrição;livre;livre
+21;Grau de restrição;livre;grau mais restrito entre os braços com LLM: livre
+21;Grau de restrição (obs: o que restou ao aluno);Uso livre pelo aluno, sem treinamento ou roteiro de prompts. Mas o desenho restringiu o contexto: tarefas elaboradas para dificultar respostas diretas do ChatGPT, defesa interativa, extensão sem ChatGPT em laboratório e provas em papel. Ao aluno restou escrever, entender e defender o código.;"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+21;Forma de contato (dimensão extra);livre;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+21;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+22;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição";Planejamento/decomposição (plano, algoritmo, design)
+22;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição";Escrita de código
+22;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição";Depuração
+22;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição";Teste
+22;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição";Reflexão/metacognição
+22;Papel da LLM;"Avaliador/feedback e fornecedor de dicas progressivas (andaime); aluno como líder da decomposição, LLM como auxiliar";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+22;Papel da LLM;"Avaliador/feedback e fornecedor de dicas progressivas (andaime); aluno como líder da decomposição, LLM como auxiliar";Dar dicas ou passos graduais, sem a solução
+22;Grau de restrição;restrito;restrito
+22;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+22;Grau de restrição;restrito;braço de comparação com LLM livre (só na obs)
+22;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria com prompts configurados; a LLM não entrega a solução, só status e dicas em 3 níveis. O aluno constrói a árvore de passos e escreve o código; o 'Reveal Code' só após duas falhas. Baseline: livre.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+22;Forma de contato (dimensão extra);restrito;Acionamento sem conversa livre (botões, dicas ou relatório automáticos na ferramenta)
+23;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Escrita de código
+23;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Depuração
+23;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Explicação/compreensão de código
+23;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Revisão/refatoração
+23;Papel da LLM;tutor adaptativo / gerador de exercícios e avaliador-feedback;Gerar exercícios, questões ou material de estudo
+23;Papel da LLM;tutor adaptativo / gerador de exercícios e avaliador-feedback;Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+23;Grau de restrição;restrito;restrito
+23;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+23;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria que seleciona exercícios e dá feedback; aluno resolve as tarefas e submete código.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+23;Forma de contato (dimensão extra);restrito;Acionamento sem conversa livre (botões, dicas ou relatório automáticos na ferramenta)
+24;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; teste; depuração; reflexão/metacognição";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+24;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; teste; depuração; reflexão/metacognição";Planejamento/decomposição (plano, algoritmo, design)
+24;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; teste; depuração; reflexão/metacognição";Escrita de código
+24;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; teste; depuração; reflexão/metacognição";Depuração
+24;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; teste; depuração; reflexão/metacognição";Teste
+24;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; teste; depuração; reflexão/metacognição";Reflexão/metacognição
+24;Papel da LLM;"membros virtuais de equipe de desenvolvimento (Team Lead, Product Manager, Stakeholder, Software Architect, Senior Developer, Quality Assurance), atuando como colegas/tutores que orientam com dicas e dão feedback (avaliador/feedback); um agente principal coordena quem fala";Dar dicas ou passos graduais, sem a solução
+24;Papel da LLM;"membros virtuais de equipe de desenvolvimento (Team Lead, Product Manager, Stakeholder, Software Architect, Senior Developer, Quality Assurance), atuando como colegas/tutores que orientam com dicas e dão feedback (avaliador/feedback); um agente principal coordena quem fala";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+24;Papel da LLM;"membros virtuais de equipe de desenvolvimento (Team Lead, Product Manager, Stakeholder, Software Architect, Senior Developer, Quality Assurance), atuando como colegas/tutores que orientam com dicas e dão feedback (avaliador/feedback); um agente principal coordena quem fala";Outro (aluno simulado, membro de equipe, mediador, tradutor de mídia)
+24;Grau de restrição;restrito;restrito
+24;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+24;Grau de restrição;restrito;braço de comparação com LLM livre (só na obs)
+24;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria com prompts de sistema por papel e por fase, configurados para dar dicas e não entregar os entregáveis. O aluno escreve os requisitos, desenha o diagrama UML, implementa a classe em Python, escreve os testes unitários e o relatório de revisão; os agentes orientam, respondem dúvidas e dão feedback. No baseline o uso de recursos online e ChatGPT era livre.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+24;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+25;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+25;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)";Planejamento/decomposição (plano, algoritmo, design)
+25;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)";Escrita de código
+25;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)";Depuração
+25;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)";Explicação/compreensão de código
+25;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)";Outra
+25;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)";outra: Dúvidas sobre conceitos/teoria fora do código
+25;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)";"outra: Outros (tradução de código e geração de dados; mensagens de erro do compilador; detecção de code smells)"
+25;Papel da LLM;"tutor/explicador; assistente de depuração; gerador de código (uso minoritário); fonte de informação alternativa à busca na web";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+25;Papel da LLM;"tutor/explicador; assistente de depuração; gerador de código (uso minoritário); fonte de informação alternativa à busca na web";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+25;Papel da LLM;"tutor/explicador; assistente de depuração; gerador de código (uso minoritário); fonte de informação alternativa à busca na web";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+25;Grau de restrição;orientado;orientado
+25;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+25;Grau de restrição (obs: o que restou ao aluno);"Chatbots de uso geral, sem configuração; o curso orienta pedir explicações e ajuda para localizar erros e alerta para não depender demais. O aluno resolve as tarefas, provas e exame (estes sem IA); usa a IA por conta própria como apoio.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+25;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+25;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+26;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; teste (verificação da correção do código submetido); outra: esclarecimento de dúvidas livres sobre programação";Depuração
+26;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; teste (verificação da correção do código submetido); outra: esclarecimento de dúvidas livres sobre programação";Teste
+26;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; teste (verificação da correção do código submetido); outra: esclarecimento de dúvidas livres sobre programação";Explicação/compreensão de código
+26;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; teste (verificação da correção do código submetido); outra: esclarecimento de dúvidas livres sobre programação";Outra
+26;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; teste (verificação da correção do código submetido); outra: esclarecimento de dúvidas livres sobre programação";outra: Dúvidas sobre conceitos/teoria fora do código
+26;Papel da LLM;"assistente instrucional/tutor; avaliador/feedback (explica erros e código e avalia a correção do código submetido)";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+26;Papel da LLM;"assistente instrucional/tutor; avaliador/feedback (explica erros e código e avalia a correção do código submetido)";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+26;Grau de restrição;restrito;restrito
+26;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+26;Grau de restrição (obs: o que restou ao aluno);"Prompts ajustados pela equipe, botões pré-definidos ('explain console output', 'explain current code'), respostas só sobre programação e bloqueio de copiar/colar; houve também orientação prévia (demonstração da plataforma e framework de prompts CRISPE na Fase I). O aluno escreve e executa o próprio código Python no editor; a LLM explica erros e código, avalia a submissão e responde perguntas. Os autores notam que, ao explicar erros, o ChatGPT às vezes dava a solução direta (p. 15).";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho) [ressalva: a LLM às vezes entregou código]"
+26;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+27;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; planejamento/decomposição";Planejamento/decomposição (plano, algoritmo, design)
+27;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; planejamento/decomposição";Escrita de código
+27;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; planejamento/decomposição";Explicação/compreensão de código
+27;Papel da LLM;"gerador de código; explicador de código (tutor)";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+27;Papel da LLM;"gerador de código; explicador de código (tutor)";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+27;Grau de restrição;"orientado (G3); livre (G2)";orientado
+27;Grau de restrição;"orientado (G3); livre (G2)";livre
+27;Grau de restrição;"orientado (G3); livre (G2)";grau mais restrito entre os braços com LLM: orientado
+27;Grau de restrição (obs: o que restou ao aluno);"G3 recebeu treino prévio com roteiro de prompts (CLEAR, few-shot, chain prompting); G2 usou ChatGPT sem orientação. O que restou ao aluno: escrever o prompt, executar o código gerado, verificar o resultado e gerar os arquivos de saída. O artigo não diz se os alunos escreviam código por conta própria durante a tarefa, então o uso pode estar próximo de 'substitutivo' (a LLM gera o código e o aluno revisa/executa).";"Só formula pedidos, guia e verifica; o código final é da LLM"
+27;Forma de contato (dimensão extra);"orientado (G3); livre (G2)";Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+28;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código";Escrita de código
+28;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código";Depuração
+28;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código";Explicação/compreensão de código
+28;Papel da LLM;"tutor; avaliador/feedback (gerador de dicas)";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+28;Papel da LLM;"tutor; avaliador/feedback (gerador de dicas)";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+28;Papel da LLM;"tutor; avaliador/feedback (gerador de dicas)";Dar dicas ou passos graduais, sem a solução
+28;Grau de restrição;restrito;restrito
+28;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+28;Grau de restrição (obs: o que restou ao aluno);"O aluno escreve e executa o código; a LLM (via prompt com regras definidas e conteúdo configurado pelo professor) só devolve dicas em lista numerada, sem mostrar código. O chat livre para perguntas também estava disponível, mas foi pouco usado.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+28;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+29;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; explicação/compreensão de código";Planejamento/decomposição (plano, algoritmo, design)
+29;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; explicação/compreensão de código";Escrita de código
+29;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; explicação/compreensão de código";Explicação/compreensão de código
+29;Papel da LLM;tutor / gerador de dicas (hints) graduais e de soluções-exemplo;Dar dicas ou passos graduais, sem a solução
+29;Papel da LLM;tutor / gerador de dicas (hints) graduais e de soluções-exemplo;Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+29;Grau de restrição;restrito;restrito
+29;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+29;Grau de restrição (obs: o que restou ao aluno);"As dicas são pré-geradas pelo ChatGPT com prompts de papel e escopo do capítulo, validadas pelo professor e entregues em sequência fixa (pseudocódigo → cloze → código básico → código avançado opcional); o aluno não conversa livremente com a LLM. Restou ao aluno escrever e submeter o código no OJ, preencher lacunas do cloze e decidir quando pedir a próxima dica; porém, a 3ª dica entrega a solução completa.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+29;Forma de contato (dimensão extra);restrito;Indireto: a LLM é usada pelo professor/equipe e o aluno recebe o artefato
+31;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; outra (escolha do próximo exercício / sequenciamento da prática)";Depuração
+31;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; outra (escolha do próximo exercício / sequenciamento da prática)";Explicação/compreensão de código
+31;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; outra (escolha do próximo exercício / sequenciamento da prática)";Outra
+31;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; outra (escolha do próximo exercício / sequenciamento da prática)";outra: Resolver questões/exercícios gerados ou sequenciados pela LLM
+31;Papel da LLM;"avaliador/feedback; recomendador de exercícios";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+31;Papel da LLM;"avaliador/feedback; recomendador de exercícios";Gerar exercícios, questões ou material de estudo
+31;Grau de restrição;restrito;restrito
+31;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+31;Grau de restrição (obs: o que restou ao aluno);A LLM é acessada só por meio da ferramenta própria (ADVENTURE), com prompt fixo, após a submissão. O aluno escreve o código, lê o feedback, avalia sua utilidade e escolhe aceitar ou não a recomendação (no modo híbrido, pode optar pela recomendação adaptativa). Observação: o feedback pode incluir o código corrigido do exercício atual.;"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho) [ressalva: a LLM às vezes entregou código]"
+31;Forma de contato (dimensão extra);restrito;Acionamento sem conversa livre (botões, dicas ou relatório automáticos na ferramenta)
+32;Atividade do aprendiz mediada;outra (realização de testes/avaliações de conhecimento em Java gerados pela LLM);Outra
+32;Atividade do aprendiz mediada;outra (realização de testes/avaliações de conhecimento em Java gerados pela LLM);outra: Resolver questões/exercícios gerados ou sequenciados pela LLM
+32;Papel da LLM;gerador de exercícios/testes (avaliações personalizadas);Gerar exercícios, questões ou material de estudo
+32;Grau de restrição;restrito;restrito
+32;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+32;Grau de restrição (obs: o que restou ao aluno);"A LLM é integrada a uma ferramenta própria via API e acionada pelo instrutor com parâmetros (tópico, dificuldade, tipo, quantidade); as questões são revisadas pelo instrutor. Ao aluno resta responder aos testes, sem uso direto da LLM.";Tarefa sem escrita de código (responde questões, estuda conceitos)
+32;Forma de contato (dimensão extra);restrito;Indireto: a LLM é usada pelo professor/equipe e o aluno recebe o artefato
+33;Atividade do aprendiz mediada;explicação/compreensão de código;Explicação/compreensão de código
+33;Papel da LLM;"tutor/assistente de ensino (substitui o professor na explicação do código; instruído a agir como 'programador de Data Science')";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+33;Grau de restrição;orientado;orientado
+33;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+33;Grau de restrição (obs: o que restou ao aluno);"Os estudantes receberam roteiro de passos/prompts e capturas de tela de exemplo, explicados em aula; o ChatGPT não foi configurado nem limitado. O que restou ao aluno: compreender o código-exemplo com ajuda do ChatGPT e escrever, num Jupyter Notebook, o código PySpark do exercício semelhante.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+33;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+34;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; compreensão do problema; depuração";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+34;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; compreensão do problema; depuração";Escrita de código
+34;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; compreensão do problema; depuração";Depuração
+34;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; compreensão do problema; depuração";Explicação/compreensão de código
+34;Papel da LLM;ferramenta de apoio (support tool) / tutor auxiliar: explica conceitos, gera modelos de código, sugere soluções e ajuda na depuração;"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+34;Papel da LLM;ferramenta de apoio (support tool) / tutor auxiliar: explica conceitos, gera modelos de código, sugere soluções e ajuda na depuração;Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+34;Papel da LLM;ferramenta de apoio (support tool) / tutor auxiliar: explica conceitos, gera modelos de código, sugere soluções e ajuda na depuração;Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+34;Grau de restrição;orientado;orientado
+34;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+34;Grau de restrição (obs: o que restou ao aluno);"Os alunos foram treinados para usos específicos e orientados de que o ChatGPT era apoio, não substituto. A ferramenta não foi configurada/limitada. O aluno continua realizando as tarefas de programação no NetBeans e as duas avaliações; o artigo não detalha se o ChatGPT podia ser usado durante as avaliações.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+34;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+35;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; depuração; teste; outra (explicação de conceito; consulta sobre API/sintaxe)";Escrita de código
+35;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; depuração; teste; outra (explicação de conceito; consulta sobre API/sintaxe)";Depuração
+35;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; depuração; teste; outra (explicação de conceito; consulta sobre API/sintaxe)";Teste
+35;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; depuração; teste; outra (explicação de conceito; consulta sobre API/sintaxe)";Explicação/compreensão de código
+35;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; depuração; teste; outra (explicação de conceito; consulta sobre API/sintaxe)";Revisão/refatoração
+35;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; depuração; teste; outra (explicação de conceito; consulta sobre API/sintaxe)";Outra
+35;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; depuração; teste; outra (explicação de conceito; consulta sobre API/sintaxe)";outra: Dúvidas sobre conceitos/teoria fora do código
+35;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; depuração; teste; outra (explicação de conceito; consulta sobre API/sintaxe)";outra: Consulta de sintaxe, API, bibliotecas
+35;Papel da LLM;"recurso externo de apoio (assistente) à resolução da tarefa; gerador de código; explicador de código e conceitos";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+35;Papel da LLM;"recurso externo de apoio (assistente) à resolução da tarefa; gerador de código; explicador de código e conceitos";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+35;Grau de restrição;livre;livre
+35;Grau de restrição;livre;grau mais restrito entre os braços com LLM: livre
+35;Grau de restrição (obs: o que restou ao aluno);"A única restrição foi usar só o ChatGPT (GPT-3.5-turbo) como recurso externo; não houve roteiro de prompts, treinamento nem configuração da ferramenta. O aluno decidia como usar: alguns copiaram o enunciado inteiro e receberam a solução completa (restando apenas submeter/verificar com os testes); outros escreveram o código e pediram partes, explicações ou ajuda com API. Os autores contrastam com o ideal de uso guiado: ""either banning GenAI entirely or allowing unrestricted, unguided use"" (p. 84).";Varia por aluno (uso livre: de escrever tudo a colar a resposta)
+35;Forma de contato (dimensão extra);livre;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+35;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+36;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; explicação/compreensão de código; depuração";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+36;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; explicação/compreensão de código; depuração";Planejamento/decomposição (plano, algoritmo, design)
+36;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; explicação/compreensão de código; depuração";Escrita de código
+36;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; explicação/compreensão de código; depuração";Depuração
+36;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; explicação/compreensão de código; depuração";Explicação/compreensão de código
+36;Papel da LLM;"tutor/assistente de programação (chatbot que responde perguntas e dá feedback); ferramenta de apoio à autorregulação";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+36;Papel da LLM;"tutor/assistente de programação (chatbot que responde perguntas e dá feedback); ferramenta de apoio à autorregulação";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+36;Grau de restrição;restrito;restrito
+36;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+36;Grau de restrição (obs: o que restou ao aluno);"Chatbot próprio, ajustado com RAG sobre livro didático, com filtro de palavras-chave, gatilhos com templates de prompt e respostas limitadas a 500 caracteres. O aluno (em dupla) entende a tarefa, escreve, executa, comenta e depura o código; a GenAI decompõe o problema, explica código e erros e responde perguntas.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+36;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+37;Atividade do aprendiz mediada;NÃO INFORMADO;NÃO INFORMADO
+37;Papel da LLM;apoio à aprendizagem com feedback adaptativo (“learning support”, “AI-driven adaptive feedback”);Assistente geral sob demanda, sem papel específico descrito
+37;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+37;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+37;Grau de restrição (obs: o que restou ao aluno);"Há apenas uma sessão introdutória de 15 min para ""Explain tools"" (Figura 2), sem descrição de instruções, restrições ou configuração da IA. Pelo que se depreende das tarefas, o aluno entregava código, testes e reflexão, mas não é possível saber o quanto a IA podia gerar.";Não descrito
+37;Forma de contato (dimensão extra);NÃO INFORMADO;Não descrito
+38;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; planejamento/decomposição; revisão/refatoração; outra: busca de informações na documentação de API";Planejamento/decomposição (plano, algoritmo, design)
+38;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; planejamento/decomposição; revisão/refatoração; outra: busca de informações na documentação de API";Escrita de código
+38;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; planejamento/decomposição; revisão/refatoração; outra: busca de informações na documentação de API";Depuração
+38;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; planejamento/decomposição; revisão/refatoração; outra: busca de informações na documentação de API";Explicação/compreensão de código
+38;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; planejamento/decomposição; revisão/refatoração; outra: busca de informações na documentação de API";Revisão/refatoração
+38;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; planejamento/decomposição; revisão/refatoração; outra: busca de informações na documentação de API";Outra
+38;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; planejamento/decomposição; revisão/refatoração; outra: busca de informações na documentação de API";outra: Consulta de sintaxe, API, bibliotecas
+38;Papel da LLM;"gerador de código; apoio à depuração/feedback de erros; explicador de código e de API";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+38;Papel da LLM;"gerador de código; apoio à depuração/feedback de erros; explicador de código e de API";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+38;Papel da LLM;"gerador de código; apoio à depuração/feedback de erros; explicador de código e de API";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+38;Grau de restrição;orientado;orientado
+38;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+38;Grau de restrição (obs: o que restou ao aluno);"Uso permitido nos trabalhos e opcional, com instrução sobre decomposição e exemplos de prompts; proibido nas avaliações somativas. Ao aluno restava decompor o problema em subobjetivos, formular prompts, integrar, testar e ajustar o código gerado à própria solução (ou programar sem IA).";Revisa, integra ou corrige código gerado pela LLM
+38;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+38;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+39;Atividade do aprendiz mediada;escrita de código;Escrita de código
+39;Papel da LLM;gerador de código;Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+39;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+39;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+39;Grau de restrição (obs: o que restou ao aluno);"Estudo naturalístico: nas tarefas os estudantes escolhiam a ferramenta e o modo de uso, sem orientação descrita; só era obrigatório declarar o uso no pós-watershed. Nas provas o uso era proibido. O artigo não afirma explicitamente a ausência de regras de uso nas tarefas. Para o aluno restava formular prompts, verificar, integrar e depurar o código gerado (ou escrever o código sozinho, no caso dos não usuários).";Revisa, integra ou corrige código gerado pela LLM
+39;Forma de contato (dimensão extra);NÃO INFORMADO;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+39;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+40;Atividade do aprendiz mediada;"outra: esclarecimento de conceitos durante a remediação após errar MCQ; outra: geração das atividades (MCQ e desafio de código personalizado) e avaliação do código submetido";Outra
+40;Atividade do aprendiz mediada;"outra: esclarecimento de conceitos durante a remediação após errar MCQ; outra: geração das atividades (MCQ e desafio de código personalizado) e avaliação do código submetido";outra: Dúvidas sobre conceitos/teoria fora do código
+40;Atividade do aprendiz mediada;"outra: esclarecimento de conceitos durante a remediação após errar MCQ; outra: geração das atividades (MCQ e desafio de código personalizado) e avaliação do código submetido";outra: Resolver questões/exercícios gerados ou sequenciados pela LLM
+40;Papel da LLM;"tutor/explicador conceitual (esclarecimento sob demanda); gerador de exercícios (MCQ e desafio de código personalizados); avaliador do código (com verificação de monitor)";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+40;Papel da LLM;"tutor/explicador conceitual (esclarecimento sob demanda); gerador de exercícios (MCQ e desafio de código personalizados); avaliador do código (com verificação de monitor)";Gerar exercícios, questões ou material de estudo
+40;Papel da LLM;"tutor/explicador conceitual (esclarecimento sob demanda); gerador de exercícios (MCQ e desafio de código personalizados); avaliador do código (com verificação de monitor)";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+40;Grau de restrição;restrito;restrito
+40;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+40;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria (DialoguEDU); esclarecimento disponível só no ramo de remediação, por botões predefinidos ou texto livre; uso opcional. Ao aluno resta responder às MCQs até atingir o limiar (ex.: 80%) e escrever o código do desafio; a LLM explica conceitos sem dar respostas.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+40;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+41;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; depuração; reflexão/metacognição; escrita de código (tradução de pseudocódigo para Python via Refine; exemplos mínimos de sintaxe)";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+41;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; depuração; reflexão/metacognição; escrita de código (tradução de pseudocódigo para Python via Refine; exemplos mínimos de sintaxe)";Planejamento/decomposição (plano, algoritmo, design)
+41;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; depuração; reflexão/metacognição; escrita de código (tradução de pseudocódigo para Python via Refine; exemplos mínimos de sintaxe)";Escrita de código
+41;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; depuração; reflexão/metacognição; escrita de código (tradução de pseudocódigo para Python via Refine; exemplos mínimos de sintaxe)";Depuração
+41;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; depuração; reflexão/metacognição; escrita de código (tradução de pseudocódigo para Python via Refine; exemplos mínimos de sintaxe)";Reflexão/metacognição
+41;Papel da LLM;"tutor socrático / assistente de resolução de problemas (sem entregar soluções); tradutor de pseudocódigo para Python (Refine)";Questionar (socrático, coach metacognitivo, perguntas-guia)
+41;Papel da LLM;"tutor socrático / assistente de resolução de problemas (sem entregar soluções); tradutor de pseudocódigo para Python (Refine)";Dar dicas ou passos graduais, sem a solução
+41;Papel da LLM;"tutor socrático / assistente de resolução de problemas (sem entregar soluções); tradutor de pseudocódigo para Python (Refine)";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+41;Grau de restrição;restrito;restrito
+41;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+41;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria com prompt de sistema socrático que nunca entrega solução completa; só dá perguntas, dicas conceituais e exemplos mínimos de sintaxe; disponível só na intervenção. O aluno compreende o problema, decompõe, escreve e depura o código (podendo escrever em pseudocódigo e usar o Refine para converter em Python).";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+41;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+42;Atividade do aprendiz mediada;"outra — a LLM não interage com o aluno; atua na autoria de materiais (textos explicativos e enunciados de exercícios) usados pelos alunos para compreender conceitos e escrever código";Outra
+42;Atividade do aprendiz mediada;"outra — a LLM não interage com o aluno; atua na autoria de materiais (textos explicativos e enunciados de exercícios) usados pelos alunos para compreender conceitos e escrever código";outra: Conteúdo que não é código (diálogos, imagens, sons) ou material do professor
+42;Papel da LLM;gerador de exercícios e de conteúdo instrucional (ferramenta de autoria docente, com revisão humana);Gerar exercícios, questões ou material de estudo
+42;Grau de restrição;NÃO SE APLICA;NÃO SE APLICA
+42;Grau de restrição;NÃO SE APLICA;grau mais restrito entre os braços com LLM: NÃO SE APLICA
+42;Grau de restrição (obs: o que restou ao aluno);As categorias pressupõem uso da LLM pelo aluno, o que não ocorre: a LLM foi usada só por professores/equipe, com prompt estruturado e validação humana. Ao aluno resta todo o trabalho: assistir aos vídeos, ler o material e escrever, executar e depurar o código Java no notebook até passar nos testes automatizados. O artigo não informa se os alunos tinham acesso a LLMs por conta própria.;"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+42;Forma de contato (dimensão extra);NÃO SE APLICA;Indireto: a LLM é usada pelo professor/equipe e o aluno recebe o artefato
+43;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+43;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Planejamento/decomposição (plano, algoritmo, design)
+43;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Escrita de código
+43;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Depuração
+43;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Reflexão/metacognição
+43;Papel da LLM;tutor/assistente de aprendizagem (explica, sugere, discute soluções, corrige erros e apoia a reflexão);"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+43;Papel da LLM;tutor/assistente de aprendizagem (explica, sugere, discute soluções, corrige erros e apoia a reflexão);Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+43;Grau de restrição;restrito;restrito
+43;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+43;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria com prompts de sistema por etapa (o que indica 'restrito'), mas o artigo não diz que o chatbot se recusa a entregar código e afirma que os alunos interagiam livremente; nos grupos experimentais o uso também era orientado pelos mapas mentais e pelo professor. O que restou ao aluno: compreender e decompor o problema, construir/preencher o mapa mental, formular perguntas, escrever, depurar e executar o código, refletir e revisar o mapa; o professor supervisionava se os alunos geravam código diretamente.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+43;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+44;Atividade do aprendiz mediada;"explicação/compreensão de código; reflexão/metacognição; outra (prática com questões geradas pela LLM; geração de diálogos/textos para animações em Scratch)";Explicação/compreensão de código
+44;Atividade do aprendiz mediada;"explicação/compreensão de código; reflexão/metacognição; outra (prática com questões geradas pela LLM; geração de diálogos/textos para animações em Scratch)";Reflexão/metacognição
+44;Atividade do aprendiz mediada;"explicação/compreensão de código; reflexão/metacognição; outra (prática com questões geradas pela LLM; geração de diálogos/textos para animações em Scratch)";Outra
+44;Atividade do aprendiz mediada;"explicação/compreensão de código; reflexão/metacognição; outra (prática com questões geradas pela LLM; geração de diálogos/textos para animações em Scratch)";outra: Resolver questões/exercícios gerados ou sequenciados pela LLM
+44;Atividade do aprendiz mediada;"explicação/compreensão de código; reflexão/metacognição; outra (prática com questões geradas pela LLM; geração de diálogos/textos para animações em Scratch)";outra: Conteúdo que não é código (diálogos, imagens, sons) ou material do professor
+44;Papel da LLM;"tutor (explicador de respostas/feedback); gerador de exercícios; gerador de conteúdo textual para projetos criativos";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+44;Papel da LLM;"tutor (explicador de respostas/feedback); gerador de exercícios; gerador de conteúdo textual para projetos criativos";Gerar exercícios, questões ou material de estudo
+44;Papel da LLM;"tutor (explicador de respostas/feedback); gerador de exercícios; gerador de conteúdo textual para projetos criativos";Outro (aluno simulado, membro de equipe, mediador, tradutor de mídia)
+44;Grau de restrição;orientado;orientado
+44;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+44;Grau de restrição (obs: o que restou ao aluno);"Uso estruturado em etapas guiadas pelo professor, com treino prévio de prompts, numa ferramenta não configurada (Copilot web). O aluno resolve a avaliação sem a LLM, identifica seus erros e pede explicações; pratica com questões geradas; e desenvolve a animação em Scratch, usando o Copilot só para gerar os diálogos dos personagens.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+44;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+45;Atividade do aprendiz mediada;"depuração; outra (compreensão das mensagens de erro do compilador)";Depuração
+45;Atividade do aprendiz mediada;"depuração; outra (compreensão das mensagens de erro do compilador)";Outra
+45;Atividade do aprendiz mediada;"depuração; outra (compreensão das mensagens de erro do compilador)";"outra: Outros (tradução de código e geração de dados; mensagens de erro do compilador; detecção de code smells)"
+45;Papel da LLM;avaliador/feedback (gerador de mensagens de erro aprimoradas, usado pelo professor);Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+45;Grau de restrição;restrito;restrito
+45;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+45;Grau de restrição (obs: o que restou ao aluno);"O aluno escreve e corrige o próprio código; recebe apenas mensagens de erro pré-geradas (via ChatGPT, revisadas pelo professor) associadas ao tipo de erro, sem conversar com a LLM nem receber código pronto.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+45;Forma de contato (dimensão extra);restrito;Indireto: a LLM é usada pelo professor/equipe e o aluno recebe o artefato
+46;Atividade do aprendiz mediada;"compreensão do problema; explicação/compreensão de código; depuração; revisão/refatoração; reflexão/metacognição";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+46;Atividade do aprendiz mediada;"compreensão do problema; explicação/compreensão de código; depuração; revisão/refatoração; reflexão/metacognição";Depuração
+46;Atividade do aprendiz mediada;"compreensão do problema; explicação/compreensão de código; depuração; revisão/refatoração; reflexão/metacognição";Explicação/compreensão de código
+46;Atividade do aprendiz mediada;"compreensão do problema; explicação/compreensão de código; depuração; revisão/refatoração; reflexão/metacognição";Revisão/refatoração
+46;Atividade do aprendiz mediada;"compreensão do problema; explicação/compreensão de código; depuração; revisão/refatoração; reflexão/metacognição";Reflexão/metacognição
+46;Papel da LLM;"tutor com scaffolding (perguntas guiadas e dicas) e avaliador/feedback (Grupo B); assistente geral (Grupo A); geradora de relatórios de lacunas para o professor";Questionar (socrático, coach metacognitivo, perguntas-guia)
+46;Papel da LLM;"tutor com scaffolding (perguntas guiadas e dicas) e avaliador/feedback (Grupo B); assistente geral (Grupo A); geradora de relatórios de lacunas para o professor";Dar dicas ou passos graduais, sem a solução
+46;Papel da LLM;"tutor com scaffolding (perguntas guiadas e dicas) e avaliador/feedback (Grupo B); assistente geral (Grupo A); geradora de relatórios de lacunas para o professor";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+46;Papel da LLM;"tutor com scaffolding (perguntas guiadas e dicas) e avaliador/feedback (Grupo B); assistente geral (Grupo A); geradora de relatórios de lacunas para o professor";Assistente geral sob demanda, sem papel específico descrito
+46;Grau de restrição;"restrito (Grupo B); orientado (Grupo A)";restrito
+46;Grau de restrição;"restrito (Grupo B); orientado (Grupo A)";orientado
+46;Grau de restrição;"restrito (Grupo B); orientado (Grupo A)";grau mais restrito entre os braços com LLM: restrito
+46;Grau de restrição (obs: o que restou ao aluno);"Grupo B: chatbot configurado com banco de questões e conjunto de instruções do professor, oferecendo passos guiados e dicas; o aluno escolhe a resposta da questão e só avança ao dominar cada passo. Grupo A: chatbot convencional de 'general assistance' sem configuração pedagógica descrita; a única orientação é não copiar e colar código gerado sem edição. Não fica claro se o chatbot do Grupo A tinha alguma limitação.";Tarefa sem escrita de código (responde questões, estuda conceitos)
+46;Forma de contato (dimensão extra);"restrito (Grupo B); orientado (Grupo A)";Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+46;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+47;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+47;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração";Planejamento/decomposição (plano, algoritmo, design)
+47;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração";Escrita de código
+47;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração";Depuração
+47;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; revisão/refatoração";Revisão/refatoração
+47;Papel da LLM;"assistente/tutor para esclarecimento do problema; avaliador/feedback (crítico/revisor) do modelo, do projeto e do código; apoio à depuração";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+47;Papel da LLM;"assistente/tutor para esclarecimento do problema; avaliador/feedback (crítico/revisor) do modelo, do projeto e do código; apoio à depuração";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+47;Grau de restrição;orientado;orientado
+47;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+47;Grau de restrição (obs: o que restou ao aluno);"Foram dadas orientações por etapa e duas regras (não pedir implementação direta; avaliar criticamente). Não houve configuração da ferramenta nem roteiro de prompts ('The project description did not provide any exemplary prompts', p. 7). O aluno modela a solução em FSP, projeta e implementa em Java e testa; o ChatGPT esclarece o problema e dá sugestões/feedback. O cumprimento da regra dependia do aluno.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+47;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+48;Atividade do aprendiz mediada;"explicação/compreensão de código; outra: prática de conceitos por questões de múltipla escolha (rastreamento de código, predição de saída, identificação de erros) com feedback explicativo";Explicação/compreensão de código
+48;Atividade do aprendiz mediada;"explicação/compreensão de código; outra: prática de conceitos por questões de múltipla escolha (rastreamento de código, predição de saída, identificação de erros) com feedback explicativo";Outra
+48;Atividade do aprendiz mediada;"explicação/compreensão de código; outra: prática de conceitos por questões de múltipla escolha (rastreamento de código, predição de saída, identificação de erros) com feedback explicativo";outra: Resolver questões/exercícios gerados ou sequenciados pela LLM
+48;Papel da LLM;gerador de exercícios (questões de múltipla escolha com resposta correta e explicações), sob supervisão do professor;Gerar exercícios, questões ou material de estudo
+48;Grau de restrição;restrito;restrito
+48;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+48;Grau de restrição (obs: o que restou ao aluno);"A LLM é embutida em ferramenta própria (GBPLS), com prompts definidos pelo professor e ancorados em banco de questões; o aluno não interage livremente com a LLM. Ao aluno resta resolver as questões (raciocinar sobre o código, escolher a alternativa) durante o jogo e revisar o feedback e o histórico.";Tarefa sem escrita de código (responde questões, estuda conceitos)
+48;Forma de contato (dimensão extra);restrito;Acionamento sem conversa livre (botões, dicas ou relatório automáticos na ferramenta)
+49;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código (Estudo 2); Estudo 1: NÃO INFORMADO";Depuração
+49;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código (Estudo 2); Estudo 1: NÃO INFORMADO";Explicação/compreensão de código
+49;Papel da LLM;gerador de código (com erros) usado como material de tarefa avaliativa;Gerar exercícios, questões ou material de estudo
+49;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+49;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+49;Grau de restrição (obs: o que restou ao aluno);"No Estudo 2 a LLM produziu o código e ao aluno restou analisar, identificar e corrigir os erros, sem interagir com a ferramenta; o caso não se encaixa bem nas categorias. No Estudo 1 o grau de restrição do uso não é informado.";Revisa, integra ou corrige código gerado pela LLM
+49;Forma de contato (dimensão extra);NÃO INFORMADO;Indireto: a LLM é usada pelo professor/equipe e o aluno recebe o artefato
+50;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+50;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Escrita de código
+50;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Depuração
+50;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Explicação/compreensão de código
+50;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; revisão/refatoração";Revisão/refatoração
+50;Papel da LLM;assistente/parceiro de programação colaborativa (tutor que dá ideias, explica e verifica código);"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+50;Papel da LLM;assistente/parceiro de programação colaborativa (tutor que dá ideias, explica e verifica código);Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+50;Papel da LLM;assistente/parceiro de programação colaborativa (tutor que dá ideias, explica e verifica código);Dar dicas ou passos graduais, sem a solução
+50;Grau de restrição;orientado;orientado
+50;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+50;Grau de restrição (obs: o que restou ao aluno);"O aluno lê o problema e programa de forma independente; recorre ao Chat GLM ao encontrar dificuldades, avalia a resposta antes de adotá-la e submete o código. Houve orientação prévia e instrução para não pedir o código diretamente, mas a ferramenta não foi configurada/limitada (comportamentos de copiar/colar código do Chat GLM foram observados).";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+50;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+50;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+51;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; outra (compreensão de termos e conceitos desconhecidos)";Escrita de código
+51;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; outra (compreensão de termos e conceitos desconhecidos)";Depuração
+51;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; outra (compreensão de termos e conceitos desconhecidos)";Explicação/compreensão de código
+51;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; outra (compreensão de termos e conceitos desconhecidos)";Outra
+51;Atividade do aprendiz mediada;"depuração; escrita de código; explicação/compreensão de código; outra (compreensão de termos e conceitos desconhecidos)";outra: Dúvidas sobre conceitos/teoria fora do código
+51;Papel da LLM;"tutor/assistente de ajuda (personagem KOGI com papel de professor no prompt); corretor/gerador de código sob pedido";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+51;Papel da LLM;"tutor/assistente de ajuda (personagem KOGI com papel de professor no prompt); corretor/gerador de código sob pedido";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+51;Grau de restrição;restrito;restrito
+51;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+51;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria com prompt fixo (papel de professor, código e erro como contexto, respostas concisas) e ajuda só sob pedido do aluno. Porém não há bloqueio de entrega de código: com 'fix the code' a LLM devolve o código corrigido, e a saída do ChatGPT é repassada sem filtro (p. 53). O que resta ao aluno: escrever o código, decidir pedir ajuda, interpretar dicas e aplicar a correção; em pedidos FIX recebe o código pronto.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+51;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+51;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+52;Atividade do aprendiz mediada;"planejamento/decomposição; explicação/compreensão de código; escrita de código; depuração; reflexão/metacognição";Planejamento/decomposição (plano, algoritmo, design)
+52;Atividade do aprendiz mediada;"planejamento/decomposição; explicação/compreensão de código; escrita de código; depuração; reflexão/metacognição";Escrita de código
+52;Atividade do aprendiz mediada;"planejamento/decomposição; explicação/compreensão de código; escrita de código; depuração; reflexão/metacognição";Depuração
+52;Atividade do aprendiz mediada;"planejamento/decomposição; explicação/compreensão de código; escrita de código; depuração; reflexão/metacognição";Explicação/compreensão de código
+52;Atividade do aprendiz mediada;"planejamento/decomposição; explicação/compreensão de código; escrita de código; depuração; reflexão/metacognição";Reflexão/metacognição
+52;Papel da LLM;simulador de aluno (agente ensinável que pede ajuda e gera código conforme as instruções do estudante);Outro (aluno simulado, membro de equipe, mediador, tradutor de mídia)
+52;Papel da LLM;simulador de aluno (agente ensinável que pede ajuda e gera código conforme as instruções do estudante);Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+52;Grau de restrição;restrito;restrito
+52;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+52;Grau de restrição (obs: o que restou ao aluno);"O ChatGPT (gpt-4) foi configurado por prompt para agir como aluno; não foi ajustado para acertar o código. Ao aluno restou explicar o problema, o backtracking e como implementar, guiar e corrigir o agente; o código final submetido ao juiz online era o gerado pelo ChatGPT. As sessões eram supervisionadas por compartilhamento de tela para evitar busca de soluções online.";"Só formula pedidos, guia e verifica; o código final é da LLM"
+52;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+53;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; depuração";Escrita de código
+53;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; depuração";Depuração
+53;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; depuração";Explicação/compreensão de código
+53;Papel da LLM;"gerador de código; explicador/tutor de código; assistente de depuração";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+53;Papel da LLM;"gerador de código; explicador/tutor de código; assistente de depuração";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+53;Papel da LLM;"gerador de código; explicador/tutor de código; assistente de depuração";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+53;Grau de restrição;orientado;orientado
+53;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+53;Grau de restrição (obs: o que restou ao aluno);"Ferramentas comerciais sem configuração; estudantes orientados a usá-las para quatro tipos de tarefa. Ao aluno restava formular os pedidos, avaliar e integrar o código/explicações e responder questões conceituais; na geração de código a IA produzia o código. O conteúdo exato da orientação não é descrito.";Revisa, integra ou corrige código gerado pela LLM
+53;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+54;Atividade do aprendiz mediada;"reflexão/metacognição; depuração";Depuração
+54;Atividade do aprendiz mediada;"reflexão/metacognição; depuração";Reflexão/metacognição
+54;Papel da LLM;"avaliador/feedback (gerador de relatórios reflexivos personalizados); apoio reflexivo, não provedor de soluções";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+54;Papel da LLM;"avaliador/feedback (gerador de relatórios reflexivos personalizados); apoio reflexivo, não provedor de soluções";Questionar (socrático, coach metacognitivo, perguntas-guia)
+54;Grau de restrição;restrito;restrito
+54;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+54;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria em Jupyter: os alunos não conversam com o ChatGPT; ao clicar em 'Generate Reflective Report', o sistema envia os tipos/frequências de erro com prompt fixo (temperature 0,7; frequency penalty 0,5; ~500 palavras). O aluno escreve e depura o próprio código sozinho, depois lê o relatório e preenche a folha de reflexão; os relatórios trazem perguntas-guia em vez de soluções diretas.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+54;Forma de contato (dimensão extra);restrito;Acionamento sem conversa livre (botões, dicas ou relatório automáticos na ferramenta)
+55;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+55;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Planejamento/decomposição (plano, algoritmo, design)
+55;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Escrita de código
+55;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Depuração
+55;Atividade do aprendiz mediada;"compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição";Reflexão/metacognição
+55;Papel da LLM;tutor socrático / coach (parceiro reflexivo);Questionar (socrático, coach metacognitivo, perguntas-guia)
+55;Papel da LLM;tutor socrático / coach (parceiro reflexivo);Dar dicas ou passos graduais, sem a solução
+55;Grau de restrição;restrito;restrito
+55;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+55;Grau de restrição;restrito;braço de comparação com LLM livre (só na obs)
+55;Grau de restrição (obs: o que restou ao aluno);"O aluno decompõe, planeja e escreve o próprio código; a LLM só responde com perguntas guiadas e dicas via botões predefinidos (Clarify, Decompose, Debug, Explain, Plan), e código gerado fica oculto, revelado progressivamente só após o aluno engajar com as perguntas. Vale para o grupo experimental; a Tabela 2 menciona controle com ChatGPT de uso livre.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+55;Forma de contato (dimensão extra);restrito;Acionamento sem conversa livre (botões, dicas ou relatório automáticos na ferramenta)
+56;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; explicação/compreensão de código; outra (criação de materiais multimídia: personagens, imagens e sons para o projeto)";Planejamento/decomposição (plano, algoritmo, design)
+56;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; explicação/compreensão de código; outra (criação de materiais multimídia: personagens, imagens e sons para o projeto)";Escrita de código
+56;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; explicação/compreensão de código; outra (criação de materiais multimídia: personagens, imagens e sons para o projeto)";Explicação/compreensão de código
+56;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; explicação/compreensão de código; outra (criação de materiais multimídia: personagens, imagens e sons para o projeto)";Outra
+56;Atividade do aprendiz mediada;"planejamento/decomposição; escrita de código; explicação/compreensão de código; outra (criação de materiais multimídia: personagens, imagens e sons para o projeto)";outra: Conteúdo que não é código (diálogos, imagens, sons) ou material do professor
+56;Papel da LLM;"tutor/guia com scaffolding (agente conversacional que faz perguntas e oferece opções); gerador de sugestões de lógica e blocos de código; anotador/explicador do mapa mental; tradutor de pedidos dos alunos em prompts para geração de imagem e áudio";Questionar (socrático, coach metacognitivo, perguntas-guia)
+56;Papel da LLM;"tutor/guia com scaffolding (agente conversacional que faz perguntas e oferece opções); gerador de sugestões de lógica e blocos de código; anotador/explicador do mapa mental; tradutor de pedidos dos alunos em prompts para geração de imagem e áudio";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+56;Papel da LLM;"tutor/guia com scaffolding (agente conversacional que faz perguntas e oferece opções); gerador de sugestões de lógica e blocos de código; anotador/explicador do mapa mental; tradutor de pedidos dos alunos em prompts para geração de imagem e áudio";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+56;Papel da LLM;"tutor/guia com scaffolding (agente conversacional que faz perguntas e oferece opções); gerador de sugestões de lógica e blocos de código; anotador/explicador do mapa mental; tradutor de pedidos dos alunos em prompts para geração de imagem e áudio";Outro (aluno simulado, membro de equipe, mediador, tradutor de mídia)
+56;Grau de restrição;restrito;restrito
+56;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+56;Grau de restrição (obs: o que restou ao aluno);"LLM configurado com os objetivos do professor como prompt de sistema, prompts por etapa e modelo ajustado; responde em formato de múltipla escolha/perguntas. Resta ao aluno: escolher/adicionar nós ao mapa mental, desenhar e descrever materiais, decidir a lógica e implementar e montar o programa à mão no Scratch, pedindo sugestões quando necessário.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+56;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+57;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; outra: perguntas sobre conceitos";Escrita de código
+57;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; outra: perguntas sobre conceitos";Explicação/compreensão de código
+57;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; outra: perguntas sobre conceitos";Revisão/refatoração
+57;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; outra: perguntas sobre conceitos";Outra
+57;Atividade do aprendiz mediada;"escrita de código; explicação/compreensão de código; revisão/refatoração; outra: perguntas sobre conceitos";outra: Dúvidas sobre conceitos/teoria fora do código
+57;Papel da LLM;"gerador de código; avaliador/feedback; tutor (respostas sobre conceitos)";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+57;Papel da LLM;"gerador de código; avaliador/feedback; tutor (respostas sobre conceitos)";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+57;Papel da LLM;"gerador de código; avaliador/feedback; tutor (respostas sobre conceitos)";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+57;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+57;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+57;Grau de restrição (obs: o que restou ao aluno);"O estudo não forneceu nem configurou ferramenta; investiga uso espontâneo dos estudantes. O artigo não descreve regras ou orientações sobre uso de GenAI na disciplina. O que resta ao aluno varia: no padrão (1) a LLM gera a solução e o aluno não a rastreia; em (3) o aluno escreve o código e pede feedback/completação.";Varia por aluno (uso livre: de escrever tudo a colar a resposta)
+57;Forma de contato (dimensão extra);NÃO INFORMADO;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+57;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+58;Atividade do aprendiz mediada;outra (compreensão de conceitos de Engenharia de Software e busca de ajuda conceitual: design by contract, teste caixa-preta × caixa-branca, padrões de projeto, padrões de codificação);Teste
+58;Atividade do aprendiz mediada;outra (compreensão de conceitos de Engenharia de Software e busca de ajuda conceitual: design by contract, teste caixa-preta × caixa-branca, padrões de projeto, padrões de codificação);Outra
+58;Atividade do aprendiz mediada;outra (compreensão de conceitos de Engenharia de Software e busca de ajuda conceitual: design by contract, teste caixa-preta × caixa-branca, padrões de projeto, padrões de codificação);outra: Dúvidas sobre conceitos/teoria fora do código
+58;Papel da LLM;"tutor/mentor por voz que explica conceitos sob a perspectiva de uma persona de especialista em ES; também classificador/roteador de persona (gpt-5-mini)";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+58;Grau de restrição;restrito;restrito
+58;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+58;Grau de restrição;restrito;braço de comparação com LLM livre (só na obs)
+58;Grau de restrição (obs: o que restou ao aluno);Ferramenta própria com prompt de sistema, persona e limite de tamanho. O aluno formula perguntas por voz sobre conceitos, lê/ouve a explicação e indica quando entendeu o suficiente para seguir. Na condição baseline, ChatGPT com configuração padrão, sem restrições.;Tarefa sem escrita de código (responde questões, estuda conceitos)
+58;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+59;Atividade do aprendiz mediada;NÃO INFORMADO;NÃO INFORMADO
+59;Papel da LLM;NÃO INFORMADO;NÃO INFORMADO
+59;Grau de restrição;livre;livre
+59;Grau de restrição;livre;grau mais restrito entre os braços com LLM: livre
+59;Grau de restrição (obs: o que restou ao aluno);"Nenhuma orientação ou configuração do ChatGPT é descrita; o grupo experimental podia usá-lo nas tarefas de casa. Ao aluno restava resolver as tarefas (com ou sem delegar ao ChatGPT) e fazer as provas sozinho, sem ChatGPT. Os autores sugerem como trabalho futuro instruções de uso/prompts.";Varia por aluno (uso livre: de escrever tudo a colar a resposta)
+59;Forma de contato (dimensão extra);livre;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+60;Atividade do aprendiz mediada;"revisão/refatoração; outra: identificação/detecção de code smells; explicação/compreensão de código; reflexão/metacognição";Explicação/compreensão de código
+60;Atividade do aprendiz mediada;"revisão/refatoração; outra: identificação/detecção de code smells; explicação/compreensão de código; reflexão/metacognição";Revisão/refatoração
+60;Atividade do aprendiz mediada;"revisão/refatoração; outra: identificação/detecção de code smells; explicação/compreensão de código; reflexão/metacognição";Reflexão/metacognição
+60;Atividade do aprendiz mediada;"revisão/refatoração; outra: identificação/detecção de code smells; explicação/compreensão de código; reflexão/metacognição";Outra
+60;Atividade do aprendiz mediada;"revisão/refatoração; outra: identificação/detecção de code smells; explicação/compreensão de código; reflexão/metacognição";"outra: Outros (tradução de código e geração de dados; mensagens de erro do compilador; detecção de code smells)"
+60;Papel da LLM;"gerador de código refatorado; apoio à detecção de code smells; fonte de feedback/exemplos de solução para análise crítica";Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+60;Papel da LLM;"gerador de código refatorado; apoio à detecção de code smells; fonte de feedback/exemplos de solução para análise crítica";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+60;Grau de restrição;orientado;orientado
+60;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+60;Grau de restrição (obs: o que restou ao aluno);"O uso do ChatGPT foi inserido em etapas definidas do método (identificação de smells, refatoração por IA, análise e refatoração manual, análise final), sem configuração ou limitação da ferramenta. Na etapa de refatoração, o ChatGPT realiza a tarefa e o aluno revisa, o que se aproxima de 'substitutivo'; porém os alunos também identificaram smells, refataram manualmente quando necessário (76% usaram outras ferramentas além do ChatGPT; média de 66% da refatoração feita pelo ChatGPT), compararam métricas e avaliaram criticamente. O que restou ao aluno: identificar code smells, formular o prompt com descrição do problema, validar e melhorar a refatoração gerada e analisar métricas do código original e refatorado.";Revisa, integra ou corrige código gerado pela LLM
+60;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+61;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; outra: esclarecimento de sintaxe e conceitos; verificação de código";Escrita de código
+61;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; outra: esclarecimento de sintaxe e conceitos; verificação de código";Depuração
+61;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; outra: esclarecimento de sintaxe e conceitos; verificação de código";Explicação/compreensão de código
+61;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; outra: esclarecimento de sintaxe e conceitos; verificação de código";Outra
+61;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; outra: esclarecimento de sintaxe e conceitos; verificação de código";outra: Dúvidas sobre conceitos/teoria fora do código
+61;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código; outra: esclarecimento de sintaxe e conceitos; verificação de código";outra: Consulta de sintaxe, API, bibliotecas
+61;Papel da LLM;tutor (assistente de ensino virtual);"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+61;Grau de restrição;orientado;orientado
+61;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+61;Grau de restrição (obs: o que restou ao aluno);"O artigo define o propósito do uso (apoio a sintaxe, exemplos, depuração e verificação), mas não descreve roteiro de prompts, treinamento nem configuração; pode ser lido como 'livre'. Ao aluno restava fazer os mesmos exercícios e tarefas semanais do grupo controle, consultando o ChatGPT; os alunos relatam que ele 'gave me direct answers'.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+61;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+62;Atividade do aprendiz mediada;"escrita de código; depuração; compreensão do problema; explicação/compreensão de código";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+62;Atividade do aprendiz mediada;"escrita de código; depuração; compreensão do problema; explicação/compreensão de código";Escrita de código
+62;Atividade do aprendiz mediada;"escrita de código; depuração; compreensão do problema; explicação/compreensão de código";Depuração
+62;Atividade do aprendiz mediada;"escrita de código; depuração; compreensão do problema; explicação/compreensão de código";Explicação/compreensão de código
+62;Papel da LLM;"avaliador/feedback (revisor de código); tutor que responde perguntas";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+62;Papel da LLM;"avaliador/feedback (revisor de código); tutor que responde perguntas";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+62;Grau de restrição;restrito;restrito
+62;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+62;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria configurada para não entregar código; alunos também receberam instruções sobre recursos e uso (p. 8118). O aluno escreve, compila e corrige o próprio código; a LLM só revisa, aponta erros e responde a perguntas de forma breve. Podiam recorrer ao LPLE ou ao professor.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho)"
+62;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+63;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código";Escrita de código
+63;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código";Depuração
+63;Atividade do aprendiz mediada;"escrita de código; depuração; explicação/compreensão de código";Explicação/compreensão de código
+63;Papel da LLM;Assistente/tutor conversacional de programação (gera exemplos de código, explica e dá sugestões de depuração);"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+63;Papel da LLM;Assistente/tutor conversacional de programação (gera exemplos de código, explica e dá sugestões de depuração);Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+63;Grau de restrição;orientado;orientado
+63;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+63;Grau de restrição (obs: o que restou ao aluno);"O uso foi combinado com orientação do professor, mas o artigo não descreve regras, roteiro de prompts nem configuração da ferramenta. O que restou ao aluno: desenvolver o projeto do jogo em Python (problematização, planejamento, colaboração, apresentação, reflexão), usando a IA para exemplos, explicações e sugestões de depuração; alunos relatam refinar código gerado pela IA.";"Escreve o código e pede ajuda sob demanda; a LLM pode dar trechos ou correções"
+63;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+64;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; depuração; compreensão do problema; revisão/refatoração; outra (aprendizado de conceitos de programação)";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+64;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; depuração; compreensão do problema; revisão/refatoração; outra (aprendizado de conceitos de programação)";Escrita de código
+64;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; depuração; compreensão do problema; revisão/refatoração; outra (aprendizado de conceitos de programação)";Depuração
+64;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; depuração; compreensão do problema; revisão/refatoração; outra (aprendizado de conceitos de programação)";Explicação/compreensão de código
+64;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; depuração; compreensão do problema; revisão/refatoração; outra (aprendizado de conceitos de programação)";Revisão/refatoração
+64;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; depuração; compreensão do problema; revisão/refatoração; outra (aprendizado de conceitos de programação)";Outra
+64;Atividade do aprendiz mediada;"explicação/compreensão de código; escrita de código; depuração; compreensão do problema; revisão/refatoração; outra (aprendizado de conceitos de programação)";outra: Dúvidas sobre conceitos/teoria fora do código
+64;Papel da LLM;NÃO INFORMADO;NÃO INFORMADO
+64;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+64;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+64;Grau de restrição (obs: o que restou ao aluno);"Não há intervenção; o uso foi espontâneo pelos alunos, com políticas variando por professor (uso permitido com registro e refação sem apoio no caso do Professor 3; orientação sobre uso consciente; proibição em provas). O que restou ao aluno variou: fazer as atividades, eventualmente refazê-las sem LLM e realizar provas sem ferramenta.";Varia por aluno (uso livre: de escrever tudo a colar a resposta)
+64;Forma de contato (dimensão extra);NÃO INFORMADO;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+64;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho
+65;Atividade do aprendiz mediada;escrita de código;Escrita de código
+65;Papel da LLM;gerador de código (assistente de código que sugere trechos/soluções);Gerar a resposta/código (solução, trechos, código corrigido ou refatorado)
+65;Grau de restrição;orientado;orientado
+65;Grau de restrição;orientado;grau mais restrito entre os braços com LLM: orientado
+65;Grau de restrição (obs: o que restou ao aluno);"Houve treinamento prévio e demonstração prática; a ferramenta não foi limitada. O aluno escrevia/solicitava código ao Copilot, podia alterar livremente o código gerado e enviava a solução em Java; o Copilot podia gerar a solução inteira.";Revisa, integra ou corrige código gerado pela LLM
+65;Forma de contato (dimensão extra);orientado;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+66;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; revisão/refatoração (sugestões de otimização); perguntas e respostas sobre problemas (outra)";Depuração
+66;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; revisão/refatoração (sugestões de otimização); perguntas e respostas sobre problemas (outra)";Explicação/compreensão de código
+66;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; revisão/refatoração (sugestões de otimização); perguntas e respostas sobre problemas (outra)";Revisão/refatoração
+66;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; revisão/refatoração (sugestões de otimização); perguntas e respostas sobre problemas (outra)";Outra
+66;Atividade do aprendiz mediada;"depuração; explicação/compreensão de código; revisão/refatoração (sugestões de otimização); perguntas e respostas sobre problemas (outra)";outra: Dúvidas sobre conceitos/teoria fora do código
+66;Papel da LLM;"tutor de depuração / avaliador-feedback (sistema multiagente: agente de sintaxe, de análise de algoritmo e de otimização); assistente de Q&A";Avaliar/dar feedback sobre o código ou o trabalho do aluno (inclui apontar erros)
+66;Papel da LLM;"tutor de depuração / avaliador-feedback (sistema multiagente: agente de sintaxe, de análise de algoritmo e de otimização); assistente de Q&A";Dar dicas ou passos graduais, sem a solução
+66;Papel da LLM;"tutor de depuração / avaliador-feedback (sistema multiagente: agente de sintaxe, de análise de algoritmo e de otimização); assistente de Q&A";"Explicar (conceitos, código, erros; tutor de perguntas e respostas)"
+66;Grau de restrição;restrito;restrito
+66;Grau de restrição;restrito;grau mais restrito entre os braços com LLM: restrito
+66;Grau de restrição;restrito;braço de comparação com LLM livre (só na obs)
+66;Grau de restrição (obs: o que restou ao aluno);"Ferramenta própria (GPT-3.5 Turbo com fine-tuning, prompt de sistema, RAG e agentes acionados automaticamente após submissão com erro). O aluno escreve/corrige o código e ressubmete; a LLM dá diagnóstico, dicas hierárquicas e visualizações — embora alguns exemplos (Fig. 10) indiquem correções concretas de linhas de código. No grupo controle da Seção 3.3, uso de LLM comum sob demanda, em Q&A de uma só resposta.";"Escreve todo o código; a LLM só orienta, explica ou dá feedback (não entrega código por desenho) [ressalva: a LLM às vezes entregou código]"
+66;Forma de contato (dimensão extra);restrito;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+67;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; outra (busca de sintaxe, bibliotecas e estruturas de dados)";Compreensão do problema (entender enunciado, requisitos, conceitos da tarefa)
+67;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; outra (busca de sintaxe, bibliotecas e estruturas de dados)";Escrita de código
+67;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; outra (busca de sintaxe, bibliotecas e estruturas de dados)";Depuração
+67;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; outra (busca de sintaxe, bibliotecas e estruturas de dados)";Explicação/compreensão de código
+67;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; outra (busca de sintaxe, bibliotecas e estruturas de dados)";Outra
+67;Atividade do aprendiz mediada;"compreensão do problema; escrita de código; depuração; explicação/compreensão de código; outra (busca de sintaxe, bibliotecas e estruturas de dados)";outra: Consulta de sintaxe, API, bibliotecas
+67;Papel da LLM;ferramenta de apoio/assistente suplementar (fonte de respostas durante provas e tarefas);Assistente geral sob demanda, sem papel específico descrito
+67;Grau de restrição;NÃO INFORMADO;NÃO INFORMADO
+67;Grau de restrição;NÃO INFORMADO;grau mais restrito entre os braços com LLM: NÃO INFORMADO
+67;Grau de restrição (obs: o que restou ao aluno);"O artigo só informa que o grupo experimental podia usar o ChatGPT nas provas e tarefas; não descreve instruções, roteiro de prompts ou limitações (também não diz explicitamente que não havia). O aluno precisava entregar respostas escritas/código (desenvolver programas completos no Visual Studio), podendo consultar o ChatGPT à vontade.";Varia por aluno (uso livre: de escrever tudo a colar a resposta)
+67;Forma de contato (dimensão extra);NÃO INFORMADO;Uso direto sob demanda (chat geral ou ferramenta com conversa/assistente no editor)
+67;Origem da descrição (dimensão extra);;uso observado/relatado pelos alunos, não o desenho

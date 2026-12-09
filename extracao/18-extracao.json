@@ -1,0 +1,195 @@
+{
+ "artigo": "18",
+ "arquivo": "18-Coding Error-Based Reflective Learning with ChatGPT A Study on Higher-order Thinking Skills in Programming Education.pdf",
+ "campos": {
+  "Título": {
+   "valor": "Coding Error-Based Reflective Learning with ChatGPT: A Study on Higher-order Thinking Skills in Programming Education",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Autores": {
+   "valor": "Chen, P.-H.; Huang, Y.-M.; Wu, T.-T.; Lee, H.-Y.",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Ano": {
+   "valor": "2024",
+   "estado": "OK",
+   "evidencia": "p. 1: ACM Reference Format: \"2024 ... December 13–15, 2024, Tokyo, Japan\"",
+   "obs": ""
+  },
+  "Veículo": {
+   "valor": "The 6th International Conference on Modern Educational Technology (ICMET 2024)",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Tipo de estudo": {
+   "valor": "quase-experimento",
+   "estado": "OK",
+   "evidencia": "p. 1 Resumo: \"The quasi-experimental study investigates the impact\"",
+   "obs": "Grupos EG e CG com atribuição por semestre de matrícula, pré e pós-teste."
+  },
+  "LLM utilizada": {
+   "valor": "ChatGPT",
+   "estado": "OK",
+   "evidencia": "p. 3, Seção 3.3: \"system ... using ChatGPT, specifically designed for programming education\"",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Só aparece 'ChatGPT'; relatados apenas parâmetros (temperature 0.5, frequency penalty 1.0), sem versão do modelo."
+  },
+  "Tarefa pedagógica": {
+   "valor": "Geração de relatórios reflexivos personalizados com base nos erros de código registrados do aluno (categorias de erro, dicas e sugestões de melhoria)",
+   "estado": "OK",
+   "evidencia": "p. 3, Seção 3.3: \"ChatGPT to analyze the logged error codes and generate a tailored reflective report\"",
+   "obs": ""
+  },
+  "Nível de ensino": {
+   "valor": "Educação Superior – graduação",
+   "estado": "OK",
+   "evidencia": "p. 2, Seção 3.1: \"undergraduate Python programming course\"",
+   "obs": "Termo original: undergraduate students."
+  },
+  "Disciplina ou contexto": {
+   "valor": "Curso de programação em Python (graduação), universidade no sul de Taiwan; N=49 (EG=25, CG=24); dois semestres, 8 semanas cada",
+   "estado": "OK",
+   "evidencia": "p. 2, Seção 3.1: \"A total of 49 students participated over two semesters\"",
+   "obs": ""
+  },
+  "Benefícios reportados": {
+   "valor": "[medido] melhora significativa em pensamento crítico (F=6.85, p<0.05) e resolução de problemas (F=8.34, p<0.01) no EG em relação ao CG; [percebido/proposto pelos autores] feedback personalizado e direcionado ajuda a entender e enfrentar dificuldades, e equilibra benefícios da IA com pensamento independente",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção 4: \"critical thinking (F = 6.85, p < 0.05) and problem-solving (F = 8.34, p < 0.01)\"",
+   "obs": "Os benefícios explicativos são interpretações dos autores, não medidos."
+  },
+  "Limitações reportadas": {
+   "valor": "[estudo] foco em Python limita generalização; [estudo] amostra relativamente pequena; [estudo] curta duração pode não captar impactos de longo prazo; [LLM] não houve diferença significativa em criatividade (relatórios focados em corrigir erros)",
+   "estado": "OK",
+   "evidencia": "p. 6, Seção 6: \"the relatively small sample size and the short duration of the study may not fully capture the long-term impacts\"",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "valor": "Sim — pré e pós-teste de HOTS (pensamento crítico, resolução de problemas, criatividade)",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção 3.4: \"validated HOTS scale ... rated on a 5-point Likert scale\"",
+   "obs": "O instrumento é escala Likert autorrelatada de HOTS, não teste de desempenho em programação; tratado como medida de habilidade pelos autores.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+    "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Sim — pré e pós-teste de HOTS (pensamento crítico, resolução de problemas, criatividade)"
+   }
+  },
+  "Método de avaliação": {
+   "valor": "Pré-teste e pós-teste com escala de HOTS (Hwang et al., 11 itens, Likert 5 pontos; alfa de Cronbach 0,81/0,84/0,78); grupo experimental × controle; ANCOVA com pré-teste como covariável",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção 3.4: \"ANCOVA ... pre-test HOTS scores were used as a covariate\"",
+   "obs": ""
+  },
+  "Resultados reportados": {
+   "valor": "Positivo (misto por dimensão). Pensamento crítico: EG pós M=15.6 (SD 1.96) vs CG M=14.0 (SD 2.05), F=6.85, p=0.012, η² parcial=0.130. Resolução de problemas: EG M=14.5 vs CG M=13.4, F=8.34, p=0.006, η²=0.154. Criatividade: EG M=10.6 vs CG M=9.92, F=3.68, p=0.061, η²=0.074 (sem diferença significativa).",
+   "estado": "OK",
+   "evidencia": "p. 5, Tabelas 2 e 3",
+   "obs": ""
+  },
+  "Atividade do aprendiz mediada": {
+   "valor": "reflexão/metacognição; depuração",
+   "estado": "OK",
+   "evidencia": "p. 3, Seção 3.3: relatório gerado após a aula com análise de erros e dicas para resolvê-los",
+   "obs": "Reflexão sobre erros de código após tentativa independente."
+  },
+  "Papel da LLM": {
+   "valor": "Gerador de relatórios reflexivos/feedback personalizado sobre erros (avaliador/feedback)",
+   "estado": "OK",
+   "evidencia": "p. 3, Seção 3.3: \"Reflective Report Generation: ... ChatGPT to analyze the logged error codes and generate a tailored reflective report\"",
+   "obs": ""
+  },
+  "Grau de restrição": {
+   "valor": "restrito",
+   "estado": "OK",
+   "evidencia": "p. 3-4, Seção 3.3: \"system's parameters were fine-tuned ... temperature ... 0.5\"; \"Prompt engineering ... carefully crafted\"",
+   "obs": "O aluno resolve os problemas sozinho; depois de concluir a lição, solicita o relatório com um botão e a LLM só analisa os erros registrados e dá dicas; sem interação livre com o ChatGPT."
+  },
+  "Competência-alvo": {
+   "valor": "Habilidades de pensamento de ordem superior (HOTS): pensamento crítico, resolução de problemas e criatividade",
+   "estado": "OK",
+   "evidencia": "p. 1 Resumo: \"enhance HOTS while maintaining independent thinking\"",
+   "obs": ""
+  },
+  "Mudança de conteúdo declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há declaração de mudança do conteúdo ensinado."
+  },
+  "Mudança de avaliação declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há declaração sobre mudança no método de avaliar estudantes."
+  },
+  "Dependência investigada": {
+   "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+   "estado": "OK",
+   "evidencia": "p. 1, Introdução: \"reflection ... can reduce the risk of overreliance on tools like ChatGPT\"",
+   "obs": "Dependência é motivação do desenho (reflexão após tentativa independente), mas não foi medida nem analisada; conclusão afirma que o método a mitigaria sem medida.",
+   "revisao": {
+    "data": "2026-11-05",
+    "estado_anterior": "OK",
+    "valor_anterior": "Não",
+    "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+   }
+  },
+  "Desempenho medido sem LLM": {
+   "valor": "Não — pós-teste é escala Likert autorrelatada de HOTS; o CG não usou LLM, mas a medida é de percepção",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção 3.4: \"rated on a 5-point Likert scale\"",
+   "obs": "O grupo de controle fez a reflexão tradicional sem ChatGPT, porém a medida é autorrelato, não desempenho.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+    "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Não — pós-teste é escala Likert autorrelatada de HOTS; o CG não usou LLM, mas a medida é de percepção"
+   }
+  },
+  "Retenção": {
+   "valor": "Não — pós-teste ao fim da semana 8, sem follow-up",
+   "estado": "OK",
+   "evidencia": "p. 2, Seção 3.2: \"post-tests were conducted after the end of the eighth week\"",
+   "obs": ""
+  },
+  "Fatores do estudante analisados": {
+   "valor": "Nível prévio de HOTS (pré-teste usado como covariável na ANCOVA)",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção 3.4: \"pre-test HOTS scores were used as a covariate\"",
+   "obs": ""
+  },
+  "Efeito diferencial reportado": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Nenhuma análise de efeito diferencial por nível inicial; sem interação reportada. Conclusão cita 'novice and experienced programmers' sem dado.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+    "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "Não reportado: o pré-teste serviu apenas como controle estatístico"
+   }
+  }
+ },
+ "leitura": {
+  "paginas": 7,
+  "tabelas_ou_figuras_ilegiveis": [
+   "Figura 5 (texto do relatório de exemplo, pequeno)"
+  ]
+ }
+}

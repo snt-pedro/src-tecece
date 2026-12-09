@@ -1,0 +1,205 @@
+{
+  "artigo": "36",
+  "arquivo": "36-Exploring characteristics of primary school students’ self-regulated learning (SRL) behaviors in human-GenAI collaborative programming learning environments - Insights from a proposed framework.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Exploring characteristics of primary school students' self-regulated learning (SRL) behaviors in human-GenAI collaborative programming learning environments: Insights from a proposed framework",
+      "estado": "OK",
+      "evidencia": "p. 1",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Ma, X.; Li, C.; Xu, J.; Zhu, S.; Li, Y.",
+      "estado": "OK",
+      "evidencia": "p. 1",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Computers & Education 240 (2026) 105453\"",
+      "obs": "Aceito em 6 set. 2025; disponível online em 7 set. 2025; volume de 2026."
+    },
+    "Veículo": {
+      "valor": "Computers & Education",
+      "estado": "OK",
+      "evidencia": "p. 1",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "estudo observacional/exploratório",
+      "estado": "OK",
+      "evidencia": "p. 6, Seção 3.4: \"This study employed multiple learning analytics methods\"; p. 4: \"36 sixth-grade students\"",
+      "obs": "Sem grupo controle; análise de clusters (K-means), estatística descritiva e análise sequencial (lag sequential analysis) de 18 gravações de tela, com framework de análise de comportamentos SRL proposto pelos autores."
+    },
+    "LLM utilizada": {
+      "valor": "Tongyi Qianwen (chatbot GenAI ajustado com RAG, integrado à plataforma)",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.2: \"The GenAI chatbot was fine-tuned from a Chinese Large Language Model (LLM) named Tongyi Qianwen\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "valor": "qwen-plus",
+      "estado": "OK",
+      "evidencia": "p. 13, Appendix A: \"fine-tuned on the Chinese LLM Tongyi Qianwen and the model version is qwen-plus\"",
+      "obs": "Chatbot com estratégia RAG sobre livros didáticos de Information Technology (5º e 6º anos, Zhejiang Education Press, 2023)."
+    },
+    "Tarefa pedagógica": {
+      "valor": "responder dúvidas de programação (perguntas livres); decomposição de problemas; modelagem abstrata; apoio ao design de algoritmos; explicação de código; interpretação de mensagens de erro (feedback)",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.2: \"several specialized triggers, including problem decomposition, abstract modeling, algorithm design, code explanation, and error message interpretation\"",
+      "obs": "Gatilhos (triggers) com templates de prompt; o chatbot responde apenas a perguntas de TI do K-12."
+    },
+    "Nível de ensino": {
+      "valor": "Ensino Fundamental – anos finais",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 3.1: \"36 sixth-grade students from a typical public primary school located in Hangzhou\"",
+      "obs": "Termo original: 'sixth-grade students' de 'primary school' (China). Pela etapa (primary school) corresponde a anos iniciais; pela série/idade (6º ano) no Brasil seria Ensino Fundamental – anos finais.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mapeamento do nível de ensino",
+        "regra": "Mapeamento pela série/idade (LDB); “university” → graduação; sem série nem idade: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Ensino Fundamental – anos iniciais"
+      }
+    },
+    "Disciplina ou contexto": {
+      "valor": "Curso de programação na disciplina de Information Technology (escola pública primária, Hangzhou, China); plataforma de programação colaborativa humano-GenAI; trabalho em duplas; N=36 (18 duplas); 8 semanas (análise focada na aula do projeto final)",
+      "estado": "OK",
+      "evidencia": "p. 4-5: \"designed eight-week human-GenAI collaborative programming learning course\"; \"randomly divided into 18 pairs\"",
+      "obs": "Semanas 1-4: tarefas básicas; 3 semanas: projeto 'Han Xin Counts His Soldiers'; última semana: projeto 'Treasure Chest Scavenger Hunt', gravado em tela e analisado."
+    },
+    "Benefícios reportados": {
+      "valor": "[observado] estudantes mostraram forte adaptabilidade na integração da GenAI (comportamentos colaborativos com GenAI = 18% das ações); [percebido/interpretado] o feedback instantâneo da GenAI pode apoiar o processo de autorregulação (ex.: depuração reflexiva a partir de prompts de erro); [observado] estudantes PSU e HPU usaram a GenAI para decomposição de problemas e feedback para modificar a lógica do código; [interpretado] GenAI atua como assistente de programação eficaz e ferramenta de SRL",
+      "estado": "OK",
+      "evidencia": "p. 10, Seção 5.1: \"students showed strong adaptability in integrating GenAI, with their collaborative behaviors accounting for 18 % of their total actions\"; p. 12: \"The instant feedback feature of GenAI can effectively support students' self-regulation process\"",
+      "obs": "Não há benefício medido de forma causal (sem comparação ou pré/pós-teste)."
+    },
+    "Limitações reportadas": {
+      "valor": "[estudantes] baixo engajamento em verificação de código e depuração (execução 1,2%; depuração 1%) e excesso de confiança nas saídas da GenAI, com risco de 'preguiça metacognitiva'; [estudantes] grupo LPU com dependência passiva da GenAI e uso fragmentado de estratégias; [estudantes] dificuldade de digitação dificulta a interação com a GenAI; [estudantes] risco de distração mediada por tecnologia; [LLM] eficácia da GenAI depende das capacidades de SRL dos usuários; [estudo] amostra pequena, por conveniência e desbalanceada, de uma única escola; [estudo] não considerou estratégias afetivas de SRL; [estudo] rubrica de avaliação simplificada; [estudo] plataforma sem prompts de reflexão, o que impediu analisar a fase de autorreflexão",
+      "estado": "OK",
+      "evidencia": "p. 10: \"over-trust in GenAI outputs, indicated that GenAI might bring about both benefits and risks for education\"; p. 12: \"sample size of this study was relatively small\"; p. 11: \"A notable risk is technology-mediated distraction\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.3: \"18 projects finished by 18 pairs of students were collected for summative assessment\"",
+      "obs": "Houve avaliação somativa do projeto final (rubrica: resolução de problemas e habilidade de codificação), mas apenas para agrupar os estudantes em clusters; não houve pré-teste, grupo controle nem análise do efeito da LLM na aprendizagem. O foco foi descrever comportamentos de SRL."
+    },
+    "Método de avaliação": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Não houve avaliação de impacto na aprendizagem; rubrica somativa usada só para clusterização (K-means)."
+    },
+    "Resultados reportados": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Resultados descritivos (não de impacto): clusters PSU (4 duplas; M problem solving=2.75, coding=4.50), HPU (8 duplas; 4.63; 4.75), LPU (6 duplas; 2.83; 2.50); SRL: autocontrole 65,8%, auto-observação 19%, análise da tarefa 12,1%, estagnação 3,2%."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "compreensão do problema; planejamento/decomposição; escrita de código; explicação/compreensão de código; depuração",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.2: \"The 'problem decomposition' trigger assisted students in analyzing programming problems\"; \"'error message interpretation' trigger offered explanations for any runtime errors\"; p. 9: \"students took the initiative to ask GenAI questions to help write codes\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "tutor/assistente de programação (chatbot que responde perguntas e dá feedback); ferramenta de apoio à autorregulação",
+      "estado": "OK",
+      "evidencia": "p. 11: \"GenAI serves as both an effective programming assistant (...) and a SRL tool\"; p. 5: \"interacting with GenAI chatbot for feedback\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.2: \"with filtering applied to remove keywords deemed irrelevant (...) Its main function was to exclusively address students' inquiries pertaining to K-12 information technology coursework\"; p. 14: \"limit the response to 500 characters\"",
+      "obs": "Chatbot próprio, ajustado com RAG sobre livro didático, com filtro de palavras-chave, gatilhos com templates de prompt e respostas limitadas a 500 caracteres. O aluno (em dupla) entende a tarefa, escreve, executa, comenta e depura o código; a GenAI decompõe o problema, explica código e erros e responde perguntas."
+    },
+    "Competência-alvo": {
+      "valor": "autorregulação da aprendizagem (SRL)/metacognição; resolução de problemas; habilidade de codificação; pensamento computacional",
+      "estado": "OK",
+      "evidencia": "p. 6, Seção 3.4: \"programming learning performance (...) from two dimensions: problem solving and coding skill\"; p. 13: \"Five triggers were designed to operationalize the 'Computational Thinking' competencies\"",
+      "obs": ""
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "[recomendada] treinamento de estratégias metacognitivas e integração do ensino de programação apoiado por GenAI ao referencial teórico de SRL",
+      "estado": "OK",
+      "evidencia": "p. 12, Seção 6: \"highlighting the urgency of metacognitive strategy training\"; \"GenAI-supported programming teaching should be deeply integrated with SRL theoretical framework\"",
+      "obs": "Não declaram mudança efetiva de conteúdo no estudo; há apenas recomendações gerais, que podem ser lidas como mudança de abordagem/conteúdo.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[recomendada] treinamento de estratégias metacognitivas e integração do ensino de programação apoiado por GenAI ao referencial teórico de SRL"
+      }
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "[recomendada] avaliação em tempo real do progresso dos estudantes com dados multimodais (clickstream, eye-tracking) e IA; mecanismo de alerta precoce baseado em clusters; análise dinâmica de SRL com dados temporais",
+      "estado": "OK",
+      "evidencia": "p. 11, Seção 5.2: \"employing AI technologies like deep learning for real-time assessment of student learning progress\"; p. 1: \"utilizing multimodal data and AI for learning assessment and feedback\"",
+      "obs": "Nenhuma mudança efetivada no estudo."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [analisada] — inferida da análise de frequência e sequência de comportamentos (perguntar/ler respostas da GenAI × depurar/executar)",
+      "estado": "OK",
+      "evidencia": "p. 10, Seção 5.1: \"Students in LPU exhibited substantially higher human-GenAI collaboration frequency than the population mean (...) suggested a pronounced dependence on GenAI\"",
+      "obs": "Não era objetivo nem hipótese do estudo; a dependência é discutida como interpretação dos dados de comportamento: o grupo LPU mostrou dependência passiva da GenAI (AGQ M=4.00 vs média 2.56; RGA M=17.33), e o conjunto da amostra mostrou baixa verificação de código e excesso de confiança nas saídas da GenAI.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — inferida da análise de frequência e sequência de comportamentos (perguntar/ler respostas da GenAI × depurar/executar)",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.2: \"During the process, students may leverage the GenAI chatbot for help\"",
+      "obs": "A avaliação somativa e as gravações de tela foram feitas com a GenAI disponível na plataforma."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 3.3: \"data from summative assessment of students' performance in their final project\"",
+      "obs": "Só há avaliação do projeto final, sem medida tardia."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 6, Seção 3.4: \"students would be identified as distinct clusters based on their programming learning performance in the summative assessment\"",
+      "obs": "O fator de segmentação é o desempenho medido ao fim do curso, não uma característica prévia. A ausência de exposição prévia à GenAI é só descritiva (p. 5). Os autores discutem 'SRL capabilities' como moderador, mas medidas no próprio estudo.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+        "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Desempenho no projeto final (clusters PSU, HPU, LPU) usado para segmentar a análise de comportamentos de SRL; nenhuma característica prévia foi analisada"
+      }
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Diferenças descritas segundo clusters de desempenho final (não fator prévio), sem teste estatístico de diferença entre grupos além das transições sequenciais significativas (z > 1.96).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+        "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "O uso da GenAI variou entre clusters: LPU fez mais perguntas à GenAI (AGQ M=4.00) e leu mais respostas (RGA M=17.33), com dependência passiva e pouca alternância entre estratégias; HPU fez menos perguntas (AGQ M=1.50), tentava resolver sozinho antes de pedir ajuda e alternava muito entre autocontrole e auto-observação; PSU usou mais os botões de gatilho e depurou com base no feedback"
+      }
+    }
+  },
+  "leitura": {
+    "paginas": 16,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Fig. 5 (p. 9): rótulos numéricos das barras pequenos, lidos pelas médias citadas no texto",
+      "Fig. 6 (p. 9): valores de z nos diagramas pouco legíveis; usados os valores do texto"
+    ]
+  }
+}

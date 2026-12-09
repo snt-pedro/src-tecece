@@ -1,0 +1,149 @@
+{
+  "artigo": "50",
+  "arquivo": "50-Is-there-a-difference-in-cognition-and-behavior-among-learners-with-different-learning-styles.pdf",
+  "titulo": "Is there a difference in cognition and behavior among learners with different learning styles when using GenAI-assisted learning? An empirical analysis based on programming learning",
+  "leitura": {
+    "paginas": 16,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Tabela 4 (p. 10 do PDF / p. 4060) está rotacionada e em fonte pequena; legível no geral, mas valores individuais de resíduos são difíceis de conferir. Não é decisiva para a viabilidade."
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3 Research content",
+      "trecho": "the teacher guided the students in understanding the basic operation of Chat GLM(One of the most widely used large models in China",
+      "obs": "Chat GLM é a única LLM usada; o texto às vezes diz apenas 'GenAI'."
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3",
+      "trecho": "Chat GLM(One of the most widely used large models in China and is outstanding in the field of programming. Website: https://www.zhipucn.com/)",
+      "obs": "Informa só o nome 'Chat GLM' e o site; nenhuma versão ou modelo específico (busquei 'version', 'GLM-' em Métodos, Tabelas 1–4 e Discussão)."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3; p. 4 (p. 4054), Seção 3 e Figura 1",
+      "trecho": "the experimental group was informed that they could ask for problem-solving ideas, review forgotten knowledge points, and have their code checked",
+      "obs": "Apoio à resolução de uma tarefa de programação cronometrada (problema 'Tortoise and Hare Race Prediction', 40 min) como assistente."
+    },
+    "Nível de ensino": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.2 Research participants; Keywords p. 2",
+      "trecho": "we recruited 37 students from an information technology club at a middle school in North China",
+      "obs": "'Middle school' na China pode ser junior (≈ Ensino Fundamental anos finais) ou senior (≈ Ensino Médio); o artigo não informa série nem idade."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 do PDF (p. 4055), Seções 4.2 e 4.3",
+      "trecho": "C++ programming is a part of the course content, and the difficulty level of the problems aligns well with the students' programming skills in this club",
+      "obs": "Clube de tecnologia da informação (atividade extracurricular), programação em C++, plataforma Zhili (code-edu.net)."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 do PDF (p. 4057), Seção 5.1 e Tabela 2; p. 12 (p. 4062), Seção 6.1",
+      "trecho": "compared to programming alone, collaborating with Chat GLM for programming learning can significantly improve the learner's performance",
+      "obs": "Melhor nota e menor tempo de programação; discussão cita feedback instantâneo e motivação."
+    },
+    "Limitações reportadas": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 12 do PDF (p. 4062), Seção 6.1; p. 13 (p. 4063), Seção 6.4",
+      "trecho": "However, GenAI also has significant negative impacts on programming learning. ... If students adopt it without sufficient verification, it may have adverse effects",
+      "obs": "As limitações da abordagem (código inadequado, dependência excessiva) são apresentadas como possibilidades argumentativas e apoiadas em literatura, sem medição direta; só a tendência de 'over-reliance' dos aprendizes ativos é ligada aos padrões de comportamento observados. Limitações metodológicas do estudo (amostra) aparecem na p. 14."
+    },
+    "Avaliação de impacto": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3; p. 7 (p. 4057), Seção 5.1",
+      "trecho": "The experimental group could utilize Chat GLM to assist with the task, while the control group completed it independently.",
+      "obs": "Há quase-experimento (sim), mas o que se mede é o desempenho na tarefa feita com a LLM disponível, não aprendizagem posterior; o artigo chama isso de 'academic performance'. Duas leituras possíveis sobre se é impacto na aprendizagem."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3; p. 6 (p. 4056), Seções 4.5 e 5.1",
+      "trecho": "researchers randomly assigned the subjects to either the experimental group or the control group, with 21 people in the experimental group and 16 in the control group",
+      "obs": "Nota registrada pela plataforma e tempo de programação extraído das gravações de tela; teste de Mann-Whitney U."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 do PDF (p. 4057), Tabela 2 e Seção 5.1",
+      "trecho": "a significant difference in performance was observed between the experimental group and the control group (p = 0.023 < 0.05)",
+      "obs": "Medianas: nota 40.00 vs 0.00; tempo 38.33 vs 40.00 (p = 0.018). Mediana 0.00 do controle chama atenção, mas está reportada."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7 do PDF (p. 4057), Tabela 1; p. 4 (p. 4054), Seção 3 e Figura 1",
+      "trecho": "In a programming task, learners independently read the topic and write the program. When encountering difficulties, they can turn to GenAI for guidance and support.",
+      "obs": "Tabela 1 detalha: ler a questão, pedir ideias, comparar código, depurar, pedir verificação de erros (HCE), copiar respostas."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 do PDF (p. 4054), Seção 3 Theoretical framework",
+      "trecho": "In this model, GenAI serves as an intelligent programming assistant for learners, aiming to complete preset programming tasks through collaborative efforts.",
+      "obs": "Assistente/colaborador; os dados mostram também uso como gerador de código (PA, CA)."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3",
+      "trecho": "they could ask for problem-solving ideas, review forgotten knowledge points, and have their code checked ... but they should avoid directly asking about the code",
+      "obs": "Instrução de uso com orientação para não pedir o código diretamente; contudo, a Tabela 1 registra cópia de código fornecido pelo Chat GLM, o que indica restrição não imposta."
+    },
+    "Competência-alvo": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 14 do PDF (p. 4064), Seção 7; p. 13 (p. 4063), Seção 6.3",
+      "trecho": "as well as teaching methods to enhance students' questioning ability",
+      "obs": "O estudo não declara uma competência-alvo como objetivo; mede nota e tempo. 'Questioning ability', 'critical thinking' e 'independent thinking' aparecem só na discussão e recomendações."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos (4.3), Discussão (6) e Conclusão (7) menção a conteúdo que passou a ser ou deixou de ser ensinado por causa da LLM; só há uma etapa de familiarização com o Chat GLM e recomendações genéricas aos professores."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos, Discussão e Conclusão alteração do método de avaliar estudantes por causa da LLM; nada é mencionado."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 13 do PDF (p. 4063), Seção 6.4; p. 7 (p. 4057), Tabela 1",
+      "trecho": "active learners tend to utilize external resources efficiently ... it also faces the risk of over-reliance on external tools",
+      "obs": "Dependência não é objetivo nem análise explícita; é inferida na discussão a partir dos padrões de comportamento (cópia de código, LCP). Na Seção 6.1 é só argumento com literatura."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3",
+      "trecho": "The experimental group could utilize Chat GLM to assist with the task, while the control group completed it independently.",
+      "obs": "Valor negativo para o grupo experimental: a única medida de desempenho foi feita com a LLM disponível; o grupo de controle sem LLM existe, mas não há avaliação final sem ferramenta para quem usou a LLM."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3",
+      "trecho": "This study spanned two periods",
+      "obs": "Valor negativo: o estudo ocorreu em duas aulas, sem pós-teste tardio nem follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5 do PDF (p. 4055), Seção 4.3",
+      "trecho": "students were required to complete the Solomon Style Scale based on the Felder-Silverman Learning Style Model",
+      "obs": "Estilo de aprendizagem (ativo, equilibrado, contemplativo) na dimensão de processamento da informação."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 8 do PDF (p. 4058), Tabela 3 e Seção 5.2.2; p. 11 (p. 4061), Figura 5",
+      "trecho": "within the experimental group, there are five active learners, thirteen balanced learners, and three contemplative learners",
+      "obs": "Diferenças de uso (sequências de comportamento) são reportadas; para ganhos, a Tabela 3 usa n = 7/22/8 (37, inclui o controle sem LLM) e não mostra diferença, enquanto o grupo experimental tem 5/13/3. Não fica claro se o efeito em nota/tempo foi avaliado dentro do uso da LLM; redes cognitivas sem diferença significativa."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "A LLM (Chat GLM) é identificada; a versão não é informada, o que é complementar."},
+    "QP2": {"veredito": "PARCIAL", "justificativa": "Tarefa e contexto (clube de TI, C++) são claros, mas 'middle school' não permite mapear com segurança para Ensino Fundamental ou Médio."},
+    "QP3": {"veredito": "PARCIAL", "justificativa": "Benefícios são medidos (nota e tempo); limitações são principalmente argumentativas, sem dado empírico direto."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Há quase-experimento com método e resultados claros, mas mede desempenho na tarefa com a LLM disponível, não aprendizagem, o que torna ambígua a avaliação de impacto."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividades mediadas (Tabela 1), papel de assistente e restrição de uso (evitar pedir o código) estão descritos."},
+    "QP6": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Não há competência-alvo declarada como objetivo, nem mudanças de conteúdo ou avaliação."},
+    "QP7": {"veredito": "PARCIAL", "justificativa": "Fica claro que não houve medida sem LLM para o grupo experimental nem retenção; dependência só é inferida na discussão."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "O estilo de aprendizagem é o fator central analisado; o efeito diferencial sobre os ganhos é ambíguo por inconsistência de n na Tabela 3."}
+  }
+}

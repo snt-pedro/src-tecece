@@ -1,0 +1,193 @@
+{
+ "artigo": "04",
+ "arquivo": "4-Advancing_Robotics_Programming_Education_With_AI_Virtual_Simulation_and_LLM-Assisted_Learning.pdf",
+ "campos": {
+  "Título": {
+   "valor": "Advancing Robotics Programming Education With AI: Virtual Simulation and LLM-Assisted Learning",
+   "estado": "OK",
+   "evidencia": "p. 201, título",
+   "obs": ""
+  },
+  "Autores": {
+   "valor": "Wang, H.; Zong, J.; Qin, Y.; Han, J.; Gao, Z.; Liu, J.; Xu, L.",
+   "estado": "OK",
+   "evidencia": "p. 201, cabeçalho de autoria",
+   "obs": ""
+  },
+  "Ano": {
+   "valor": "2026",
+   "estado": "OK",
+   "evidencia": "p. 201: \"Date of publication 28 April 2026\"",
+   "obs": "IEEE Trans. Education vol. 69, no. 3, junho de 2026"
+  },
+  "Veículo": {
+   "valor": "IEEE Transactions on Education",
+   "estado": "OK",
+   "evidencia": "p. 201, cabeçalho",
+   "obs": ""
+  },
+  "Tipo de estudo": {
+   "valor": "experimento",
+   "estado": "OK",
+   "evidencia": "p. 207, Seção V-A: \"students are divided into two groups: the experimental group... and the control group\"",
+   "obs": "Divisão em dois grupos no ciclo de 2025 (a seção de resumo fala em randomized experimental and control groups; a análise longitudinal compara coortes de anos anteriores sem LLM). Não há detalhe do procedimento de randomização no corpo do texto; também inclui survey TAM e desenvolvimento de plataforma. Rótulo alternativo: estudo de desenvolvimento de ferramenta com avaliação.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+    "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "quase-experimento"
+   }
+  },
+  "LLM utilizada": {
+   "valor": "LLaMA 3 (8B), implantada localmente",
+   "estado": "OK",
+   "evidencia": "p. 205, Seção IV-A: \"Llama 3 is selected as the primary LLM backend\"",
+   "obs": "Texto menciona interface padronizada que suporta DeepSeek e ChatGPT, mas não foram usados no estudo."
+  },
+  "Versão ou variante": {
+   "valor": "Llama 3 8B (8 bilhões de parâmetros)",
+   "estado": "OK",
+   "evidencia": "p. 205: \"the 8-billion parameter version of Llama 3 (Llama 3 8B) is implemented\"",
+   "obs": "Texto do resumo/discussão grafa LLaMA 3 8B."
+  },
+  "Tarefa pedagógica": {
+   "valor": "assistente de depuração (identificar erros de sintaxe e lógica, sugerir correções); explicação conceitual de robótica/algoritmos; dicas de programação; feedback com base no estado da simulação",
+   "estado": "OK",
+   "evidencia": "p. 205, Seção IV: \"identifying syntax and logic errors, suggesting code corrections, and providing conceptual explanations of robotics principles\"",
+   "obs": ""
+  },
+  "Nível de ensino": {
+   "valor": "Educação Superior – graduação",
+   "estado": "OK",
+   "evidencia": "p. 207, Seção V: \"undergraduate students... third-year engineering students\"",
+   "obs": "Termo original: undergraduate, third-year engineering students (automation and intelligent science and technology, China)."
+  },
+  "Disciplina ou contexto": {
+   "valor": "Curso de robótica inteligente (inteligência artificial) com PBL em simulação virtual de UAVs; N=101 no grupo experimental e N=101 no controle (2025); curso de 51 horas-crédito (39 h teoria, 12 h PBL); uma média de 142 interações com a LLM por aluno nas 12 h de simulação",
+   "estado": "OK",
+   "evidencia": "p. 207, V-A; p. 208, Table I e Fig. 3; p. 208 \"each student generates 142 LLM interactions during the 12 h of simulation practice\"",
+   "obs": "Cinco anos letivos (2021-2025) de dados; apenas 2025 usou a LLM em grupo experimental; 2024 também citado como coorte com LLM ('24)."
+  },
+  "Benefícios reportados": {
+   "valor": "[medido] pontuação média nas tarefas de simulação maior no grupo experimental de 2025 (96.60±6.15) que no controle (83.79±28.39), menor dispersão; d de Cohen = 0.6207; [medido] ~96% dos alunos usam ativamente o assistente; [percebido] utilidade e facilidade de uso positivas no TAM (PU 3.33-3.45; PEU 3.40-3.50, escala 1-4); [percebido] apoia correção de erros de código e tradução de lógica de controle em comportamentos executáveis; [percebido] maior engajamento e aprendizagem autorregulada; reduz dependência de instrutores",
+   "estado": "OK",
+   "evidencia": "p. 208: \"d = 0.6207 over '25 experimental group to '25 control group\"; p. 210: \"enhances engagement and helps learners overcome technical barriers\"",
+   "obs": "Autores ressalvam que a melhora em engajamento/desempenho deve ser interpretada no escopo do estudo."
+  },
+  "Limitações reportadas": {
+   "valor": "[LLM] LLaMA 3 8B com conhecimento limitado para algoritmos avançados ou incomuns; [LLM] ausência de percepção visual (texto apenas); [LLM] dificuldade em interpretar estados em tempo real da simulação e respostas imprecisas/desatualizadas; [LLM] menos eficaz em aprendizagem exploratória com abordagens não convencionais; [estudantes] desejo de mais interação física e orientação humana; [estudo] resultados refletem principalmente comportamentos de aprendizagem, evidência do impacto cognitivo mais amplo exige pesquisas futuras; [estudo] projetos independentes excluídos da análise por avaliação subjetiva",
+   "estado": "OK",
+   "evidencia": "p. 210-211, Seção VI-C: \"the LLM assistant currently lacks visual perception\"; p. 209, Seção V-D, itens 1 e 4",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "valor": "Sim — comparação de desempenho nas tarefas de simulação entre grupo com LLM e controle, e entre coortes",
+   "estado": "OK",
+   "evidencia": "p. 207-208, Seção V-B, Table I: \"Score 96.60±6.15 vs 83.79±28.39\"",
+   "obs": "Medida de desempenho (notas geradas pelo sistema) é indicador de aprendizagem de habilidades de programação em robótica."
+  },
+  "Método de avaliação": {
+   "valor": "Grupo experimental (com LLM) × controle (materiais, internet, TAs) no ciclo de 2025; comparação longitudinal com coortes 2021-2024; notas geradas automaticamente pela plataforma (taxa de conclusão de tarefas, tempo de execução); Cohen's d; questionário TAM (101 respostas) com alfa de Cronbach, EFA e SEM",
+   "estado": "OK",
+   "evidencia": "p. 207-208, Seção V-A/B: \"system-generated experimental grades\"; \"TAM-based questionnaire\"",
+   "obs": ""
+  },
+  "Resultados reportados": {
+   "valor": "Positivo. '25 Exp. 96.60±6.15 (N=101) vs '25 Ctl. 83.79±28.39 (N=101); '24 96.52±5.99 (N=160), '23 87.97±24.62 (N=196), '22 85.46±23.56 (N=163), '21 72.01±34.05 (N=207); d=0.4557 ('24 vs '23) e d=0.6207 (Exp vs Ctl '25), efeito médio; tempo na tarefa: Exp 65.18±57.93 vs Ctl 50.22±38.37; TAM: PU alfa 0.83, PEU alfa 0.87, KMO 0.762, beta PEU->PU 0.612 (p<0.001), R2=0.375",
+   "estado": "OK",
+   "evidencia": "p. 208, Table I e texto: \"d = 0.6207... notable to be a medium effect size\"",
+   "obs": "Os autores não relatam teste de significância para a diferença de notas, apenas Cohen's d."
+  },
+  "Atividade do aprendiz mediada": {
+   "valor": "depuração; escrita de código; explicação/compreensão de código; planejamento/decomposição (recomendações algorítmicas)",
+   "estado": "OK",
+   "evidencia": "p. 202 e 205: \"code suggestions, error explanations, and algorithmic recommendations\"; \"debug code, refine implementations\"",
+   "obs": ""
+  },
+  "Papel da LLM": {
+   "valor": "Assistente de ensino (teaching assistant) virtual: tutor/apoio à depuração e explicação conceitual",
+   "estado": "OK",
+   "evidencia": "p. 206, prompt de papel: \"intelligent teaching assistant\"; Seção IV: \"AI assistant\"",
+   "obs": ""
+  },
+  "Grau de restrição": {
+   "valor": "restrito",
+   "estado": "OK",
+   "evidencia": "p. 206, Seção IV-B: escopo limitado a tópicos de robótica; prompt de sistema com papel, limitações e \"step-by-step guided pedagogical approach\"",
+   "obs": "Plataforma própria com prompt de papel e prompts de recuperação de estado (código, erros, estado do agente). O aluno escreve e testa o código na simulação; a LLM orienta, depura e explica. O texto não afirma que a LLM não entrega código, apenas que é pedagógica e passo a passo. Avaliação final com assistente desativado (p. 207)."
+  },
+  "Competência-alvo": {
+   "valor": "habilidades de programação de robótica (projetar, implementar e depurar código executável para comportamento robótico em simulação); resolução de problemas e aprendizagem autorregulada",
+   "estado": "OK",
+   "evidencia": "p. 207, Seção V: \"robotics programming skills refers to students' competence in designing, implementing, and debugging executable code\"",
+   "obs": ""
+  },
+  "Mudança de conteúdo declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há declaração de mudança de conteúdo causada pela LLM; autores afirmam que o conteúdo do curso foi mantido estável (2021-2025) para comparabilidade."
+  },
+  "Mudança de avaliação declarada": {
+   "valor": "[efetivada] avaliação final com o assistente de IA desativado, para garantir resolução independente de problemas (alunos mantêm acesso aos arquivos dos projetos anteriores)",
+   "estado": "OK",
+   "evidencia": "p. 207, Seção V-A: \"the AI assistant is disabled to ensure independent problem-solving\"",
+   "obs": "Não fica claro se foi mudança motivada pela LLM e se as notas da Tabela I vêm desta avaliação ou das tarefas de simulação.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+    "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "[efetivada] avaliação final com o assistente de IA desativado, para garantir resolução independente de problemas (alunos mantêm acesso aos arquivos dos projetos anteriores)"
+   }
+  },
+  "Dependência investigada": {
+   "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+   "estado": "OK",
+   "evidencia": "p. 203 e 211",
+   "obs": "Menções genéricas: 'reducing reliance on instructors' (p. 205), 'AI over-reliance' apenas na revisão (p. 203). Não houve medida de dependência excessiva.",
+   "revisao": {
+    "data": "2026-11-05",
+    "estado_anterior": "OK",
+    "valor_anterior": "Não",
+    "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+   }
+  },
+  "Desempenho medido sem LLM": {
+   "valor": "Sim — avaliação final com o assistente de IA desativado; as notas dessa avaliação não são reportadas separadamente das tarefas de simulação",
+   "estado": "OK",
+   "evidencia": "p. 207: \"a comprehensive assessment is conducted, during which the AI assistant is disabled\"",
+   "obs": "O texto descreve avaliação final com a IA desativada, mas as pontuações reportadas (Table I) são das 'simulation tasks' com 'AI assistant remains active'. Não fica claro se há medida sem LLM nos resultados. O grupo controle (sem LLM) foi comparado na mesma pontuação, mas as tarefas de simulação são o contexto de uso da LLM; marcado Não por precaução.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+    "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Não"
+   }
+  },
+  "Retenção": {
+   "valor": "Não",
+   "estado": "OK",
+   "evidencia": "p. 207-208",
+   "obs": "Nenhum follow-up ou pós-teste tardio descrito; apenas avaliação ao fim do ciclo."
+  },
+  "Fatores do estudante analisados": {
+   "valor": "experiência prévia com ferramentas de simulação; proficiência em programação (relacionadas à utilidade percebida)",
+   "estado": "OK",
+   "evidencia": "p. 209, Fig. 4 e texto: \"students with extensive prior experience in simulation and programming tend to recognize greater value\"",
+   "obs": "O questionário também coletou demografia e familiaridade; análise com TAM de PEU->PU. Os fatores foram usados contra percepções, não contra desempenho."
+  },
+  "Efeito diferencial reportado": {
+   "valor": "Sim, sobre percepção: alunos com mais experiência prévia em simulação e em programação tendem a atribuir maior utilidade percebida (correlação positiva, Fig. 4); sem análise diferencial do desempenho",
+   "estado": "OK",
+   "evidencia": "p. 209: \"clear positive correlations, indicating that students with extensive prior experience... recognize greater value\"",
+   "obs": "Efeito reportado qualitativamente a partir de distribuições, sem estatística formal."
+  }
+ },
+ "leitura": {
+  "paginas": 12,
+  "tabelas_ou_figuras_ilegiveis": []
+ }
+}

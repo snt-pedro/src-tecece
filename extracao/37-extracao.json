@@ -1,0 +1,228 @@
+{
+  "artigo": "37",
+  "arquivo": "37-Generative AI and Knowledge Mapping in Programming Education Student Learning and Engagement.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Generative AI and Knowledge Mapping in Programming Education: Student Learning and Engagement",
+      "estado": "OK",
+      "evidencia": "p. 132 (p. 1 do PDF), título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Nitchot, A.; Gilbert, L.",
+      "estado": "OK",
+      "evidencia": "p. 132: \"Athitaya Nitchot and Lester Gilbert\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 132: \"Nitchot, A. and Gilbert, L. 2026 ... Electronic Journal of e-Learning, 24(2), pp 132-148\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "Electronic Journal of e-Learning (EJEL), v. 24, n. 2",
+      "estado": "OK",
+      "evidencia": "p. 132: \"Electronic Journal of e-Learning, 24(2), pp 132-148, https://doi.org/10.34190/ejel.24.2.4587\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 132, Abstract: \"A quasi-experimental design was conducted with 30 undergraduate students\"; p. 142: \"counterbalanced ABBA and BAAB design ... within-subjects analysis\"",
+      "obs": "Desenho intra-sujeitos contrabalançado (cada aluno usou as duas ferramentas, duas vezes cada); coortes formadas por ordem de presença, sem atribuição aleatória; sem pré/pós-teste e sem controle completo (p. 142: \"did not include full experimental controls\"). O desenho é compatível com o rótulo declarado pelos autores. A comparação é IA generativa × Mytelemap (ferramenta de mapeamento de conhecimento sem IA)."
+    },
+    "LLM utilizada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Em todo o método e nos resultados a ferramenta é chamada apenas de \"Generative AI\". O ChatGPT aparece só como exemplo na introdução e na revisão de literatura (p. 132, 137), sem afirmação de que foi o usado no estudo.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "IA generativa (ferramenta não nomeada no método)"
+      }
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Nem a ferramenta nem a versão são especificadas; busquei em Métodos (3.1), Figura 2, Análise (3.2) e Declarações."
+    },
+    "Tarefa pedagógica": {
+      "valor": "apoio à realização de tarefas de programação (explicações e exemplos sob demanda); sugestão de conteúdos/materiais de estudo; apoio à construção de mapas de conhecimento",
+      "estado": "OK",
+      "evidencia": "p. 139: \"used Generative AI or Mytelemap to learn and complete the assigned tasks\"; p. 140: \"Ahs: Generative AI provided high quality of study contents\"; p. 147: \"Students valued the ability to obtain quick explanations and examples\"",
+      "obs": "O artigo não descreve em detalhe como os alunos usaram a IA generativa (sem prompts, roteiro ou exemplos de interação). Os itens do questionário (Eu, Ev, Ar) indicam uso para gerar/visualizar mapeamentos de conhecimento e sugerir materiais.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "apoio à realização de tarefas de programação (explicações e exemplos sob demanda); sugestão de conteúdos/materiais de estudo; apoio à construção de mapas de conhecimento"
+      }
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 139, Seção 3.1: \"30 first-year undergraduate students from the \\\"Object Oriented Programming\\\" course\"",
+      "obs": "Termo original: \"first-year undergraduate students\" (Prince of Songkla University International College, Tailândia)."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Programação orientada a objetos (C#: métodos, arrays, listas, strings); N=30; 4 semanas (uma sessão de 1 h por semana, nas quatro semanas finais do curso)",
+      "estado": "OK",
+      "evidencia": "p. 139: \"The study took place over the final four weeks of the course, with students participating in one hour-long session per week\"; p. 140, Figura 2: \"C# Methods\", \"C# Arrays\", \"C# Lists\", \"C# Strings\"",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] nota total média maior com IA generativa (80,6) do que com Mytelemap (76,8), p<0,001, d=0,77; [medido] melhor qualidade de código (Cqu 3,98 vs 3,72) e melhor reflexão sobre escolhas de design (Ref 4,02 vs 3,67) com IA generativa; [percebido] maior alinhamento com objetivos de aprendizagem (Al 4,55 vs 4,25); [percebido] confiança nos conteúdos da IA aumentou do 1º ao 2º encontro (Ats 4,3 para 4,6); [percebido] explicações e exemplos rápidos, esclarecimento imediato e maior engajamento nas sessões iniciais; redução de carga cognitiva extrínseca (interpretação teórica dos autores)",
+      "estado": "OK",
+      "evidencia": "p. 142: \"the Generative AI mean Total Mark (80.6) was significantly larger than that for Mytelemap (76.8)\"; p. 143: \"Generative AI mean (3.98) was significantly larger than for Mytelemap (3.72)\"; p. 147: \"Generative AI was associated with higher ratings for ease of use, responsiveness\"",
+      "obs": "Contradição interna: o resumo (p. 132) e a discussão (p. 147) afirmam maior facilidade de uso da IA generativa, mas a Tabela 6 / p. 145 mostra Eu maior para Mytelemap (4,47 vs 3,60). Também a discussão atribui ao Mytelemap melhora em reflexão e qualidade de código, enquanto os resultados (p. 143) mostram Cqu e Ref maiores com IA generativa.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[medido] nota total média maior com IA generativa (80,6) do que com Mytelemap (76,8), p<0,001, d=0,77; [medido] melhor qualidade de código (Cqu 3,98 vs 3,72) e melhor reflexão sobre escolhas de design (Ref 4,02 vs 3,67) com IA generativa; [percebido] maior alinhamento com objetivos de aprendizagem (Al 4,55 vs 4,25); [percebido] confiança nos conteúdos da IA aumentou do 1º ao 2º encontro (Ats 4,3 para 4,6); [percebido] explicações e exemplos rápidos, esclarecimento imediato e maior engajamento nas sessões iniciais; redução de carga cognitiva extrínseca (interpretação teórica dos autores)"
+      }
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] imprecisão do conteúdo, sobretudo em tópicos complexos, exigindo verificação em outras fontes; [LLM] avaliada pior que Mytelemap em precisão/confiabilidade (Ar 3,57 vs 4,65); [estudo] amostra pequena (N=30) e curso único, limitando generalização; [estudo] percepções medidas por autorrelato, sujeitas a viés; [estudo] maior familiaridade dos alunos com interfaces conversacionais do que com mapeamento; [estudo] duração de apenas quatro semanas; [estudo] sem pré/pós-teste, o que limita conclusões causais; [estudo] baixa consistência interna do questionário (alfa de Cronbach = 0,23); [estudo] sem controles experimentais completos",
+      "estado": "OK",
+      "evidencia": "p. 147: \"some limitations were observed in terms of content accuracy, particularly in more complex topics\"; p. 147-148: \"student perceptions were measured using self-report surveys ... the intervention spanned only four weeks\"; p. 141: \"(α = 0.23) indicates low internal consistency\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — desempenho em tarefas semanais de programação pontuadas por rubrica, comparado entre ferramentas e encontros",
+      "estado": "OK",
+      "evidencia": "p. 139: \"The students' task performance was assessed and compared between the two tools to determine their impact on learning outcomes\"; p. 142: \"Pre-tests and post-tests were not administered ... learning outcomes were inferred from weekly task performance\"",
+      "obs": "Mediu-se desempenho em tarefas realizadas com a ferramenta disponível, não aprendizagem por pré/pós-teste; os próprios autores dizem que isso limita conclusões sobre ganhos de aprendizagem. Também foram avaliadas percepções (usabilidade, satisfação, confiança).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — desempenho em tarefas semanais de programação pontuadas por rubrica, comparado entre ferramentas e encontros"
+      }
+    },
+    "Método de avaliação": {
+      "valor": "Tarefas semanais pontuadas por rubrica (Rrw 20%, Cor 30%, Cqu 20%, Ref 10%, Tes 20%) por avaliador cego; ANOVA de medidas repetidas (Ferramenta × Encontro) em desenho cruzado ABBA/BAAB; questionários Likert de 5 pontos após cada sessão; correlação com GPA",
+      "estado": "OK",
+      "evidencia": "p. 142: \"weighted 20% Rrw, 30% Cor, 20% Cqu, 10% Ref, and 20% Tes\"; \"carried out by an investigator blind to the identity of the participant\"; \"Four sets of analyses of variance were conducted using IBM SPSS version 29\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "positivo (para IA generativa no desempenho em tarefas) — Nota total: efeito de Ferramenta F=17,77, p<0,001, d=0,77 (IA 80,6 vs Mytelemap 76,8); efeito de Encontro F=9,97, p=0,004, d=0,58 (2º 80,7 vs 1º 76,7); interação n.s. (p=0,37). Componentes: Cqu p=0,02, d=0,46 (3,98 vs 3,72); Ref p=0,03, d=0,43 (4,02 vs 3,67); Rrw, Cor e Tes sem diferença entre ferramentas. Opiniões: Mytelemap maior em Eu (4,47 vs 3,60), Ar (4,65 vs 3,57) e Ev; IA maior em Al (4,55 vs 4,25); Cc sem diferença",
+      "estado": "OK",
+      "evidencia": "p. 142, Tabela 2: \"Tool 433.20 1 433.20 17.77 <0.001 0.77\"; p. 143, Tabela 4; p. 145: \"significantly higher mean rating of ease of use (Eu) for Mytelemap (4.47) than for Generative AI (3.60)\"",
+      "obs": "Os autores evitam declarar uma ferramenta superior e interpretam os resultados como papéis complementares (p. 147); a direção 'positivo' refere-se aos dados de desempenho das Tabelas 2 e 4."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O artigo não detalha em que etapas exatas os alunos usaram a IA; inferência a partir da descrição geral das tarefas (implementar código C# com testes e reflexão) e dos itens do questionário.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "escrita de código; explicação/compreensão de código; outra (organização/mapeamento de conceitos e busca de materiais de estudo)"
+      }
+    },
+    "Papel da LLM": {
+      "valor": "apoio à aprendizagem com feedback adaptativo (“learning support”, “AI-driven adaptive feedback”)",
+      "estado": "OK",
+      "evidencia": "p. 147: \"Students valued the ability to obtain quick explanations and examples\"; p. 140: \"The study contents suggested by Generative AI were highly relevant to my study topics\"",
+      "obs": "O papel não é definido explicitamente no desenho; descrito de forma genérica como \"learning support\" com \"AI-driven adaptive feedback\" (p. 133).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "fonte de explicações e exemplos sob demanda / assistente de estudo (sugestão de conteúdos e apoio a mapeamentos)"
+      }
+    },
+    "Grau de restrição": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Há apenas uma sessão introdutória de 15 min para \"Explain tools\" (Figura 2), sem descrição de instruções, restrições ou configuração da IA. Pelo que se depreende das tarefas, o aluno entregava código, testes e reflexão, mas não é possível saber o quanto a IA podia gerar."
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo foca em compreensão conceitual e engajamento, mas a avaliação é geral sobre as tarefas; não há competência específica isolada como alvo da IA.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "compreensão conceitual de POO; qualidade de código, testes e reflexão sobre escolhas de design (critérios da rubrica)"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores recomendam abordagens híbridas que sequenciem IA e mapeamento (p. 147), mas não declaram mudança de conteúdo ensinado."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Revisão de avaliação aparece só como prática institucional genérica na revisão de literatura (p. 134: \"revising assessment methods\"), não como mudança do estudo nem recomendação dos autores."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 138: \"Some students became overly reliant on AI-generated answers without critically evaluating them\"",
+      "obs": "A dependência aparece na Seção 2.3 (revisão/estudos comparativos anteriores) e como preocupação genérica (p. 134, 138); o estudo não teve hipótese, medida ou análise de dependência.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "A condição de comparação é outra ferramenta de apoio (Mytelemap), não uma condição sem apoio; o artigo não afirma explicitamente que o acesso à IA era vedado nas sessões com Mytelemap. Não houve prova ou pós-teste sem ferramenta.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — notas das tarefas nas sessões com Mytelemap (sem IA generativa) comparadas intra-sujeito às sessões com IA: 76,8 vs 80,6"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 148: \"the intervention spanned only four weeks, limiting the ability to observe long-term learning gains\"",
+      "obs": "Sem pós-teste tardio ou acompanhamento."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Desempenho anterior (GPA)",
+      "estado": "OK",
+      "evidencia": "p. 146, Seção 3.2.5: \"correlating the participants' GPA with their mean Total Mark for Generative AI and Mytelemap, and with the difference in these two means\"",
+      "obs": "Os autores também mencionam maior familiaridade com interfaces conversacionais (p. 147), mas apenas como limitação, sem análise."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "Não houve efeito diferencial: o GPA correlacionou com as notas nas duas ferramentas (r=0,66 IA; r=0,70 Mytelemap; p<0,001), mas não com a diferença entre elas (r(28)=0,04, p=0,83)",
+      "estado": "OK",
+      "evidencia": "p. 146: \"did not correlate with the difference in mark, r(28) = 0.04, p = .83, This suggests that whether a participant found one or other tool more useful was not particularly related to their GPA\"",
+      "obs": ""
+    }
+  },
+  "leitura": {
+    "paginas": 17,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

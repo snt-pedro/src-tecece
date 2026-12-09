@@ -1,0 +1,214 @@
+{
+  "artigo": "25",
+  "arquivo": "25-Does generative AI help in learning programming - Students’ perceptions, reported use and relation to performance.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Does generative AI help in learning programming: Students’ perceptions, reported use and relation to performance",
+      "estado": "OK",
+      "evidencia": "p. 1, título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Lepp, M.; Kaimre, J.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Marina Lepp, Joosep Kaimre\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Computers in Human Behavior Reports 18 (2025) 100642\"",
+      "obs": "Recebido 15/01/2025; aceito 07/03/2025; disponível online 08/03/2025"
+    },
+    "Veículo": {
+      "valor": "Computers in Human Behavior Reports",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Computers in Human Behavior Reports 18 (2025) 100642\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "métodos mistos",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 3.3: \"A mixed-method approach was used for the study, using qualitative data to obtain an in-depth understanding of the results of the quantitative data analysis.\"",
+      "obs": "Os autores declaram métodos mistos, mas o desenho é um questionário único (itens fechados, Likert e abertos) aplicado na 8ª semana, com correlação de Spearman entre uso relatado e notas; não há intervenção nem grupos.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "survey"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo não identifica qual ferramenta cada aluno usou; os termos 'AI assistants', 'AI tools', 'chatbots' são usados de forma intercambiável (p. 2). ChatGPT aparece em resposta de aluno (Tabela 3).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Assistentes/chatbots de IA generativa não especificados (ChatGPT e Copilot citados como exemplos nos materiais do curso)"
+      }
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Nenhuma versão é informada; só há menção a 'ChatGPT', 'Copilot' e a que 'the free versions are too limited' (Tabela 4)."
+    },
+    "Tarefa pedagógica": {
+      "valor": "explicação de código; apoio à depuração (encontrar erros e entender mensagens de erro); resposta a perguntas teóricas/explicação de conceitos; geração de ideias; geração de soluções de código; apoio nas tarefas de casa e no projeto em grupo; estudo para provas",
+      "estado": "OK",
+      "evidencia": "p. 3, Seção 3.2: \"To get ideas,\" \"To get answers to theory questions,\" \"To find errors in my own code snippet,\" \"To get code solutions when programming,\" \"To explain the logic of the existing code snippets.\"; Fig. 3 (p. 5)",
+      "obs": "Uso mais frequente: encontrar erros no próprio código (84%), explicar lógica de código (59%), ideias (51%); menos: teoria (20%), soluções de código (14%) (Fig. 3)."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 3, Seção 3.1: \"At the University of Tartu, first-year university students learn this paradigm in the course 'Object-Oriented Programming'\"",
+      "obs": "Termo original: 'first-year university students'."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Programação Orientada a Objetos (Java), segunda disciplina de programação após curso introdutório em Python, Universidade de Tartu (Estônia); 323 matriculados, N=231 respondentes (184 usaram IA); curso de 16 semanas, semestre de primavera 2023/2024; questionário aplicado na 8ª semana",
+      "estado": "OK",
+      "evidencia": "p. 3, Seção 3.2: \"comprising 323 students\"; \"A total of 231 students responded\"; Seção 3.1: \"The course runs for 16 weeks\"; \"The survey took place in the 8th week\"",
+      "obs": "Modelo de sala de aula invertida; uso de IA permitido nas tarefas de casa e projetos em grupo."
+    },
+    "Benefícios reportados": {
+      "valor": "[percebido] rapidez e respostas instantâneas; [percebido] disponibilidade 24/7; [percebido] alternativa mais rápida e precisa ao Google/fóruns; [percebido] identificação rápida de erros no código; [percebido] explicações claras, simples e passo a passo; [percebido] funciona como tutor particular, permite perguntas 'bobas' sem julgamento; [percebido] 72% acharam os assistentes úteis; [percebido] maior frequência de uso associada a menos dificuldade nas tarefas de casa (r=0,442) e mais motivação (r=0,402); [percebido] a maioria não sentiu redução na exploração de soluções nem deixou de estudar o material",
+      "estado": "OK",
+      "evidencia": "p. 5, Seção 4.2: \"The most common response highlighted their speed: AI assistants provide instant replies\"; p. 7: \"a significant proportion of students (72%) found AI assistants helpful\"; Tabela 6 (p. 9)",
+      "obs": "Não há benefício medido em desempenho; as medidas de desempenho tiveram correlação negativa com a frequência de uso."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] respostas incorretas ou alucinadas; [LLM] soluções complicadas demais ou com conteúdo não visto no curso; [LLM] não entende a pergunta/perde o contexto; [LLM] reescreve o código em vez de dar dicas; [LLM] lentidão/instabilidade; [LLM] melhores modelos são pagos; [estudantes] redução do pensamento crítico e do esforço; [estudantes] dependência excessiva; [estudantes] receio de limitar a exploração de soluções alternativas; [estudantes] maior frequência de uso correlacionada a menor desempenho; [estudantes] uso da IA antes de estudar o material; [estudantes] estigma social; [estudo] um único curso, universidade e ano letivo; [estudo] não especifica o chatbot usado; [estudo] viés de amostra pelo ponto bônus; [estudo] questionário não anônimo, possível viés de desejabilidade social; [estudo] dados autorrelatados",
+      "estado": "OK",
+      "evidencia": "Tabela 4 (p. 8): \"If AI doesn't know the answer, instead of admitting it, it just makes something up.\"; p. 10, Seção 7: \"A key limitation of this study is its focus on a single course, a single university and one academic year\"; \"students' self-reports may not always accurately reflect their actual behavior\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — relação (correlacional) entre frequência/utilidade percebida do uso de IA e as notas em provas de programação, exame e total do curso",
+      "estado": "OK",
+      "evidencia": "p. 2: \"Academic performance in this study is measured by the points earned on major graded assessments, such as programming tests and the final exam, as well as the total course points\"",
+      "obs": "O estudo não mede efeito causal na aprendizagem; apenas correlaciona uso autorrelatado com desempenho. Também avaliou percepções, utilidade e atitudes.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — relação (correlacional) entre frequência/utilidade percebida do uso de IA e as notas em provas de programação, exame e total do curso"
+      }
+    },
+    "Método de avaliação": {
+      "valor": "Correlação de Spearman entre frequência de uso relatada (questionário) e utilidade percebida e os pontos nas provas de programação 1 e 2, exame final e total do curso; análise descritiva e temática das respostas abertas",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 3.3: \"Spearman's rank correlation analysis was performed to examine the strength of the relationship between different scores and reported use and helpfulness.\"",
+      "obs": "Provas: 16 pontos cada; exame: 33 pontos; máximo 103 pontos (p. 3-4)."
+    },
+    "Resultados reportados": {
+      "valor": "negativo — frequência de uso correlacionou-se negativamente com desempenho: prova 1 rho=−0,315 (p=0,000), prova 2 rho=−0,227 (p<0,001), exame rho=−0,175 (p<0,01), total rho=−0,208 (p<0,01) (n=231); utilidade percebida sem correlação significativa com desempenho (n=184); frequência × dificuldade percebida das tarefas rho=0,176 (p<0,01); frequência × utilidade r(182)=0,383",
+      "estado": "OK",
+      "evidencia": "Tabela 5 (p. 9); p. 6: \"The use of AI assistants is moderately negatively associated with points scored in programming test 1 (r(229) = -0.315) and weakly negatively associated with all other points.\"",
+      "obs": "Correlação, não causalidade; autores sugerem que alunos mais fracos podem recorrer mais à IA."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "depuração; explicação/compreensão de código; escrita de código; compreensão do problema; planejamento/decomposição; outra (explicação de conceitos/teoria, geração de ideias, tradução de código Python→Java, geração de dados para projeto)",
+      "estado": "OK",
+      "evidencia": "Tabela 2 (p. 6): \"Understanding error messages and debugging\"; \"Deciding how to start solving a problem\"; \"Understanding assignment instructions\"; \"Translating code between languages\"; Fig. 3 (p. 5)",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "tutor/explicador; assistente de depuração; gerador de código (uso minoritário); fonte de informação alternativa à busca na web",
+      "estado": "OK",
+      "evidencia": "Tabela 2 (p. 6): \"Acting as a tutor for conceptual understanding\"; \"AI as an Information Source and Tool\"; Tabela 3 (p. 7): \"Private tutor\"",
+      "obs": "Papéis descritos a partir do uso relatado pelos alunos; a ferramenta não foi integrada ao curso."
+    },
+    "Grau de restrição": {
+      "valor": "orientado",
+      "estado": "OK",
+      "evidencia": "p. 3, Seção 3.1: \"Students are allowed to use AI chatbots for their homework and group assignments. In the materials, it is even advised to ask AI for explanations and help\"; \"it is not allowed to use AI assistants during programming tests and the exam\"",
+      "obs": "Chatbots de uso geral, sem configuração; o curso orienta pedir explicações e ajuda para localizar erros e alerta para não depender demais. O aluno resolve as tarefas, provas e exame (estes sem IA); usa a IA por conta própria como apoio."
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo foca em programação orientada a objetos (Java) e desempenho acadêmico, sem competência específica.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "[recomendada] treinar os estudantes a avaliar criticamente soluções geradas por IA e a identificar e lidar com erros da IA; integrar a IA à instrução em sala",
+      "estado": "OK",
+      "evidencia": "p. 9, Seção 6: \"offering guidance on how to critically evaluate AI-generated solutions or integrating AI tools into classroom instruction\"; \"training students to identify and manage AI errors\"",
+      "obs": "Não há mudança de conteúdo declarada como efetivada; apenas recomendações nas implicações.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[recomendada] treinar os estudantes a avaliar criticamente soluções geradas por IA e a identificar e lidar com erros da IA; integrar a IA à instrução em sala"
+      }
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "[recomendada] tarefas que levem os alunos a comparar soluções geradas por IA com as próprias e a gerar múltiplas abordagens",
+      "estado": "OK",
+      "evidencia": "p. 3, Seção 3.1: \"it is not allowed to use AI assistants during programming tests and the exam\"; p. 9, Seção 6: \"offering tasks that encourage students to compare AI-generated solutions with their own work\"",
+      "obs": "Não fica claro se a proibição nas provas foi uma mudança motivada pela IA ou regra já existente; as recomendações tratam mais de tarefas do que de avaliação formal.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[efetivada] uso de IA proibido nas provas de programação e no exame; [recomendada] tarefas que levem os alunos a comparar soluções geradas por IA com as próprias e a gerar múltiplas abordagens"
+      }
+    },
+    "Dependência investigada": {
+      "valor": "Sim [analisada] — por frequência de uso e itens Likert sobre efeito no aprendizado (tentar menos soluções, não estudar o material antes, pedir menos ajuda aos monitores)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"there is a critical concern in AI-assisted learning whether reliance on AI tools limits students' problem-solving abilities\"; Fig. 5 (p. 9)",
+      "obs": "Achados: só 5% usaram toda semana (3,9% considerando não usuários); 90% discordaram de não ter estudado o material antes de usar IA; 58% discordaram de ter tentado menos soluções (14% concordaram). Frequência correlacionou-se com tentar menos soluções (0,384) e não estudar o material antes (0,321). Autores concluem que os alunos ainda não desenvolveram dependência, mas apontam risco de uso excessivo ligado a menor desempenho.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Sim — por frequência de uso e itens Likert sobre efeito no aprendizado (tentar menos soluções, não estudar o material antes, pedir menos ajuda aos monitores)",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — provas de programação 1 e 2 e exame final realizados sem acesso à IA; frequência de uso correlacionou-se negativamente com as notas (prova 1 rho=−0,315; prova 2 rho=−0,227; exame rho=−0,175)",
+      "estado": "OK",
+      "evidencia": "p. 3, Seção 3.1: \"it is not allowed to use AI assistants during programming tests and the exam\"; Tabela 5 (p. 9)",
+      "obs": ""
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 3-4, Seção 3.2: \"points for programming test 1, programming test 2, the exam and total points were obtained\"",
+      "obs": "Só notas do próprio curso; não há medida após intervalo. Autores sugerem estudar impacto de longo prazo como trabalho futuro (p. 10)."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 3, Seção 3.2: \"Out of the respondents, 157 (68%) were male and 74 (32%) were female\"",
+      "obs": "Gênero só descreve a amostra. A dificuldade percebida das tarefas foi correlacionada com uso, mas não é característica prévia. A ideia de que alunos mais fracos usam mais IA aparece só como interpretação na discussão (p. 8-9)."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator prévio foi analisado; os autores apenas levantam a hipótese de que estudantes mais fracos recorrem mais à IA (p. 8)."
+    }
+  },
+  "leitura": {
+    "paginas": 12,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

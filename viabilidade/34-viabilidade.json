@@ -1,0 +1,147 @@
+{
+  "artigo": "34",
+  "arquivo": "34-Evaluating Usability and Cognitive Load in Programming Education with ChatGPT Integration.pdf",
+  "titulo": "Evaluating Usability and Cognitive Load in Programming Education with ChatGPT Integration",
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3 (12:3), Seção 3 Methodology e 3.1 Participants",
+      "trecho": "\"The independent variable was the use of ChatGPT as a support tool in learning Java programming.\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 3–4 (12:3–12:4), Seções 3.1 e 3.3",
+      "trecho": "\"Experimental Group (n = 30): Used ChatGPT as a support tool during programming tasks.\"",
+      "obs": "Só aparece 'ChatGPT'; busquei 'GPT-3.5', 'GPT-4', 'version', 'model' em Métodos e Procedimento, sem versão, plano (free/Plus) ou data de uso."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 (12:4), Seção 3.3 Procedure",
+      "trecho": "\"They were trained to use the model for: Clarifying programming concepts. Generating basic code templates. Receiving suggestions for problem-solving. Debugging code with AI assistance\"",
+      "obs": "Apoio às tarefas práticas de programação em Java, ao longo de quatro semanas."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3 (12:3), Seção 3.1 Participants",
+      "trecho": "\"Participants were 60 undergraduate students in their fifth semester of the Bachelor's Degree in Information Technology Management\"",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3–4 (12:3–12:4), Seções 3 e 3.3",
+      "trecho": "\"All participants received identical theoretical instruction on Java programming fundamentals to ensure baseline consistency.\"",
+      "obs": "Fundamentos de programação Java (NetBeans), curso de Gestão de Tecnologia da Informação, Universidad Michoacana (México). O nome da disciplina não é dado."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4–5 (12:4–12:5), Seção 4 Results",
+      "trecho": "\"Preliminary SUS scores in the experimental group (M = 78.5, SD = 10.2) were higher than in the control group (M = 65.4, SD = 12.6)\"",
+      "obs": "Benefícios são preliminares e autorrelatados (maior usabilidade, menor carga extrínseca, menos frustração). O resumo também afirma 'improved comprehension and problem-solving skills', mas a Seção 4 diz que a análise de desempenho não foi concluída."
+    },
+    "Limitações reportadas": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1 (Abstract); p. 5 (12:5), Seção 5 Discussion",
+      "trecho": "\"However, these early benefits must be interpreted with caution. Literature has warned about the risks of overdependence on AI systems, which may lead to superficial learning\"",
+      "obs": "A limitação ('improper use of the tool can lead to superficial learning', no resumo) vem da literatura, não de dado observado no estudo. A outra limitação é do próprio estudo (resultados parciais), e não da abordagem."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 (12:4), Seções 3.2.3 e 3.3",
+      "trecho": "\"Both groups completed the same two programming evaluations during the study to measure their ability to apply course concepts in solving real-world tasks.\"",
+      "obs": "Sim: desenho comparativo com grupo experimental e controle (n = 30 cada)."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 (12:4), Seções 3.2.3 e 3.4",
+      "trecho": "\"Inferential statistics (independent samples t-tests) were used to compare usability, cognitive load, and academic performance between the experimental and control groups.\"",
+      "obs": "Duas avaliações práticas de programação, SUS, questionário de usabilidade próprio, questionário de carga cognitiva e análise temática."
+    },
+    "Resultados reportados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 4–5 (12:4–12:5), Seção 4 Results",
+      "trecho": "\"the complete statistical analysis – including t-tests to compare usability and cognitive load scores between groups, as well as performance differentials on programming evaluations – remains to be finalized.\"",
+      "obs": "Só há médias preliminares do SUS. Não há resultados de desempenho nem de carga cognitiva em números. Há inconsistência: o resumo afirma melhora de compreensão e resolução de problemas, mas os resultados dizem que isso ainda não foi analisado."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 (12:4), Seção 3.3 Procedure",
+      "trecho": "\"Clarifying programming concepts. Generating basic code templates. Receiving suggestions for problem-solving. Debugging code with AI assistance\"",
+      "obs": "Compreender conceitos, escrever código (templates), resolver problemas, depurar."
+    },
+    "Papel da LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1 (12:1), Introduction; p. 4 (12:4), Seção 3.3",
+      "trecho": "\"Students were explicitly informed that ChatGPT was a support tool, not a substitute for active learning.\"",
+      "obs": "O papel é descrito de forma genérica como 'support tool'; a Introdução fala em 'a form of intelligent tutoring'. Os usos listados sugerem explicador, gerador de código e auxiliar de depuração, mas o papel não é definido de forma única."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 (12:4), Seção 3.3 Procedure",
+      "trecho": "\"They were trained to use the model for: [...] Students were explicitly informed that ChatGPT was a support tool, not a substitute for active learning.\"",
+      "obs": "Uso guiado por treinamento e instruções de uso; não há proibição de código pronto (o uso para gerar templates básicos era previsto)."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 (12:4), Seção 3.2.3 Academic Performance",
+      "trecho": "\"two practical programming assessments were conducted to measure students' comprehension and problem-solving ability in Java.\"",
+      "obs": "Compreensão e resolução de problemas em Java."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos, Discussão e Conclusões menção a conteúdo que passou a ser ensinado ou deixou de ser por causa da LLM; só consta instrução teórica idêntica para os dois grupos e, como trabalho futuro, 'design guidelines' para currículos."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Métodos (3.2.3, 3.3) e Discussão; as duas avaliações são as mesmas para os dois grupos e não se fala em alterar o método de avaliar os alunos por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 3 (12:3), Seção 3 Methodology; p. 5 (12:5), Seção 5",
+      "trecho": "\"The dependent variables were the perceived usability of the learning process and the cognitive load experienced by students.\"",
+      "obs": "Valor: não. Overreliance só aparece citado da literatura (Seções 2 e 5) e como trabalho futuro; o estudo não o examinou."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 3–4 (12:3–12:4), Seções 3.1 e 3.3",
+      "trecho": "\"Control Group (n = 30): Received traditional instruction without ChatGPT.\" / \"Both groups completed the same two programming evaluations during the study\"",
+      "obs": "Há grupo de controle sem LLM que fez as avaliações, mas não se diz se o grupo experimental podia usar o ChatGPT nas avaliações, e os resultados de desempenho não foram reportados."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 (12:4), Seção 3.3; p. 6 (12:6), Seção 6",
+      "trecho": "\"Longitudinal studies to assess the sustained impact of AI tools on learning and retention.\"",
+      "obs": "Valor: não. O procedimento (quatro semanas) não tem pós-teste tardio nem follow-up; a retenção aparece só como trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei na Seção 3.1 Participants, 3.4 Data Analysis e Resultados por experiência prévia, gênero, idade, proficiência ou autorregulação; só consta que eram 60 alunos do quinto semestre."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em Resultados e Discussão por análise de subgrupos ou moderadores; as comparações são só entre grupo experimental e controle."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "A LLM (ChatGPT) está clara; a versão não é informada, mas é item complementar."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefas de apoio (explicar conceitos, gerar templates, sugerir soluções, depurar) e nível (graduação) estão claros."},
+    "QP3": {"veredito": "PARCIAL", "justificativa": "Benefícios preliminares estão reportados; as limitações da abordagem vêm só da literatura, não do estudo."},
+    "QP4": {"veredito": "PARCIAL", "justificativa": "Há avaliação de impacto com método claro, mas os resultados de desempenho não foram reportados (estudo em andamento) e o resumo contradiz a Seção 4."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Atividades mediadas e grau de restrição estão claros; o papel da LLM é descrito só como 'support tool'."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo (compreensão e resolução de problemas em Java) é declarada; não há mudanças de conteúdo ou avaliação mencionadas."},
+    "QP7": {"veredito": "PARCIAL", "justificativa": "Fica claro que dependência não foi investigada, mas não se sabe se o grupo experimental fez as avaliações sem LLM e não há resultados de desempenho."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Nenhuma característica prévia dos estudantes é analisada."}
+  }
+}

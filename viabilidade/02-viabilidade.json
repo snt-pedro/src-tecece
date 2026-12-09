@@ -1,0 +1,171 @@
+{
+  "artigo": "02",
+  "arquivo": "2-A_Pedagogical_Design_Framework_for_Applying_GenAI_in_Python_Programming_Teaching.pdf",
+  "titulo": "A Pedagogical Design Framework for Applying GenAI in Python Programming Teaching",
+  "leitura": {
+    "paginas": 5,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 1, Introdução; p. 3, Módulos",
+      "trecho": "Since the advent of ChatGPT and DeepSeek, GenAI has been widely used in the field of computer science education.",
+      "obs": "Citação genérica na revisão; o piloto fala só em 'GenAI'. PaddleNLP Task flow e Hugging Face pipeline são ferramentas de PLN, sem identificar qual LLM os alunos usaram."
+    },
+    "Versão ou variante": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei versão/modelo (GPT-, DeepSeek-, etc.) em todas as 5 páginas, Tabelas I-III e Referências; nada."
+    },
+    "Tarefa pedagógica": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 3, Tabela II; p. 2, Seção II.C",
+      "trecho": "Record the interaction process with GenAI (questions, GenAI responses, modifications, and reasons)",
+      "obs": "Descreve o projeto de ensino (análise de sentimentos em 4 aulas), mas não diz com clareza que tarefa a GenAI executa (explicar, diagnosticar, gerar código)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo",
+      "trecho": "Targeting first-year science and engineering students with no programming background",
+      "obs": "Educação Superior - graduação (Sichuan Normal University, curso de educação geral)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Introdução",
+      "trecho": "pilot study ... in a first-year general education Python course at Sichuan Normal University",
+      "obs": "Curso de Python de educação geral para calouros sem experiência."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo/Introdução",
+      "trecho": "56 out of 60 students (93.3%) successfully ran the sentiment analysis code ... 85.0% ... increased my interest in programming",
+      "obs": "Resultados descritivos autorrelatados."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção V",
+      "trecho": "the data are preliminary and derived from a single institution without a control group.",
+      "obs": "Também: medidas autorrelatadas, um semestre, sem comparação com ensino tradicional."
+    },
+    "Avaliação de impacto": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1, Introdução; p. 4, Seção V",
+      "trecho": "a more rigorous empirical evaluation is ongoing",
+      "obs": "Piloto descritivo mede execução do código e interesse; o artigo diz que não estabelece causalidade e não mede aprendizagem diretamente."
+    },
+    "Método de avaliação": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 1, Introdução",
+      "trecho": "A post-class survey indicated that 85.0% of students (51/60) agreed or strongly agreed",
+      "obs": "Questionário pós-aula sem instrumento, escala ou procedimento detalhados; sem pré/pós-teste nem controle."
+    },
+    "Resultados reportados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 1, Introdução",
+      "trecho": "93.3% of students successfully executed the core code within one class hour",
+      "obs": "Apenas percentuais descritivos de execução, interesse e gerenciabilidade; nenhum desfecho de aprendizagem."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 3, Seção III.C; Tabela II",
+      "trecho": "Record the interaction process with GenAI (questions, GenAI responses, modifications, and reasons)",
+      "obs": "Citam-se executar código, descrever problemas e explicar a lógica, mas sem dizer em que etapa do processo de programar a GenAI intervém."
+    },
+    "Papel da LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 2, Seção II.A; p. 4, Seção V",
+      "trecho": "Treating GenAI as a 'cognitive mediator' rather than a mere tool",
+      "obs": "Papel conceitual (mediador cognitivo, questionamento socrático); o papel efetivo no piloto não é descrito."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção IV.C; Tabela III",
+      "trecho": "direct copying without understanding is prohibited",
+      "obs": "Também: núcleo de código limitado a 20 linhas e registro obrigatório da interação (log de colaboração humano-máquina)."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Introdução",
+      "trecho": "cultivate fundamental computational thinking and GenAI collaboration skills",
+      "obs": "Também interesse/motivação e confiança em programação."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 4, Seção V",
+      "trecho": "The focus of Python programming teaching should gradually shift from teaching students to write code to 'teaching students to collaborate with GenAI to solve problems.'",
+      "obs": "Mudança prospectiva; o conteúdo reduzido (low-code) é proposta de projeto, não mudança causada pela LLM relatada."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção IV.B; Tabela II",
+      "trecho": "evaluation should not be based solely on code accuracy.",
+      "obs": "Avaliação por processo: execução 30%, log de colaboração com GenAI 40%, apresentação oral 30%."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Tabela III; Seção V",
+      "trecho": "Qualitative analysis of student-GenAI interaction logs will also be conducted to understand patterns of over-reliance",
+      "obs": "Valor negativo: o estudo trata overreliance como desafio e estratégia de mitigação; investigação é só trabalho futuro."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 4, Seção V; Tabela II",
+      "trecho": "without a control group",
+      "obs": "Sem grupo de controle; a apresentação oral pode ocorrer sem a GenAI, mas o artigo não diz."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4, Seção V",
+      "trecho": "long-term effects on conceptual understanding and retention remain unknown",
+      "obs": "Valor negativo: sem follow-up; prevê-se acompanhamento longitudinal em trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei proficiência, experiência, gênero, idade, confiança nos Resultados, Seção V e tabelas; só menciona diversidade de cursos e ausência de experiência prévia, sem análise."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei efeitos diferenciais por perfil nos Resultados e Discussão; não há análise por subgrupos."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "PARCIAL",
+      "justificativa": "Só 'GenAI' genérica, sem modelo nem versão; a LLM usada pelos alunos não é identificada."
+    },
+    "QP2": {
+      "veredito": "PARCIAL",
+      "justificativa": "Nível de ensino claro (graduação, 1º ano), mas a tarefa pedagógica da GenAI é pouco especificada."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios (execução, interesse) e limitações do piloto são explícitos."
+    },
+    "QP4": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Piloto descritivo autorrelatado; não há avaliação de impacto na aprendizagem com método claro."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Grau de restrição claro (cópia proibida, log obrigatório), mas atividade mediada e papel efetivo da LLM ficam vagos."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competências-alvo explícitas (pensamento computacional, colaboração com GenAI) e mudança de avaliação detalhada."
+    },
+    "QP7": {
+      "veredito": "PARCIAL",
+      "justificativa": "Declara que dependência e retenção não foram investigadas; desempenho sem LLM é ambíguo (sem controle)."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Nenhuma característica prévia dos estudantes é analisada como moderadora."
+    }
+  }
+}

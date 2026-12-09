@@ -1,0 +1,202 @@
+{
+  "artigo": "40",
+  "arquivo": "40-Help-Seeking in LLM-Assisted Learning Behavioral Pathways and Their Limited Association with Subsequent Coding Process Efficiency.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Help-Seeking in LLM-Assisted Learning: Behavioral Pathways and Their Limited Association with Subsequent Coding Process Efficiency",
+      "estado": "OK",
+      "evidencia": "p. 1, título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Lai, L.-C.; Hsueh, N.-L.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Lien-Chi Lai * and Nien-Lin Hsueh\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Published: 18 June 2026\"; \"Electronics 2026, 15, 2706\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "Electronics (MDPI)",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Electronics 2026, 15, 2706\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "estudo observacional/exploratório",
+      "estado": "OK",
+      "evidencia": "p. 20, Seção 5.4: \"This study is a naturalistic observation without experimental manipulation\"",
+      "obs": "Análise de logs comportamentais de um sistema implantado em sala de aula (732 episódios de remediação), com estatística descritiva, tamanhos de efeito (Cliff's delta) e modelos lineares de efeitos mistos; sem grupo controle nem atribuição."
+    },
+    "LLM utilizada": {
+      "valor": "Gemini 2.5 Flash (Google)",
+      "estado": "OK",
+      "evidencia": "p. 6, Seção 3.1: \"The underlying LLM powering all generation and clarification components was Google's Gemini 2.5 Flash (gemini-2.5-flash)\"",
+      "obs": "ChatGPT (GPT-5.4) e Claude Code (Opus 4.8) aparecem nos Agradecimentos (p. 21) apenas como apoio à edição do manuscrito; não foram usados no estudo."
+    },
+    "Versão ou variante": {
+      "valor": "gemini-2.5-flash (via API, temperature = 0.7)",
+      "estado": "OK",
+      "evidencia": "p. 6, Seção 3.1: \"Gemini 2.5 Flash (gemini-2.5-flash), accessed via API with temperature = 0.7\"",
+      "obs": ""
+    },
+    "Tarefa pedagógica": {
+      "valor": "geração de questões de múltipla escolha (MCQ) conceituais a partir do material do professor, com regeneração sensível aos erros do aluno; esclarecimento conceitual (tutoria) durante a remediação; geração de desafio de programação personalizado; avaliação inicial do código submetido (depois verificado por monitor)",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 3.1: \"the system dynamically generates a set of MCQs ... using a large language model (LLM)\"; p. 5: \"students have access to an LLM-powered clarification interface\"; p. 5: \"the LLM first evaluated the submitted code, and a teaching assistant then manually verified its correctness\"",
+      "obs": "O foco analítico do estudo é a função de esclarecimento (clarification) na remediação."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 6, Seção 3.2: \"a required introductory programming course for first-year undergraduate students from non-computer-science disciplines\"",
+      "obs": "Termo original: \"first-year undergraduate students\" (não-CS); universidade em Taiwan."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Programação introdutória obrigatória para alunos de primeiro ano de cursos fora da computação, com sistema de mastery learning (DialoguEDU); N=366 estudantes, 732 episódios de remediação, 43 tarefas; semestre de outono de 2025",
+      "estado": "OK",
+      "evidencia": "p. 6, Seção 3.2: \"Data were collected from a required introductory programming course ... (Fall 2025 semester)\"; p. 7: \"732 remediation episodes from 366 unique students across 43 assignments\"",
+      "obs": "Instituição única (Feng Chia University, Taiwan)."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] quem pediu esclarecimento uma única vez logo na 1ª rodada completou a remediação em menos rodadas que quem pediu tarde (Mdn R 2.0 vs 4.0; δ = −0.912), embora os autores digam que o contraste é em parte definicional; [medido] esclarecimentos concentrados em dúvidas conceituais (84.7%), coerente com o propósito do sistema; [interpretado pelos autores] a função de esclarecimento atua como mecanismo seletivo de apoio ao processo, com valor observável num processo de remediação mais curto; [recomendação] provocar o aluno a pedir esclarecimento na 1ª rodada pode tornar a remediação mais eficiente",
+      "estado": "OK",
+      "evidencia": "p. 12: \"the median R for single immediate clarifiers (2.0) was far lower than that for single delayed clarifiers (4.0)\"; p. 19: \"the clearest observable value of the clarification function appears to lie in a shorter remediation process\"",
+      "obs": "Os autores tratam o achado de timing como descritivo/preliminar (n = 14 no grupo tardio)."
+    },
+    "Limitações reportadas": {
+      "valor": "[estudantes] 78.0% dos episódios usam só retentativa, sem pedir esclarecimento (inércia/evitação de ajuda); [LLM] qualidade/precisão das respostas da LLM não foi analisada; [LLM] padrões podem depender do modelo (um único modelo, Gemini 2.5 Flash); [estudo] sem controle de habilidade/conhecimento prévio, impede inferência causal; [estudo] efeito teto na taxa de aprovação (97.3%) e indicadores de eficiência com validade ecológica limitada; [estudo] desbalanceamento amostral (atraso n = 14); [estudo] janela de observação limitada à tarefa seguinte; [estudo] mudança intra-aluno ao longo do semestre não modelada; [estudo] instituição única, validade externa limitada; [estudo] classificação por regras sem confiabilidade entre avaliadores, categoria conceitual possivelmente inflada; [estudo] diferença imediato × tardio parcialmente definicional",
+      "estado": "OK",
+      "evidencia": "p. 20, Seção 5.4: \"Inability to control for prior ability\"; \"Ceiling effects in outcome indicators\"; \"Unanalyzed AI response quality\"; p. 6: \"the behavioral patterns reported here may be partly model-dependent\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — associação entre trajetórias de busca de ajuda e eficiência no desafio de programação seguinte",
+      "estado": "OK",
+      "evidencia": "p. 2, RQ2: \"Are different behavioral pathways in the remediation branch associated with differences in subsequent coding challenge process efficiency (active time, number of code snapshots)?\"",
+      "obs": "O estudo mede desempenho/eficiência em tarefa posterior (tempo ativo, nº de snapshots, taxa de aprovação), mas como associação observacional entre trajetórias de uso do esclarecimento, sem comparar com ausência de LLM. Os autores dizem que esses indicadores são proxies de eficiência de processo e que \"higher efficiency does not necessarily mean deeper learning\" (p. 20).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — associação entre trajetórias de busca de ajuda e eficiência no desafio de programação seguinte"
+      }
+    },
+    "Método de avaliação": {
+      "valor": "Análise de logs: comparação de 4 trajetórias (pura retentativa, esclarecimento único imediato, único tardio, múltiplo) quanto a rodadas de remediação, duração, tempo ativo e nº de snapshots no desafio de código seguinte; Cliff's delta com IC bootstrap; modelos lineares de efeitos mistos (efeito fixo de tarefa, intercepto aleatório por aluno); análises de robustez (subgrupos por variabilidade do código; limiares de inatividade de 15/30/60 min)",
+      "estado": "OK",
+      "evidencia": "p. 9, Seção 3.8: \"Mixed-effect linear models (MixedLM, REML estimation; statsmodels) were fitted for RQ2, with pathway_type (reference: pure_retesting)\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "sem diferença — Nenhum efeito significativo das trajetórias sobre a eficiência no desafio seguinte (todos p > 0.05; ex.: imediato em log(tempo ativo) coef. 0.218, p = 0.090; δ todos negligíveis, |δ| = 0.034–0.127 tempo ativo e 0.002–0.083 snapshots); taxa de aprovação geral 97.3% (709/729) com efeito teto; na remediação, imediato vs. tardio δ = −0.912 (R Mdn 2.0 vs 4.0), múltiplo vs. não-múltiplo δ = 0.432 em duração; resultado nulo robusto aos limiares de 15/60 min",
+      "estado": "OK",
+      "evidencia": "p. 14: \"none of the pathway coefficients reached statistical significance (p > 0.05)\"; p. 13: \"overall AI-assessed pass rate was 97.3% (n = 709/729)\"",
+      "obs": "Autores consideram o nulo do grupo tardio (n = 13) inconclusivo por baixo poder."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "outra: esclarecimento de conceitos durante a remediação após errar MCQ; outra: geração das atividades (MCQ e desafio de código personalizado) e avaliação do código submetido",
+      "estado": "OK",
+      "evidencia": "p. 5: \"they can submit free-text questions or select predefined clarification buttons to request concept explanations before re-attempting the MCQ\"",
+      "obs": "Não há relato de a LLM apoiar a escrita ou depuração do código durante o desafio."
+    },
+    "Papel da LLM": {
+      "valor": "tutor/explicador conceitual (esclarecimento sob demanda); gerador de exercícios (MCQ e desafio de código personalizados); avaliador do código (com verificação de monitor)",
+      "estado": "OK",
+      "evidencia": "p. 6: \"Because a single model (Gemini 2.5 Flash) generated all instructional content—MCQs, personalized coding challenges, and clarification responses\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 6: \"a system prompt that instructed it to provide conceptual explanations without revealing MCQ answers\"",
+      "obs": "Ferramenta própria (DialoguEDU); esclarecimento disponível só no ramo de remediação, por botões predefinidos ou texto livre; uso opcional. Ao aluno resta responder às MCQs até atingir o limiar (ex.: 80%) e escrever o código do desafio; a LLM explica conceitos sem dar respostas."
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O estudo descreve o comportamento de busca de ajuda, mas não procura desenvolvê-lo; o sistema mira o domínio conceitual de programação de forma geral.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "compreensão conceitual antes da aplicação procedural (mastery learning); busca de ajuda adaptativa/autorregulação como objeto de análise"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há declaração sobre o que passou a ser ensinado ou deixou de ser por causa da LLM."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "É o desenho do sistema estudado; os autores não o apresentam como mudança de avaliação motivada pela LLM nem recomendam mudanças na forma de avaliar alunos (a recomendação de design é provocar esclarecimento após falhas).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mudança “efetivada” × “recomendada”, ou não motivada pela LLM",
+        "regra": "Só recomendação: [recomendada]. Mudança que os autores não atribuem à LLM, ou que é parte do desenho da pesquisa: NÃO INFORMADO. Aplicação incerta: [recomendada].",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "[efetivada] avaliação em mastery learning com MCQs geradas pela LLM a partir do material do professor e regeneradas a partir dos erros, com limiar de acerto (ex.: 80%) para liberar desafio de código personalizado, corrigido pela LLM e verificado por monitor"
+      }
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 2.3: \"seeking help that directly supports problem-solving, rather than avoiding help or over-relying on it\"",
+      "obs": "Dependência excessiva só aparece na revisão de literatura. O estudo examina o oposto (evitação de ajuda / inércia de retentativa, 78.0% dos episódios). A análise de variabilidade do código considera possível uso externo de IA, mas sem conclusão (p. 9, p. 16).",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Todos os alunos tinham o esclarecimento disponível; o grupo de pura retentativa apenas não o usou. Não há prova/tarefa sem acesso à LLM; o artigo não informa se a LLM estava disponível durante o desafio de código (e o desafio é gerado e corrigido pela LLM).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Não"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 20, Seção 5.4: \"Using only the immediately subsequent coding challenge as the primary RQ2 indicator prevents us from capturing possible effects ... on multiple subsequent tasks\"",
+      "obs": "Rastreamento longitudinal é indicado como trabalho futuro (p. 21)."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 20, Seção 5.4: \"no measure of students' prior knowledge, ability, or motivation was available\"",
+      "obs": "Diferenças individuais foram só controladas por intercepto aleatório por aluno, sem característica prévia específica. A divisão em subgrupos estável/alta variabilidade usa o comportamento de código durante o desafio, não uma característica prévia."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator prévio do estudante foi analisado. Como informação adicional: no subgrupo de alta variabilidade do código, as trajetórias com esclarecimento tiveram efeitos pequenos (não significativos) em tempo ativo (δ = 0.148–0.258), e negligíveis no subgrupo estável (p. 15-16)."
+    }
+  },
+  "leitura": {
+    "paginas": 23,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Figura 2 (p. 6): capturas de tela do DialoguEDU em baixa resolução, texto da interface ilegível; não afeta a extração"
+    ]
+  }
+}

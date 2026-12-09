@@ -1,0 +1,42 @@
+{
+  "artigo": "09",
+  "arquivo": "9-Beyond Code Leveraging ChatGPT to Enhance (Not Replace) TraditionalProgramming Education.pdf",
+  "titulo": "Beyond Code: Leveraging ChatGPT to Enhance (Not Replace) Traditional Programming Education.",
+  "leitura": {
+    "paginas": 8,
+    "tabelas_ou_figuras_ilegiveis": ["Figs. 1 e 2 (boxplots, p. 4) estao com baixa resolucao; rotulos dos eixos mal legiveis, mas as legendas trazem as notas (22/23 e 11/23). Os boxplots parecem identicos entre si."]
+  },
+  "itens": {
+    "LLM utilizada": {"estado": "SUFICIENTE", "localizacao": "p. 2, Secao 2.2; p. 4, Figs. 1-2", "trecho": "We compared student submissions with ChatGPT-generated solutions for two assignments", "obs": "ChatGPT e a unica LLM citada."},
+    "Versão ou variante": {"estado": "INCOMPLETO", "localizacao": "p. 2, Secao 2.2; p. 4", "trecho": "ChatGPT-generated solutions", "obs": "Apenas 'ChatGPT'; sem versao/modelo nem data de uso."},
+    "Tarefa pedagógica": {"estado": "AMBIGUO", "localizacao": "p. 2, Secao 2.2; p. 4", "trecho": "ChatGPT responses were graded using the same rubrics as student work", "obs": "ChatGPT e avaliada resolvendo tarefas avaliativas; o uso pelos alunos e apenas percebido (survey). A tarefa pedagogica apoiada nao e definida; tipologia de uso vem da literatura."},
+    "Nível de ensino": {"estado": "INCOMPLETO", "localizacao": "p. 1 Abstract; p. 5", "trecho": "ChatGPT's impact on student learning in a university programming course", "obs": "Educacao Superior; nao diz explicitamente graduacao ou pos-graduacao (curso introdutorio para nao-computacao)."},
+    "Disciplina ou contexto": {"estado": "SUFICIENTE", "localizacao": "p. 5, Student Perception", "trecho": "an introductory programming course for non-computing students, some with prior experience", "obs": "Universidade de Dundee; atribuicoes 1 (basico) e 2 (OOP, arquivos)."},
+    "Benefícios reportados": {"estado": "AMBIGUO", "localizacao": "p. 1 Abstract; p. 6 conclusao", "trecho": "ChatGPT benefits advanced learners but can mislead beginners.", "obs": "Beneficios derivam em grande parte da literatura e de proposta; dados proprios (survey) mostram ChatGPT como menos util (media 2,7)."},
+    "Limitações reportadas": {"estado": "AMBIGUO", "localizacao": "p. 4; p. 5", "trecho": "ChatGPT's lower performance on Assignment 2 supports prior findings that it struggles with complex tasks", "obs": "Limitacoes da ChatGPT sao citadas; limitacoes do proprio estudo (N=24, sem dados demograficos) nao sao discutidas em secao propria."},
+    "Avaliação de impacto": {"estado": "AMBIGUO", "localizacao": "p. 5, Student Perception of ChatGPT's Impact", "trecho": "Participants self-rated their programming knowledge before (Pre-SA) and after (Post-SA) the course on a 5-point scale", "obs": "Objetivo declarado de analisar impacto na aprendizagem, mas so ha autoavaliacao do curso, nao do efeito do uso de ChatGPT; sem teste de aprendizagem."},
+    "Método de avaliação": {"estado": "INCOMPLETO", "localizacao": "p. 2, Secao 2.2; p. 5", "trecho": "A survey (N = 24) was conducted to explore student perceptions of ChatGPT in programming education", "obs": "Survey com autoavaliacao pre/pos; nao diz se alunos usaram ChatGPT nem como."},
+    "Resultados reportados": {"estado": "INCOMPLETO", "localizacao": "p. 5", "trecho": "the median rose from 2 to 3, and the mean from 2.2 to 3.04", "obs": "Resultados sao do ganho percebido no curso, nao atribuiveis a ChatGPT."},
+    "Atividade do aprendiz mediada": {"estado": "AMBIGUO", "localizacao": "p. 2-3, Secao 3.1", "trecho": "Debuggers, who frequently exchange code and errors between ChatGPT and their editor", "obs": "Atividades vem da literatura (Brender et al.), nao dos alunos do estudo."},
+    "Papel da LLM": {"estado": "AMBIGUO", "localizacao": "p. 2-3, Secao 3.1; p. 6", "trecho": "OpenAI could become a valuable tool for scaffolding programming education", "obs": "Papel descrito de forma geral/da literatura; no estudo proprio ChatGPT atua como resolvedor de atribuicoes."},
+    "Grau de restrição": {"estado": "AUSENTE", "localizacao": "Texto inteiro", "trecho": "", "obs": "Busquei instrucoes, restricoes ou politica de uso de ChatGPT nos Metodos e Resultados; nada informado sobre como os alunos usaram ou foram limitados."},
+    "Competência-alvo": {"estado": "AMBIGUO", "localizacao": "p. 3; p. 6", "trecho": "Programming instruction should prioritize live coding and complex problem-solving to promote deeper learning", "obs": "Compreensao conceitual/conhecimento procedural citados de forma geral; nao ha competencia-alvo definida."},
+    "Mudança de conteúdo declarada": {"estado": "INCOMPLETO", "localizacao": "p. 6, Programming Instruction in the Era of ChatGPT", "trecho": "in-class instruction should prioritize live coding and complex problem-solving to promote deeper learning", "obs": "Recomendacao, nao mudanca implementada."},
+    "Mudança de avaliação declarada": {"estado": "INCOMPLETO", "localizacao": "p. 4-6, Rethinking Assessment Design", "trecho": "can we design basic programming assessments that ChatGPT cannot easily solve?", "obs": "Propoe pre/pos-testes e KCs; nao implementado nem avaliado."},
+    "Dependência investigada": {"estado": "AMBIGUO", "localizacao": "p. 1 Background; p. 5", "trecho": "concerns arise about students' overreliance on AI, potentially undermining critical thinking", "obs": "Overreliance e motivacao e aparece na literatura; o estudo nao mede dependencia, so percepcao de utilidade."},
+    "Desempenho medido sem LLM": {"estado": "AMBIGUO", "localizacao": "p. 4, Figs. 1-2", "trecho": "ChatGPT scored 22/23, ranking above the 75th percentile among 53 students", "obs": "Notas de 53 alunos nas atribuicoes sao comparadas, mas nao se informa se usaram ChatGPT; nao ha comparacao com/sem LLM."},
+    "Retenção": {"estado": "AUSENTE", "localizacao": "Texto inteiro", "trecho": "", "obs": "Busquei pos-teste tardio ou follow-up; so ha Pre-SA e Post-SA no inicio e fim do semestre, sem retencao."},
+    "Fatores do estudante analisados": {"estado": "SUFICIENTE", "localizacao": "p. 2, Secao 2.2; p. 5", "trecho": "the correlation between prior knowledge and perceptions of ChatGPT's educational value", "obs": "Conhecimento previo autorrelatado (Post-SA); sem dados demograficos."},
+    "Efeito diferencial reportado": {"estado": "SUFICIENTE", "localizacao": "p. 5, Perception of Usefulness and Knowledge-Level", "trecho": "ChatGPT showed a negative correlation (r = -0.39), indicating that students with less programming knowledge found it more helpful.", "obs": "Efeito sobre percepcao de utilidade, nao sobre ganho de aprendizagem; N=24, sem teste de significancia."}
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "ChatGPT identificada claramente como LLM; a versao nao e informada (item complementar)."},
+    "QP2": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Tarefa pedagogica ambigua (ChatGPT resolvendo atribuicoes, uso por alunos so percebido) e nivel apenas como 'university', sem graduacao/pos."},
+    "QP3": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Beneficios e limitacoes aparecem de forma geral ou da literatura, sem dados proprios claros; ambos ambiguos."},
+    "QP4": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Ha so autoavaliacao pre/pos do curso, sem medida de aprendizagem ligada ao uso de ChatGPT; avaliacao de impacto ambigua."},
+    "QP5": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Atividade e papel vem da literatura ou sao genericos; grau de restricao ausente."},
+    "QP6": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Competencia-alvo ambigua; mudancas de conteudo e avaliacao sao so recomendacoes."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependencia so mencionada como motivacao; nao ha desempenho medido sem LLM nem retencao."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "Conhecimento previo autorrelatado analisado e correlacionado com a utilidade percebida (r = -0,39), embora com N=24 e sobre percepcao, nao ganhos."}
+  }
+}

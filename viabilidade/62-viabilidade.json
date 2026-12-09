@@ -1,0 +1,171 @@
+{
+  "artigo": "62",
+  "arquivo": "62-The impact of a large language model-based programming learning environment on students' motivation and programming ability.pdf",
+  "titulo": "The impact of a large language model-based programming learning environment on students' motivation and programming ability",
+  "leitura": {
+    "paginas": 30,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8115 (pdf 7), Seção 3.1",
+      "trecho": "The environment includes a fine-tuned GPT model, which is a type of LLM and serves as the foundation for ChatGPT",
+      "obs": "LLM identificada apenas como modelo GPT ajustado (fine-tuned) embutido no LPLE de Choi et al. (2023b)."
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 8115 (pdf 7), Seção 3.1",
+      "trecho": "a fine-tuned GPT model, which is a type of LLM and serves as the foundation for ChatGPT",
+      "obs": "Busquei 'GPT-', 'version', '3.5', '4' em Métodos e no restante do texto; informa só 'fine-tuned GPT model', sem versão nem modelo-base."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8115 (pdf 7), Seção 3.1",
+      "trecho": "Students can request the LPLE to review their code and receive personalized feedback. [...] students can pose questions, and the LPLE provides beginner-level responses",
+      "obs": "Feedback/revisão de código e resposta a dúvidas durante exercícios práticos."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8115 (pdf 7), Seção 3.2",
+      "trecho": "In total, 215 first-year high school students (average age of 16 years) participated.",
+      "obs": "Ensino Médio (1º ano), escolas públicas da Coreia do Sul."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8115 (pdf 7), Seção 3.2; p. 8117 (pdf 9), Seção 3.4",
+      "trecho": "they were introduced to text-based programming languages for the first time in the national curriculum",
+      "obs": "Educação formal em programação (Python), 5 semanas, 2 aulas de 50 min/semana."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8120 (pdf 12), Seção 4.1.1; p. 8123-8124, Tabelas 6-7; Seção 4.5",
+      "trecho": "indicating that students who participated in LPLE demonstrated better learning outcomes than their counterparts",
+      "obs": "Também maior motivação autônoma, satisfação das BPNs e confiança ao lidar com erros (entrevistas)."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8130 (pdf 22), Seção 5.3; p. 8127-8128, Seções 4.5.1-4.5.3",
+      "trecho": "one key limitation of the current LPLE design is the potential for inaccuracies in feedback. This is due to the inherent limitations of the underlying LLM",
+      "obs": "Também termos difíceis no feedback, inconsistência de tom, sugestões que geram dúvida; Q&A sem correlação com desempenho (dificuldade de prompt)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8114 (pdf 6), RQ1; p. 8119 (pdf 11), Seção 4.1",
+      "trecho": "RQ1: Do LPLEs promote students' programming ability?",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8117 (pdf 9), Seção 3.4; p. 8116, Seção 3.3; p. 8119, Seção 3.5",
+      "trecho": "A quasi-experimental research design was employed as the participants were not assigned at random.",
+      "obs": "Quase-experimento com 4 turmas experimentais (n=106) e 4 de controle (n=109); pré e pós-teste validados por especialistas; ANCOVA; questionários Likert; logs; 10 entrevistas."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8119 (pdf 11), Tabela 1; p. 8120, Seção 4.1.1",
+      "trecho": "there was a significant difference in post-test scores between the two groups, with a medium effect size (F=13.956, p<0.001, ηp2= 0.062)",
+      "obs": "Médias ajustadas 65.312 (exp.) vs 58.091 (controle)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8115 (pdf 7), Seção 3.1; p. 8118, Fig. 3",
+      "trecho": "This feedback addresses syntax and logical errors, as well as coding habits, offering comprehensive support for learning programming.",
+      "obs": "Escrever/depurar código e compreender o problema (perguntas), ilustrado na Fig. 3."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8115 (pdf 7), Seção 3.1",
+      "trecho": "the LPLE does not generate complete solutions or code for students, even when they request it. Instead, the LPLE focuses on supporting students' learning processes",
+      "obs": "Revisor de código/fornecedor de feedback e tutor de dúvidas; não gerador de código."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8115 (pdf 7), Seção 3.1; p. 8118 (pdf 10), Seção 3.4",
+      "trecho": "the LPLE provides beginner-level responses in concise, three-line explanations that are strictly relevant to their inquiry and the specific exercise",
+      "obs": "Sem código pronto mesmo se pedido; respostas curtas; alunos receberam instruções de uso."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8111 (pdf 3), Seção 2.1; p. 8114, RQ1-RQ2",
+      "trecho": "programming ability is a stable personality and psychological characteristic that enables students to employ appropriate algorithms to craft computer code instructions and resolve problems",
+      "obs": "Habilidade de programação e motivação autônoma (SDT)."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8118 (pdf 10), Seção 3.4",
+      "trecho": "all participants were subject to the same content and instruction quality, with the primary variation being the additional assistance from the LPLE",
+      "obs": "Valor negativo: o conteúdo foi mantido igual nos dois grupos; LPLE apenas como apoio adicional."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 8118 (pdf 10), Seção 3.4",
+      "trecho": "The experimental group did not have access to the LPLE during the post-test, and both groups administered the test under identical conditions",
+      "obs": "O artigo descreve a avaliação da pesquisa (pós-teste sem LPLE), mas não declara se/como a avaliação da disciplina mudou por causa da LLM; leitura negativa provável, não explícita."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8132 (pdf 24), Seção 6 (limitações)",
+      "trecho": "Moreover, the potential for students' dependency on the LPLE requires further investigation.",
+      "obs": "Valor negativo: dependência não foi examinada; aparece só como limitação/trabalho futuro."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8118 (pdf 10), Seção 3.4",
+      "trecho": "The experimental group did not have access to the LPLE during the post-test",
+      "obs": "Sim: pós-teste sem LPLE, com grupo de controle sem LLM."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8117 (pdf 9), Fig. 2; p. 8132, Seção 6",
+      "trecho": "Post-test and post-questionnaire Week 7",
+      "obs": "Valor negativo: o cronograma completo (Fig. 2) tem só pós-teste imediato na semana 7 e entrevistas na semana 8; sem pós-teste tardio. Autores citam 'relatively short period' como limitação."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8120-8121 (pdf 12-13), Seção 4.1.2, Tabelas 2-3",
+      "trecho": "each group was subdivided into three groups based on their autonomous motivation ratings acquired in the pre-questionnaire",
+      "obs": "Nível de motivação autônoma e controlada prévias (top/bottom 27%). Gênero e idade só descritivos, não analisados."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8121-8122 (pdf 13-14), Tabelas 3-5, Fig. 4",
+      "trecho": "the interaction between each group and autonomous motivation level on the students' learning outcome was also found to be significant (F=3.270, p<0.05",
+      "obs": "Ganho em alunos de motivação autônoma alta e moderada, não na baixa; interação com motivação controlada não significativa."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Identifica um modelo GPT ajustado como LLM; a versão não é informada (item complementar incompleto)."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (feedback de código e Q&A), nível (1º ano do Ensino Médio) e contexto (currículo nacional, Python) claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios quantitativos e qualitativos e limitações (alucinação, terminologia, tom) explícitos."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Quase-experimento com pré/pós-teste e ANCOVA, com resultados numéricos completos."
+    },
+    "QP5": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Atividades (escrever/depurar), papel (revisor/tutor) e restrição (sem código pronto, respostas curtas) descritos."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competência-alvo clara; conteúdo declarado igual entre grupos; mudança na avaliação da disciplina ambígua (complementar)."
+    },
+    "QP7": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Dependência não investigada (dito nas limitações); desempenho medido sem LLM no pós-teste; sem retenção."
+    },
+    "QP8": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Motivação prévia analisada como moderador, com efeito de interação reportado."
+    }
+  }
+}

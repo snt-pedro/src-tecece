@@ -1,0 +1,235 @@
+{
+ "artigo": "13",
+ "arquivo": "13-ChatGPT in Introductory Programming Counterbalanced Evaluation of CodeQuality.pdf",
+ "campos": {
+  "Título": {
+   "valor": "ChatGPT in Introductory Programming: Counterbalanced Evaluation of Code Quality, Conceptual Learning, and Student Perceptions",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Autores": {
+   "valor": "Andleeb, S.; Kantorski, B.; Carver, J.",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Ano": {
+   "valor": "2025",
+   "estado": "OK",
+   "evidencia": "p. 1: \"ACM SIGCITE 2025, November 06–08, 2025\"",
+   "obs": ""
+  },
+  "Veículo": {
+   "valor": "26th Annual ACM Conference on Cybersecurity and Information Technology Education (ACM SIGCITE 2025)",
+   "estado": "OK",
+   "evidencia": "p. 1, ACM Reference Format",
+   "obs": ""
+  },
+  "Tipo de estudo": {
+   "valor": "quase-experimento",
+   "estado": "OK",
+   "evidencia": "p. 1 e 3.2: \"quasi-experimental design incorporating pre- and post-surveys, programming assignments, and rubric-based evaluation\"",
+   "obs": "Grupos autosselecionados, desenho contrabalanceado (crossover); alinhado ao rótulo declarado."
+  },
+  "LLM utilizada": {
+   "valor": "ChatGPT",
+   "estado": "OK",
+   "evidencia": "p. 1: \"Students who had access to ChatGPT\"",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Só aparece 'ChatGPT'; busquei em Métodos e Seção 3."
+  },
+  "Tarefa pedagógica": {
+   "valor": "Apoio à escrita de código em tarefas de laboratório de C (funções e estruturas)",
+   "estado": "OK",
+   "evidencia": "p. 1 e p. 4: \"Usage-related items such as writing code and generating code with ChatGPT had consistently high ratings\"",
+   "obs": "O desenho só dá acesso ao ChatGPT nas tarefas; as tarefas pedagógicas específicas vêm das percepções.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Apoio à escrita de código em tarefas de laboratório de C (funções e estruturas); geração de código e depuração (conforme percepção dos alunos)"
+   }
+  },
+  "Nível de ensino": {
+   "valor": "Educação Superior – graduação",
+   "estado": "OK",
+   "evidencia": "p. 2, 3.1: \"introductory programming course at a large university\"... \"first-semester freshmen\"",
+   "obs": "Termo original: 'students enrolled in the CS1 course at a large university', 'first-semester freshmen'; inferência por university.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Mapeamento do nível de ensino",
+    "regra": "Mapeamento pela série/idade (LDB); “university” → graduação; sem série nem idade: NÃO INFORMADO.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Educação Superior – graduação"
+   }
+  },
+  "Disciplina ou contexto": {
+   "valor": "CS1 (programação introdutória em C); N=27 (6 mulheres, 21 homens; Grupo A n=14, B n=13); duas atividades de laboratório (funções e estruturas); duração total não informada",
+   "estado": "OK",
+   "evidencia": "p. 2, 3.1: \"Twenty-seven students (6 female and 21 male) participated\"",
+   "obs": "Duração da intervenção em semanas não informada.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Contexto incompleto (duração, N por fase) ou com números divergentes",
+    "regra": "Partes ausentes ficam como NÃO INFORMADO no próprio valor; divergências do artigo ficam em obs.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "CS1 (programação introdutória em C); N=27 (6 mulheres, 21 homens; Grupo A n=14, B n=13); duas atividades de laboratório (funções e estruturas); duração total não informada"
+   }
+  },
+  "Benefícios reportados": {
+   "valor": "[medido] maiores escores de rubrica de qualidade de código com ChatGPT (A1 t=10.71, p<0.001, d=4.37; A2 t=4.34, p=0.002, d=2.04); [medido] menor tempo de conclusão das tarefas (A1 t=-5.222, p=0.0002; A2 t=4.175, p=0.0011); [medido] ganho em uma questão conceitual (Uso de funções, 91.7% vs 0%, p<0.0001); [percebido] experiências positivas, utilidade para geração de código e depuração",
+   "estado": "OK",
+   "evidencia": "p. 1 Abstract e p. 5 Seção 6: \"Student perceptions were largely positive, with strong appreciation for its usefulness in code generation and debugging\"",
+   "obs": ""
+  },
+  "Limitações reportadas": {
+   "valor": "[LLM] preocupações com precisão/acurácia; [estudantes] preocupação com desenvolvimento de habilidades de longo prazo e dependência; [estudante] ganhos conceituais não uniformes; [estudo] autosseleção dos grupos sem controle de experiência prévia; [estudo] amostra pequena; [estudo] um único curso/instituição; [estudo] duas atividades de complexidade diferente; [estudo] apenas resultados de curto prazo",
+   "estado": "OK",
+   "evidencia": "p. 1 Abstract; p. 4-5 Seções 5.1-5.3: \"Students self-selected into Group A or Group B\"",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "valor": "Sim — desempenho em código (rubrica) e compreensão conceitual (questões pós-atividade)",
+   "estado": "OK",
+   "evidencia": "p. 3, 3.2: \"rubric-based evaluation\"; p. 4, 4.3 Mann–Whitney em escores conceituais",
+   "obs": "Avaliação feita com ChatGPT disponível; além disso, tempo e percepções."
+  },
+  "Método de avaliação": {
+   "valor": "Desenho quase-experimental contrabalanceado (crossover) entre dois grupos; rubricas de qualidade de código avaliadas por dois avaliadores (kappa=0.87); questões conceituais pós-atividade; tempo de conclusão; pré e pós-surveys de percepção",
+   "estado": "OK",
+   "evidencia": "p. 3, 3.2-3.4: \"The inter-rater agreement between the two reviewers was κ = 0.87\"",
+   "obs": ""
+  },
+  "Resultados reportados": {
+   "valor": "misto. Código: ChatGPT com escores maiores nas duas atividades (A1 t=10.71, p<0.001, d=4.37; A2 t=4.34, p=0.002, d=2.04). Tempo: menor com ChatGPT na tarefa (A1 494.92 s vs 2385.31 s, p=0.0002; A2 868.00 s vs 1934.33 s, p=0.0011); tempo do pós-survey: A1 sem diferença (p=0.4828), A2 menor com ChatGPT (p=0.0008). Conceitual: A1 sem diferença significativa no total (U=153.5, p=0.3234), com vantagem na questão 'Uso de funções' (91.7% vs 0%); A2 diferença significativa a favor do ChatGPT (U=77.0, p=0.0457), sem diferença significativa por pergunta (Fisher).",
+   "estado": "OK",
+   "evidencia": "p. 3-4, Tabelas 3-6; p. 5 Seção 6: \"ChatGPT users scored lower for the functions topic but higher for the structures topic\"",
+   "obs": "Autores descrevem os resultados conceituais como mistos."
+  },
+  "Atividade do aprendiz mediada": {
+   "valor": "escrita de código; depuração (segundo a percepção dos alunos)",
+   "estado": "OK",
+   "evidencia": "p. 4: \"Usage-related items such as writing code and generating code with ChatGPT\"; p. 5: \"code generation and debugging\"",
+   "obs": "Depuração aparece na percepção dos alunos; o desenho não especifica etapas.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "escrita de código; depuração"
+   }
+  },
+  "Papel da LLM": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "O artigo não descreve formalmente um papel; inferido do uso relatado.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "gerador de código / assistente de programação"
+   }
+  },
+  "Grau de restrição": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há descrição de configuração, roteiro de prompts ou restrições; o aluno poderia usar o ChatGPT à vontade nas tarefas. O que restou ao aluno não é detalhado.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+    "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "livre"
+   }
+  },
+  "Competência-alvo": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Foco em qualidade de código, eficiência e compreensão conceitual; sem competência específica declarada.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Competência-alvo genérica ou não especificada",
+    "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "aprendizagem geral de programação (qualidade de código e compreensão conceitual de funções e estruturas em C)"
+   }
+  },
+  "Mudança de conteúdo declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Os autores não declaram mudança de conteúdo; só recomendam estratégias de scaffolding nos trabalhos futuros."
+  },
+  "Mudança de avaliação declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não discutem mudança nos métodos de avaliar estudantes."
+  },
+  "Dependência investigada": {
+   "valor": "Sim [citada] — mencionada como risco",
+   "estado": "OK",
+   "evidencia": "p. 1: \"concerns remain about over-reliance\"; p. 4: \"strong reliance on the tool regardless of assignment order\"",
+   "obs": "Menção de over-reliance na introdução e conclusão e de 'strong reliance' como interpretação de itens de uso; sem medida ou análise específica de dependência.",
+   "revisao": {
+    "data": "2026-11-05",
+    "estado_anterior": "OK",
+    "valor_anterior": "Não — mencionada como risco",
+    "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+   }
+  },
+  "Desempenho medido sem LLM": {
+   "valor": "Sim — grupo sem ChatGPT em cada atividade (A1: Grupo B; A2: Grupo A) avaliado com as mesmas rubricas e questões conceituais",
+   "estado": "OK",
+   "evidencia": "p. 3, 3.2: \"Group A used ChatGPT for Assignment 1 and did not use it for Assignment 2\"",
+   "obs": "Não é pós-teste sem LLM do mesmo grupo após exposição; é a condição sem ChatGPT do crossover. Ex.: Grupo B sem ChatGPT em A1 com correção 1.1 vs 2.0 no Grupo A."
+  },
+  "Retenção": {
+   "valor": "Não",
+   "estado": "OK",
+   "evidencia": "p. 5, 5.3: \"results may not represent long-term effects, as the study measured short-term outcomes\"",
+   "obs": ""
+  },
+  "Fatores do estudante analisados": {
+   "valor": "Nenhum",
+   "estado": "OK",
+   "evidencia": "p. 4, 4.4.1 e Tabela 7: \"These results suggest balanced starting points between groups\"",
+   "obs": "Os fatores foram comparados entre grupos como linha de base; não foram usados para segmentar efeitos. Os autores também citam que não controlaram experiência prévia (5.1).",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+    "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "Familiaridade com ChatGPT, confiança no uso do ChatGPT, confiança no tópico e compreensão prévia do conceito (pré-survey), usados para verificar equilíbrio inicial entre grupos"
+   }
+  },
+  "Efeito diferencial reportado": {
+   "valor": "NÃO SE APLICA",
+   "estado": "NÃO SE APLICA",
+   "evidencia": "",
+   "obs": "Fatores analisados só como linha de base; nenhuma análise de efeito diferencial por característica.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+    "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "Não reportado"
+   }
+  }
+ },
+ "leitura": {
+  "paginas": 7,
+  "tabelas_ou_figuras_ilegiveis": []
+ }
+}

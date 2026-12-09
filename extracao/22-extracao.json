@@ -1,0 +1,181 @@
+{
+ "artigo": "22",
+ "arquivo": "22-DBox Scaffolding Algorithmic Programming Learning through Learner-LLMCo-Decomposition.pdf",
+ "campos": {
+  "Título": {
+   "valor": "DBox: Scaffolding Algorithmic Programming Learning through Learner-LLM Co-Decomposition",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Autores": {
+   "valor": "Ma, S.; Wang, J.; Zhang, Y.; Ma, X.; Wang, A. Y.",
+   "estado": "OK",
+   "evidencia": "p. 1",
+   "obs": ""
+  },
+  "Ano": {
+   "valor": "2025",
+   "estado": "OK",
+   "evidencia": "p. 1: \"CHI '25, April 26–May 01, 2025, Yokohama, Japan\"",
+   "obs": ""
+  },
+  "Veículo": {
+   "valor": "CHI Conference on Human Factors in Computing Systems (CHI '25)",
+   "estado": "OK",
+   "evidencia": "p. 1, ACM Reference Format",
+   "obs": ""
+  },
+  "Tipo de estudo": {
+   "valor": "estudo de desenvolvimento de ferramenta com avaliação",
+   "estado": "OK",
+   "evidencia": "p. 2: \"within-subjects mixed-methods user study with 24 learners\"",
+   "obs": "Estudo formativo (N=15) + ferramenta DBox + avaliação técnica do GPT-4o + experimento intra-sujeitos contrabalanceado (DBox x baseline)."
+  },
+  "LLM utilizada": {
+   "valor": "GPT-4o (backend do DBox); ChatGPT, GitHub Copilot (ferramentas livres na condição baseline)",
+   "estado": "OK",
+   "evidencia": "p. 7, Seção 4.5: \"powered by Large Language Models (the GPT-4o model specifically)\"; p. 6.1: baseline \"ChatGPT, Copilot, search engines, LeetCode\"",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "valor": "GPT-4o (DBox; temperatura 0.8); ChatGPT e Copilot (baseline): NÃO INFORMADO",
+   "estado": "OK",
+   "evidencia": "p. 7, Seção 4.6: \"OpenAI's GPT-4o model with a temperature of 0.8\"",
+   "obs": "Sem versão para ChatGPT e Copilot usados no baseline.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+    "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+    "estado_anterior": "INCOMPLETO",
+    "valor_anterior": "GPT-4o (temperatura 0.8; response_format json_object); versão de ChatGPT/Copilot no baseline não informada"
+   }
+  },
+  "Tarefa pedagógica": {
+   "valor": "Avaliação do status de passos (árvore de passos) a partir de código ou linguagem natural; inferência da linha de raciocínio a partir do código; dicas progressivas; verificação de alinhamento código-árvore de passos",
+   "estado": "OK",
+   "evidencia": "p. 4-8, Seções 4.3-4.5: \"Check Step Tree\", \"Progressive Hints\", \"Check Match\"",
+   "obs": ""
+  },
+  "Nível de ensino": {
+   "valor": "Educação Superior – graduação; Educação Superior – pós-graduação",
+   "estado": "OK",
+   "evidencia": "p. 8, Seção 6.4: \"16 undergraduate students, and eight graduate students\"",
+   "obs": "Termos originais: undergraduate e graduate students."
+  },
+  "Disciplina ou contexto": {
+   "valor": "Programação algorítmica (problemas LeetCode: Greedy e Binary Search); estudo de usuário com N=24; sessão única de ~90 min (aprendizagem + teste); estudo formativo N=15 (20 min por problema); avaliação técnica com 5 estudantes",
+   "estado": "OK",
+   "evidencia": "p. 8, Seção 6.4: \"The 90-minute study compensated participants with 20 USD\"",
+   "obs": "Não é um curso; sessão de laboratório."
+  },
+  "Benefícios reportados": {
+   "valor": "[medido] maior correção no teste sem ferramenta (Coef.=0.198, p<0.05); [percebido] maior ganho de aprendizagem (Coef.=2.250, p<0.001), confiança (2.333), melhora do pensamento algorítmico (3.875) e autoeficácia (3.042) (todos p<0.001); [percebido] maior engajamento cognitivo, pensamento crítico, sensação de realização, adequação da ajuda, utilidade, satisfação e intenção de uso futuro; [percebido] menor sensação de 'trapaça' (Coef.=-4.250, p<0.001); [percebido] árvore de passos elogiada por 22 de 24 participantes",
+   "estado": "OK",
+   "evidencia": "p. 9-10, Seção 7.1-7.2: \"participants using DBox achieved significantly higher correctness scores... (Coef.=0.198, p<0.05)\"",
+   "obs": ""
+  },
+  "Limitações reportadas": {
+   "valor": "[LLM] GPT-4o erra ao avaliar linguagem natural (acurácia 70% em mudança de sequência); [LLM] julgou abordagens não padrão como erradas (5 de 25 tarefas); [LLM] alterou estrutura/conteúdo da árvore; [LLM] 18 erros de sistema em 208 verificações (8,7%); [estudantes] maior demanda mental e esforço com DBox; [estudo] apenas dois tipos de problema; [estudo] uma única sessão por condição; [estudo] só pós-teste, sem pré/pós; [estudo] ganhos medidos por correção em problemas semelhantes",
+   "estado": "OK",
+   "evidencia": "p. 14, Seção 8.5: \"we tested DBox's effectiveness on only two problem types\"; p. 8: \"GPT occasionally alters the structure and content of the step tree\"",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "valor": "Sim — correção de soluções em teste sem ferramenta, além de ganhos percebidos",
+   "estado": "OK",
+   "evidencia": "p. 9, Seção 7.1: \"participants using DBox achieved significantly higher correctness scores\"",
+   "obs": "Há medida objetiva de desempenho (teste); as demais medidas de aprendizagem são autorrelatadas."
+  },
+  "Método de avaliação": {
+   "valor": "Experimento intra-sujeitos contrabalanceado (DBox x baseline, ordem e tipo de problema aleatorizados); sessão de aprendizagem seguida de sessão de teste sem ferramenta; correção avaliada por rubrica (0/25/50/75/100%) por dois autores; modelo linear misto; questionários Likert de 7 pontos; entrevistas semiestruturadas",
+   "estado": "OK",
+   "evidencia": "p. 9, Seção 6.5-6.6: \"linear mixed effects model\"; Tabela 2: rubrica de correção",
+   "obs": ""
+  },
+  "Resultados reportados": {
+   "valor": "Direção: positivo. Correção no teste maior com DBox (Coef.=0.198, p<0.05); ganho percebido 2.250, confiança 2.333, pensamento algorítmico 3.875, autoeficácia 3.042 (p<0.001); engajamento 2.625, pensamento crítico 3.375, realização 3.375, 'trapaça' -4.250, adequação 2.625, utilidade 2.792 (p<0.001); carga mental 1.125 (p<0.01) e esforço 1.625 (p<0.001) maiores com DBox; frustração sem diferença (-0.375, p=0.305); facilidade de uso sem diferença (0.750, p=0.063); N=24. Sem interação significativa de correção com tipo de problema; interação ferramenta x problema em utilidade percebida (Coef.=1.250, p<0.05)",
+   "estado": "OK",
+   "evidencia": "p. 9-10, Seção 7.1-7.2 e Figuras 5-7",
+   "obs": ""
+  },
+  "Atividade do aprendiz mediada": {
+   "valor": "planejamento/decomposição; escrita de código; depuração; teste; reflexão/metacognição",
+   "estado": "OK",
+   "evidencia": "p. 4, Seção 4.1: \"Solution Formation and Solution Implementation\"; p. 7: \"Check Match\" e dicas progressivas",
+   "obs": "Depuração/teste: verificação de alinhamento e status dos passos e do código; execução com casos de teste via botão Run."
+  },
+  "Papel da LLM": {
+   "valor": "Avaliador/feedback e fornecedor de dicas progressivas (andaime); aluno como líder da decomposição, LLM como auxiliar",
+   "estado": "OK",
+   "evidencia": "p. 15, Seção 8.4.2: \"Learner as Leader, LLM as Aid\"",
+   "obs": ""
+  },
+  "Grau de restrição": {
+   "valor": "restrito",
+   "estado": "OK",
+   "evidencia": "p. 2: \"DBox adopts a Learner-LLM Co-Decomposition design, where learners lead the decomposition process while the LLM provides scaffolding only when needed\"",
+   "obs": "Ferramenta própria com prompts configurados; a LLM não entrega a solução, só status e dicas em 3 níveis. O aluno constrói a árvore de passos e escreve o código; o 'Reveal Code' só após duas falhas. Baseline: livre."
+  },
+  "Competência-alvo": {
+   "valor": "Decomposição de problemas e pensamento algorítmico; pensamento crítico; resolução de problemas independente; autoeficácia",
+   "estado": "OK",
+   "evidencia": "p. 1: \"Decomposition is a fundamental skill in algorithmic programming\"; Tabela 2: \"improved my ability to break down complex problems\"",
+   "obs": ""
+  },
+  "Mudança de conteúdo declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Os autores fazem recomendações de design de ferramentas, não de mudança do conteúdo ensinado."
+  },
+  "Mudança de avaliação declarada": {
+   "valor": "NÃO INFORMADO",
+   "estado": "NÃO INFORMADO",
+   "evidencia": "",
+   "obs": "Não há discussão sobre alterar a forma de avaliar estudantes por causa de LLMs."
+  },
+  "Dependência investigada": {
+   "valor": "Sim [analisada] — análise do uso na condição baseline (cópia de respostas) e da confiança nos erros do sistema",
+   "estado": "OK",
+   "evidencia": "p. 10, Seção 7.2.1: \"Twelve out of 24 compared answers while coding, and eight simply copied solutions\"; p. 12: \"minimized over-reliance on the system\"",
+   "obs": "Não há medida formal de dependência; a análise de cópia/atalhos no baseline e de reação a erros do DBox (todos os 16 que viram erros os identificaram) é qualitativa/descritiva. Pode ser lido como Não.",
+   "revisao": {
+    "data": "2026-11-05",
+    "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+    "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+    "estado_anterior": "AMBÍGUO",
+    "valor_anterior": "Sim — análise do uso na condição baseline (cópia de respostas) e da confiança nos erros do sistema",
+    "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+   }
+  },
+  "Desempenho medido sem LLM": {
+   "valor": "Sim — sessão de teste sem qualquer ferramenta; correção maior com DBox (Coef.=0.198, p<0.05)",
+   "estado": "OK",
+   "evidencia": "p. 8, Seção 6.3: \"participants solve problems without any tool assistance\"",
+   "obs": ""
+  },
+  "Retenção": {
+   "valor": "Não — teste na mesma sessão, sem intervalo",
+   "estado": "OK",
+   "evidencia": "p. 14, Seção 8.5: \"participants engaged in just one learning session per condition\"",
+   "obs": "Pós-teste imediato; autores citam retenção como trabalho futuro."
+  },
+  "Fatores do estudante analisados": {
+   "valor": "Nenhum",
+   "estado": "OK",
+   "evidencia": "p. 8, Seção 6.3: pré-teste de expertise e confiança autorrelatada usados para excluir participantes",
+   "obs": "Expertise prévia e confiança foram usadas só como critério de exclusão; o modelo misto tinha efeito aleatório por participante, sem análise por fator."
+  },
+  "Efeito diferencial reportado": {
+   "valor": "NÃO SE APLICA",
+   "estado": "NÃO SE APLICA",
+   "evidencia": "",
+   "obs": "Nenhum fator do estudante foi analisado; só interações ferramenta x tipo de problema e ferramenta x ordem."
+  }
+ },
+ "leitura": {
+  "paginas": 20,
+  "tabelas_ou_figuras_ilegiveis": []
+ }
+}

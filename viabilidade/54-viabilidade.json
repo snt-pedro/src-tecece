@@ -1,0 +1,173 @@
+{
+  "artigo": "54",
+  "arquivo": "54-Leveraging ChatGPT for personalized reflective learning in programming education effects on self-efficacy, higher-order thinking, and project implemen.pdf",
+  "titulo": "Leveraging ChatGPT for personalized reflective learning in programming education: effects on self-efficacy, higher-order thinking, and project implementation skills",
+  "leitura": {
+    "paginas": 40,
+    "tabelas_ou_figuras_ilegiveis": [
+      "Fig. 5 (p. 13 do PDF / p. 24827): conteúdo do relatório em chinês e em resolução baixa; a legenda e as anotações em inglês são legíveis e bastam para a triagem."
+    ]
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12 do PDF (p. 24826), Seção 3.1; p. 14 (p. 24828), Seção 3.2",
+      "trecho": "This action triggers ChatGPT to analyze the student's logged error codes and generate a tailored reflective report.",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 14 do PDF (p. 24828), Seção 3.2",
+      "trecho": "Temperature: A moderate value of 0.7 was selected ... Frequency Penalty: A value of 0.5 was chosen",
+      "obs": "Informa só 'ChatGPT' e hiperparâmetros (o que sugere uso via API), mas nenhum modelo ou versão (GPT-3.5, GPT-4 etc.) aparece no texto, nas figuras ou nas tabelas."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12 do PDF (p. 24826), Seção 3.1; p. 16 (p. 24830), Seção 4.2",
+      "trecho": "Students received ChatGPT-generated personalized feedback reflective reports based on their logged error codes.",
+      "obs": "Tarefa: feedback personalizado para reflexão sobre erros (relatório reflexivo)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 15 do PDF (p. 24829), Seção 4.1",
+      "trecho": "The research involved a total of 79 undergraduate students",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 15–16 do PDF (p. 24829–24830), Seções 4.1 e 4.2",
+      "trecho": "The course focused on integrating Python programming with Raspberry Pi embedded development boards",
+      "obs": "Curso de Python com Raspberry Pi (IoT e IA), universidade no sul de Taiwan, dois semestres."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 22 e 24–25 do PDF (p. 24836, 24838–24839), Seções 5.1–5.3; Tabelas 4, 7 e 8",
+      "trecho": "significant differences between the EG and CG in three dimensions of self-efficacy: Logical Thinking ... Algorithm ... and Debug",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 28 do PDF (p. 24842), Seção 6.2; p. 31–32 (p. 24845–24846), Seção 7",
+      "trecho": "the ChatGPT system was primarily designed to analyze error codes ... which naturally emphasizes convergent thinking processes",
+      "obs": "Limitações da abordagem (sem ganho em criatividade, cooperação e controle) e do estudo (não randomizado, sem dados qualitativos, sem efeito de longo prazo)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 16 do PDF (p. 24830), Seção 4.2",
+      "trecho": "This study employed a quasi-experimental design to investigate the effectiveness of ChatGPT-generated personalized feedback reflective reports",
+      "obs": "Valor: sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 18–20 do PDF (p. 24832–24834), Seções 4.2–4.3; p. 21 (p. 24835), Seção 5.1",
+      "trecho": "Both groups completed pre-tests and post-tests to measure changes in self-efficacy, HOTS, and project implementation skills.",
+      "obs": "Quase-experimento EG (n=40) × CG (n=39), escalas Likert de autoeficácia e HOTS com ANCOVA, projetos avaliados por dois especialistas cegos com CPAM (teste t)."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 22–25 do PDF (p. 24836–24839), Tabelas 3–8",
+      "trecho": "critical thinking (F=14.17, p<0.001, partial η²=0.157) and problem-solving (F=17.96, p<0.001, partial η²=0.191)",
+      "obs": "Médias, DP, F, p, tamanho de efeito e correção de Bonferroni."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 do PDF (p. 24818), Introdução; p. 16 (p. 24830), Seção 4.2",
+      "trecho": "only providing AI-assisted reflection after this engagement",
+      "obs": "A LLM entra na reflexão pós-código sobre erros (entender erros/depuração e concepções erradas); o aluno escreve o código sozinho."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 14 do PDF (p. 24828), Seção 3.2; p. 21 (p. 24835), Seção 4.4",
+      "trecho": "our implementation deliberately positioned ChatGPT as a reflective aid rather than a solution provider.",
+      "obs": "Prompt: 'You are an AI tutor'; papel de tutor/gerador de feedback reflexivo."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12 do PDF (p. 24826), Seção 3.1; p. 14–15 (p. 24828–24829), Seção 3.2; p. 21 (p. 24835)",
+      "trecho": "the reflective reports were structured to promote metacognitive development by asking guiding questions rather than providing direct solutions",
+      "obs": "Uso bem restrito: o aluno não conversa com o ChatGPT; ele só aciona o botão que gera o relatório a partir dos erros registrados, com prompt fixo, limite de ~500 palavras e foco em dicas."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 4 do PDF (p. 24818), Introdução; p. 5 (p. 24819), questões de pesquisa",
+      "trecho": "we carefully selected three specific dependent variables—self-efficacy, HOTS, and project implementation skills",
+      "obs": "HOTS = pensamento crítico, resolução de problemas e criatividade; também metacognição/autorregulação."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 16 do PDF (p. 24830), Seção 4.2",
+      "trecho": "The instruction was strictly standardized between semesters, using identical lesson plans, examples, and teaching materials",
+      "obs": "O conteúdo foi mantido igual nos dois grupos como controle experimental; só a reflexão muda. O artigo não diz, de forma explícita, se a LLM mudou o que se ensina no curso."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 16 e 18 do PDF (p. 24830, 24832), Seção 4.2",
+      "trecho": "Both groups received the same project assignments, resources, and technical support during this phase.",
+      "obs": "Os dois grupos têm o mesmo projeto e a mesma avaliação (CPAM). Não há declaração explícita de mudança, ou de ausência de mudança, na avaliação dos alunos por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 31 do PDF (p. 24845), Seção 7",
+      "trecho": "A significant consideration is whether reliance on AI-generated feedback might create dependence that could hinder students' independent debugging",
+      "obs": "Valor: não. O design tenta reduzir a dependência (p. 4 e 21), mas o próprio artigo a trata como questão em aberto e trabalho futuro, sem análise."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 17–18 do PDF (p. 24831–24832), Seção 4.2 e Fig. 6; p. 31 (p. 24845)",
+      "trecho": "these gains might not necessarily translate to sustained benefits or transfer to novel programming contexts without AI assistance",
+      "obs": "O CG não usa LLM e o EG escreve código sem ela (a LLM só gera relatórios). Mas o artigo não diz se os relatórios estavam disponíveis no projeto final (semana 9), e as demais medidas são autorrelato. A limitação sugere que não houve medida sem IA."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 31 do PDF (p. 24845), Seção 7",
+      "trecho": "The study also did not examine long-term impacts",
+      "obs": "Valor: não. O pós-teste é feito na semana 10, sem follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 15 do PDF (p. 24829), Seção 4.1; p. 5 (p. 24819)",
+      "trecho": "demographic factors such as age distribution ..., gender ratio ..., and prior programming experience ... were comparable between groups",
+      "obs": "Idade, gênero, experiência prévia e proficiência prévia foram medidos só para mostrar equivalência dos grupos e como covariáveis, não como moderadores."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 32 do PDF (p. 24846), Seção 7",
+      "trecho": "While this study focused on undergraduate students with relatively similar programming backgrounds, future research could examine",
+      "obs": "Fatores foram medidos, mas não há análise de efeito por subgrupo; o tema fica para trabalho futuro."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "ChatGPT está claramente identificado; a versão do modelo não é informada (item complementar INCOMPLETO)."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (relatórios reflexivos com feedback personalizado sobre erros), nível (graduação) e contexto (curso de Python com Raspberry Pi) estão explícitos."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Os benefícios vêm com estatísticas; as limitações da abordagem (criatividade, cooperação) e do estudo são discutidas."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Quase-experimento com pré/pós-teste, ANCOVA e CPAM, com resultados completos nas Tabelas 3–8."
+    },
+    "QP5": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Atividade (reflexão sobre erros depois de codar), papel (tutor que dá feedback reflexivo) e restrição (sem interação direta, prompt fixo, sem soluções prontas) estão descritos."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competências-alvo explícitas (autoeficácia, HOTS, implementação de projetos); as mudanças de conteúdo e de avaliação ficam ambíguas (itens complementares)."
+    },
+    "QP7": {
+      "veredito": "PARCIAL",
+      "justificativa": "Fica claro que a dependência e a retenção não foram investigadas, mas é ambíguo se houve medida de desempenho sem acesso à LLM."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Os fatores do estudante servem só de controle de equivalência e covariáveis; não há análise de moderação nem efeito diferencial."
+    }
+  }
+}

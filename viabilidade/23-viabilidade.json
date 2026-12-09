@@ -1,0 +1,171 @@
+{
+ "artigo": "23",
+ "arquivo": "23-Design and Empirical Research of Personalized Programming Teaching System Based on Generative AI.pdf",
+ "titulo": "Design and Empirical Research of Personalized Programming Teaching System Based on Generative AI",
+ "leitura": {
+  "paginas": 5,
+  "tabelas_ou_figuras_ilegiveis": []
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 2 Seção III.B; p. 3 Seção III.D",
+   "trecho": "uses a pre-trained language model to enhance fluency and adapt to the teaching context",
+   "obs": "Apenas 'pre-trained language model' e 'code understanding model based on the Transformer architecture'; nenhum modelo nomeado."
+  },
+  "Versão ou variante": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei nome/versão/tamanho do modelo nos Métodos (III.A-D) e Resultados; nada informado."
+  },
+  "Tarefa pedagógica": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1 Resumo; p. 2-3 Seção III.C-D",
+   "trecho": "generate adaptive exercises by real-time analysis of learner code submission features",
+   "obs": "Também feedback com localização de defeito e sugestão de refatoração."
+  },
+  "Nível de ensino": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei nível/série/curso dos participantes na Seção IV.A: só '100 learners with similar programming foundations'; nível LDB não informado."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3 Seção IV.A",
+   "trecho": "32 gradient programming tasks covering core knowledge points such as variables, control structures, functions, object-oriented programming",
+   "obs": ""
+  },
+  "Benefícios reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4 Seção IV.B",
+   "trecho": "knowledge point mastery reached 92.4%, significantly higher than the control group's 76.1",
+   "obs": ""
+  },
+  "Limitações reportadas": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5 Seção V",
+   "trecho": "high requirements of the system for computing resources, and the current knowledge graph is mainly oriented to the structured programming paradigm",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 3-4 Seção IV.A-B",
+   "trecho": "100 learners ... 50 in the experimental group ... 50 in the control group ... 8 weeks",
+   "obs": "Grupo experimental vs. controle ao longo de 8 semanas."
+  },
+  "Método de avaliação": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 3-4 Seção IV.A-B",
+   "trecho": "an 8-week longitudinal study was conducted",
+   "obs": "Desenho com grupo de controle claro, mas não explica como 'knowledge point mastery' foi medido (instrumento, prova); sem teste estatístico para a maioria das métricas."
+  },
+  "Resultados reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4 Seção IV.B, Fig. 1",
+   "trecho": "average time taken by the experimental group was 38.2 minutes, significantly lower than the 72.5 minutes of the control group",
+   "obs": "Maestria 92.4 vs 76.1; atraso de feedback 0.9±0.2 s vs 15.3±3.6 s (p<0.001)."
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 3 Seção III.C-D; p. 4 Seção IV.C",
+   "trecho": "provides optimization solutions that meet best practices",
+   "obs": "Mediação em exercícios de programação com feedback sobre erros/depuração, mas atividades do processo (planejar, depurar etc.) não são delimitadas."
+  },
+  "Papel da LLM": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 2 Seção III.A",
+   "trecho": "diagnosis-adaptation-feedback closed loop",
+   "obs": "Comporta-se como tutor adaptativo/gerador de exercícios e feedback, mas o papel não é nomeado nem discutido."
+  },
+  "Grau de restrição": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei restrições de uso/guias ao aluno em Métodos e Resultados; nada."
+  },
+  "Competência-alvo": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 1 Introdução; p. 2",
+   "trecho": "the effectiveness of the system in improving students' programming ability and learning experience",
+   "obs": "Só 'programming ability' genérica; sem competência específica."
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei menção a mudança no conteúdo ensinado; nada."
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei menção a mudança no método de avaliação; nada."
+  },
+  "Dependência investigada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei 'overreliance', dependência, perda de habilidade em todo o texto; não aparece."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Grupo de controle usa plataforma tradicional, mas não há medida final sem o sistema; não relatado."
+  },
+  "Retenção": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei pós-teste tardio/follow-up; só o estudo de 8 semanas, sem medida posterior."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "AUSENTE",
+   "localizacao": "p. 3 Seção IV.A",
+   "trecho": "100 learners with similar programming foundations",
+   "obs": "Proficiência apenas equalizada entre grupos, não analisada como fator."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei análise por subgrupos/perfis; não há."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Nenhum LLM nomeado; apenas 'pre-trained language model' e modelo Transformer genéricos."
+  },
+  "QP2": {
+   "veredito": "PARCIAL",
+   "justificativa": "Tarefas e disciplina claras, mas nível de ensino não informado."
+  },
+  "QP3": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Benefícios e limitações explícitos."
+  },
+  "QP4": {
+   "veredito": "PARCIAL",
+   "justificativa": "Há avaliação com grupo de controle e resultados, mas a medida de maestria não é descrita."
+  },
+  "QP5": {
+   "veredito": "PARCIAL",
+   "justificativa": "Atividade e papel apenas inferíveis; restrição de uso ausente."
+  },
+  "QP6": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Só 'programming ability' genérica; sem mudanças de conteúdo ou avaliação."
+  },
+  "QP7": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Dependência, desempenho sem LLM e retenção não tratados."
+  },
+  "QP8": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Fatores do estudante não analisados."
+  }
+ }
+}

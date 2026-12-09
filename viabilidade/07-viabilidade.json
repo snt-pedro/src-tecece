@@ -1,0 +1,171 @@
+{
+ "artigo": "07",
+ "arquivo": "7-An experimental study of structured generative AI integration to mitigate pedagogical, cognitive, and ethical barriers in programming education.pdf",
+ "titulo": "An experimental study of structured generative AI integration to mitigate pedagogical, cognitive, and ethical barriers in programming education",
+ "leitura": {
+  "paginas": 17,
+  "tabelas_ou_figuras_ilegiveis": []
+ },
+ "itens": {
+  "LLM utilizada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5, Seção 3.3",
+   "trecho": "Both groups used the same GenAI tool (ChatGPT) for their programming tasks.",
+   "obs": ""
+  },
+  "Versão ou variante": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 5, Seção 3.3; p. 5 Seção 3.5",
+   "trecho": "Both groups used the same GenAI tool (ChatGPT)",
+   "obs": "Só 'ChatGPT'; sem versão/modelo nem data de acesso."
+  },
+  "Tarefa pedagógica": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 5, Seção 3.5.2",
+   "trecho": "Across Weeks 3 to 6, the framework combined prompt engineering and Plan–Monitor–Reflect training",
+   "obs": "ChatGPT apoia atividades semanais de programação e um projeto final, mas a tarefa pedagógica (exercícios, depuração, explicação) não é nomeada de forma única."
+  },
+  "Nível de ensino": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5, Seção 3.2",
+   "trecho": "A total of 124 s-year undergraduate students provided informed consent",
+   "obs": "Graduação (Educação Superior – graduação), Covenant University, Nigéria; 'second-year' inferido do trecho truncado 's-year'."
+  },
+  "Disciplina ou contexto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4, Seção 3.2",
+   "trecho": "The instructional content covered core programming concepts in introduction to Java programming (conditionals, loops, arrays, and methods)",
+   "obs": ""
+  },
+  "Benefícios reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1, Resumo; p. 9 Tabela 2",
+   "trecho": "The experimental group showed a baseline-adjusted advantage on HOTS (adjusted mean difference = 0.29; p < 0.001; adjusted Hedges' g = 0.80)",
+   "obs": ""
+  },
+  "Limitações reportadas": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 13, Seção 5.7",
+   "trecho": "outcomes were measured over a seven-week period, so longer-term retention and transfer beyond the intervention window were not assessed.",
+   "obs": ""
+  },
+  "Avaliação de impacto": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 4, Seção 3.1",
+   "trecho": "A between-subjects mixed-methods experiment was conducted to evaluate whether a structured GenAI integration approach",
+   "obs": ""
+  },
+  "Método de avaliação": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 7-8, Seções 3.6 e 3.8",
+   "trecho": "ANCOVA was used with the posttest score as the dependent variable, group as the fixed factor, and the corresponding pretest score as the covariate",
+   "obs": ""
+  },
+  "Resultados reportados": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 8-9, Tabelas 1-3",
+   "trecho": "HOTS overall ... Adj. mean (Ctrl) 2.48, Adj. mean (Exp) 2.76 ... p < 0.001 ... Programming logic ... p 0.047",
+   "obs": ""
+  },
+  "Atividade do aprendiz mediada": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 7, Seção 3.7.2",
+   "trecho": "CEI was coded from three 0–2 indicators: decomposition, debugging or tracing, and validation.",
+   "obs": ""
+  },
+  "Papel da LLM": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 12, Seção 5.1",
+   "trecho": "treat GenAI as a scaffold for reasoning and refinement rather than as a direct answer source",
+   "obs": "Papel descrito como andaime/ferramenta de apoio; sem rótulo claro (tutor, par, etc.); ChatGPT usado por prompts dos alunos."
+  },
+  "Grau de restrição": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 5, Seções 3.5.1 e 3.5.2",
+   "trecho": "no structured prompting routines, verification requirements, planned fading guidance, or task-specific scaffolding were provided to the participants",
+   "obs": "Controle: uso livre; experimental: prompts estruturados, verificação e retirada gradual do suporte."
+  },
+  "Competência-alvo": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 1, Resumo",
+   "trecho": "sustain higher-order thinking skills (HOTS) and programming logic while mitigating pedagogical, cognitive, and ethical barriers",
+   "obs": ""
+  },
+  "Mudança de conteúdo declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei declaração de que a LLM alterou o conteúdo ensinado (Métodos 3.2, 3.5, Discussão); o conteúdo de Java é o mesmo nos dois grupos; só há treino de letramento em IA/prompting como parte da intervenção."
+  },
+  "Mudança de avaliação declarada": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei mudança do método de avaliação por causa da LLM (Seções 3.6, 3.8, Apêndice); a rubrica HOTS é adotada de trabalho anterior, sem alteração declarada."
+  },
+  "Dependência investigada": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 2, Introdução; p. 13, Seção 5.3",
+   "trecho": "students frequently accept GenAI-generated content uncritically and are bypassing the cognitive processes needed for problem decomposition",
+   "obs": "Overreliance motiva o estudo e é aproximada por logs (CEI, validação), mas não há análise explícita de dependência ou perda de habilidade."
+  },
+  "Desempenho medido sem LLM": {
+   "estado": "AMBIGUO",
+   "localizacao": "p. 5, Seção 3.4",
+   "trecho": "rubric-scored post-test administered under the same conditions as the pretest",
+   "obs": "Não é dito se o pós-teste foi feito sem acesso ao ChatGPT; ambos os grupos usaram LLM no estudo."
+  },
+  "Retenção": {
+   "estado": "SUFICIENTE",
+   "localizacao": "p. 13, Seção 5.7",
+   "trecho": "longer-term retention and transfer beyond the intervention window were not assessed.",
+   "obs": "Resposta negativa explícita; só pós-teste na semana 7."
+  },
+  "Fatores do estudante analisados": {
+   "estado": "INCOMPLETO",
+   "localizacao": "p. 5, Seção 3.2; p. 8, Seção 3.8",
+   "trecho": "All participants reported no prior experience in Java at the study entry",
+   "obs": "Idade e gênero descritos; pré-teste usado como covariável, mas sem análise de fatores como moderadores."
+  },
+  "Efeito diferencial reportado": {
+   "estado": "AUSENTE",
+   "localizacao": "",
+   "trecho": "",
+   "obs": "Busquei análises por gênero, idade, proficiência prévia ou interação com grupo (Seções 4.2-4.5, Discussão); só há teste de homogeneidade de inclinações como checagem de pressupostos."
+  }
+ },
+ "qps": {
+  "QP1": {
+   "veredito": "PARCIAL",
+   "justificativa": "ChatGPT identificado com clareza, mas sem versão ou modelo."
+  },
+  "QP2": {
+   "veredito": "PARCIAL",
+   "justificativa": "Nível (graduação) e contexto (Java introdutório) claros; a tarefa pedagógica apoiada é descrita de forma ampla."
+  },
+  "QP3": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Benefícios quantitativos e qualitativos e limitações explícitas na Seção 5.7."
+  },
+  "QP4": {
+   "veredito": "RESPONDIVEL",
+   "justificativa": "Experimento com pré/pós-teste, ANCOVA/MANCOVA, tamanhos de efeito e resultados completos."
+  },
+  "QP5": {
+   "veredito": "PARCIAL",
+   "justificativa": "Atividades e grau de restrição claros; o papel da LLM não é nomeado de forma unívoca."
+  },
+  "QP6": {
+   "veredito": "PARCIAL",
+   "justificativa": "Competências-alvo claras (HOTS, lógica de programação); sem mudança de conteúdo ou avaliação declarada, que é complementar."
+  },
+  "QP7": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Dependência só aproximada por logs e não está claro se o pós-teste foi sem LLM; só a ausência de retenção é explícita."
+  },
+  "QP8": {
+   "veredito": "NAO_RESPONDIVEL",
+   "justificativa": "Sem análise de características dos alunos como moderadoras; só pré-teste como covariável e descrição da amostra."
+  }
+ }
+}

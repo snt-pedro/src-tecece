@@ -1,0 +1,171 @@
+{
+  "artigo": "18",
+  "arquivo": "18-Coding Error-Based Reflective Learning with ChatGPT A Study on Higher-order Thinking Skills in Programming Education.pdf",
+  "titulo": "Coding Error-Based Reflective Learning with ChatGPT: A Study on Higher-order Thinking Skills in Programming Education",
+  "leitura": {
+    "paginas": 7,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo; p. 50, Seção 3.3",
+      "trecho": "This study introduces a new method that uses ChatGPT to analyze students' coding errors and produce personalized reflective reports.",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 50-51, Seção 3.3",
+      "trecho": "the temperature parameter was set to a lower value (0.5)",
+      "obs": "Informa parâmetros (temperature 0.5, frequency penalty 1.0), mas não o modelo/versão (GPT-3.5, GPT-4 etc.). Busquei 'GPT-', 'version' no texto."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 50, Seção 3.3",
+      "trecho": "Reflective Report Generation: ... ChatGPT to analyze the logged error codes and generate a tailored reflective report.",
+      "obs": "Feedback personalizado/reflexão sobre erros de código."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 49, Seção 3.1",
+      "trecho": "focusing on an undergraduate Python programming course",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 49, Seção 3.1",
+      "trecho": "This study was conducted at a university in southern Taiwan, focusing on an undergraduate Python programming course.",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 51-52, Seções 4-5",
+      "trecho": "Students in the EG ... demonstrated higher levels of critical thinking and problem-solving compared to those in the CG",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 53, Seção 6",
+      "trecho": "the focus on Python programming may limit the generalizability ... relatively small sample size and the short duration of the study",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 50, Seção 3.2",
+      "trecho": "This study employed a quasi-experimental design to investigate the effectiveness of ChatGPT-generated, coding error-based reflective reports on HOTS",
+      "obs": ""
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 51, Seção 3.4",
+      "trecho": "a validated HOTS scale adapted from Hwang et al. [31] ... 11 items ... rated on a 5-point Likert scale",
+      "obs": "Pré/pós-teste, ANCOVA com pré-teste como covariável; alfa de Cronbach reportado."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 52, Tabelas 2-3",
+      "trecho": "critical thinking (F = 6.85, p < 0.05) and problem-solving (F = 8.34, p < 0.01)",
+      "obs": "Criatividade não significativa (F=3.68, p=0.061)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 50, Seção 3.3",
+      "trecho": "analyze the logged error codes and generate a tailored reflective report",
+      "obs": "Reflexão sobre erros/depuração após tentativa independente."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 50, Seção 3.3",
+      "trecho": "generate a tailored reflective report ... along with customized hints and guidance for addressing each type of error",
+      "obs": "Gerador de feedback/relatório reflexivo."
+    },
+    "Grau de restrição": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 50, Seção 3.3 e Fig. 4",
+      "trecho": "Upon completing a programming lesson, students can request a personalized reflective report",
+      "obs": "Uso restrito a após tentativa independente e via botão; conteúdo do prompt e se evita código pronto não são mostrados."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 51, Seção 3.4",
+      "trecho": "three main dimensions of HOTS: critical thinking, problem-solving, and creativity",
+      "obs": ""
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei mudanças no conteúdo ensinado em Metodologia e Discussão; não há. Curso descrito como idêntico entre grupos."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei alteração do método de avaliar estudantes em Metodologia e Discussão; não há."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1, Resumo; p. 53, Seção 6",
+      "trecho": "This method effectively addresses the concern of over-reliance on AI in programming education",
+      "obs": "Overreliance é motivação e é declarado mitigado pelo desenho, mas não há medida ou análise de dependência."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 50, Seção 3.2",
+      "trecho": "both groups completed pre-tests and post-tests measuring critical thinking, problem-solving, and creativity skills",
+      "obs": "Pós-teste é escala Likert de HOTS autorrelatada; não se diz se foi sem LLM nem há medida de desempenho em programação."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 53, Seção 6",
+      "trecho": "longitudinal studies ... the short duration of the study may not fully capture the long-term effects",
+      "obs": "Valor negativo: pós-teste só na semana 8, sem follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei proficiência prévia, gênero, idade, experiência em Metodologia e Resultados; só o pré-teste de HOTS entra como covariável de controle, sem análise de moderação."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Nenhuma análise de moderação por características dos estudantes."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "PARCIAL",
+      "justificativa": "ChatGPT identificado, mas versão do modelo não informada."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefa (relatórios reflexivos sobre erros) e nível (graduação) claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios e limitações explícitos."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Quase-experimento com pré/pós-teste, ANCOVA e resultados completos."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Atividade e papel claros; grau de restrição só parcialmente descrito."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competências-alvo claras (pensamento crítico, resolução de problemas, criatividade); sem mudanças de conteúdo/avaliação declaradas."
+    },
+    "QP7": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Overreliance citada como motivação, mas não medida; não há desempenho sem LLM claramente medido. Retenção explicitamente não avaliada."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Nenhuma característica prévia analisada como moderadora."
+    }
+  }
+}

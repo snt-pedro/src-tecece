@@ -1,0 +1,147 @@
+{
+  "artigo": "46",
+  "arquivo": "46-Integrating a Scaffolding-Based, LLM-Driven Chatbot into Programming Education A University Case Study.pdf",
+  "titulo": "Integrating a Scaffolding-Based, LLM-Driven Chatbot into Programming Education: A University Case Study",
+  "leitura": {
+    "paginas": 5,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 198, Seção III.C (Scaffolding-based Chatbot Design)",
+      "trecho": "\"prompt engineering techniques instruct LLMs to generate tailored scaffolding steps based on the predefined instruction set\"",
+      "obs": "O artigo diz apenas 'LLM-driven chatbot'/'LLMs'; não nomeia o modelo usado em nenhum dos dois chatbots. ChatGPT e DeepSeek aparecem só como exemplos na Introdução e na Revisão de Literatura (p. 196–197)."
+    },
+    "Versão ou variante": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei nome de modelo, 'GPT-', 'version', 'API' em Métodos (III.C–E), Resultados e Fig. 1; nenhuma versão ou variante é informada."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 198, Seção III.C e III.E",
+      "trecho": "\"participants were introduced to an LLM-driven chatbot to support their in-class practice of MCQs related to programming concepts\"",
+      "obs": "Tutoria com scaffolding (perguntas guiadas, dicas) na prática de questões de múltipla escolha; também gera relatório de lacunas para o professor (Fig. 1)."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 196, Abstract; p. 198, Seção III.A",
+      "trecho": "\"Two groups of 40 undergraduate students participated\"",
+      "obs": "Educação Superior – graduação."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 198, Seção III.A",
+      "trecho": "\"students enrolled in a 13-week, credit-bearing introductory Python programming course\"",
+      "obs": "Universidade em Hong Kong, set/2023–dez/2024."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 199, Seção IV.B e Fig. 3",
+      "trecho": "\"a larger proportion of Group B participants reported increased confidence in programming (Group A: 48%, Group B: 78%)\"",
+      "obs": "Benefícios percebidos (questionário) e ganho em pré/pós-teste."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 199, Seção IV.B e Fig. 4; p. 200, Seção V",
+      "trecho": "\"A higher proportion of participants in Group A expressed concerns about inaccuracies in information (68%) and overreliance on the tool (63%)\"",
+      "obs": "Preocupações dos alunos (imprecisão, dependência, integridade acadêmica, privacidade) e limitações do estudo (amostra pequena, um só curso)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 198, Seção III.D",
+      "trecho": "\"a pre-test and post-test were developed using an identical set of questions\"",
+      "obs": "Sim: avaliação de impacto na compreensão conceitual."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 198, Seção III.B, III.D; p. 199, Seção IV.A",
+      "trecho": "\"Each test consisted of 40 multiple-choice items covering key foundational topics stipulated in the course outline\"",
+      "obs": "Quase-experimento com dois grupos de 40 (convenience sampling), chatbot convencional vs. scaffolding; t-tests pareados e independentes; questionário de percepção."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 199, Tabela I e Seção IV.A",
+      "trecho": "\"a statistically significant difference between Group A and Group B (t(78) = 4.71, p < .001), with Group B outperforming Group A\"",
+      "obs": "Médias, DP, t e p para pré e pós-teste dos dois grupos."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 198, Seções III.A e III.E; p. 199, Fig. 2",
+      "trecho": "\"students were required to complete weekly individual programming exercises during class. To support students in completing these exercises, an LLM-driven chatbot was introduced\"",
+      "obs": "A Seção III.A fala em exercícios de programação (questões técnicas), enquanto III.C/III.E descrevem o chatbot apoiando a prática de MCQs; a Fig. 2 mostra usos autorrelatados (explicar sintaxe/conceitos, depurar, revisar código). Duas leituras possíveis da atividade mediada."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 198, Seções III.C e III.E",
+      "trecho": "\"Group A used a conventional chatbot that provided general assistance, whereas Group B interacted with a chatbot specifically developed based on scaffolding principles\"",
+      "obs": "Tutor com scaffolding (perguntas guiadas, dicas, verificação de domínio) no Grupo B; assistente geral no Grupo A (pouco detalhado)."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 198, Seção III.A e III.C",
+      "trecho": "\"they were explicitly reminded that all exercise submissions must reflect their own original work and must not consist solely of copying and pasting code\"",
+      "obs": "Uso permitido com instrução de uso; no Grupo B, respostas guiadas por instruction set e dicas progressivas."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 196, Abstract; p. 198, Seção III.D",
+      "trecho": "\"To evaluate students' understanding of fundamental Python programming concepts before and after interacting with an LLM-driven chatbot\"",
+      "obs": "Compreensão conceitual de Python; também cita resolução de problemas e engajamento cognitivo/autorregulação."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em III.A–III.E e V menção a conteúdo incluído/retirado por causa da LLM; só há 'identical curriculum content' entre grupos, sem declaração de mudança."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em III.A e III.D; a avaliação formativa (30% da nota) é descrita, mas não se diz se foi alterada por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 199, Seção IV.B e Fig. 4",
+      "trecho": "\"Compared to the conventional group ... a lower percentage reporting concerns related to inaccuracies (68% vs. 48%) and overreliance (63% vs. 43%)\"",
+      "obs": "Overreliance aparece apenas como preocupação autorrelatada em questionário; não há análise de comportamento de dependência ou perda de habilidade. Pode ou não contar como investigação."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 198, Seção III.E",
+      "trecho": "\"At the end of the course, all participants completed a post-test and a post-intervention questionnaire.\"",
+      "obs": "Há pós-teste, mas o artigo não informa se foi feito sem acesso ao chatbot; não há grupo sem LLM (ambos usaram chatbot)."
+    },
+    "Retenção": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'delayed', 'follow-up', 'retention' em Métodos, Resultados e Conclusão; só há pré-teste no início e pós-teste no fim do curso."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 198, Seções III.B e III.D; p. 199, Seção IV.A",
+      "trecho": "\"Questions 1 to 3 gathered demographic information, including age, major discipline, and year of study.\"",
+      "obs": "Coleta gênero, idade, curso, ano e conhecimento prévio (pré-teste usado só para checar homogeneidade), mas não analisa esses fatores como moderadores."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei em IV.A–IV.B, Tabela I e Figs. 2–4 resultados por gênero, idade, curso ou proficiência prévia; só há comparação entre grupos A e B."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "NAO_RESPONDIVEL", "justificativa": "O artigo não nomeia a LLM nem a versão usada nos chatbots; diz apenas 'LLM-driven'."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (tutoria com scaffolding na prática de MCQs), nível (graduação) e contexto (introdução a Python) estão claros."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios e preocupações percebidos são reportados com percentuais nas Figs. 3 e 4."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Pré/pós-teste com dois grupos e t-tests, com resultados completos na Tabela I."},
+    "QP5": {"veredito": "PARCIAL", "justificativa": "Papel e grau de restrição estão claros, mas a atividade mediada oscila entre exercícios de programação e MCQs conceituais."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo (compreensão conceitual) está clara; mudanças de conteúdo e avaliação não são mencionadas (complementares)."},
+    "QP7": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dependência só como preocupação autorrelatada e não se sabe se o pós-teste foi sem chatbot; sem medida de retenção."},
+    "QP8": {"veredito": "NAO_RESPONDIVEL", "justificativa": "Dados demográficos e pré-teste são coletados, mas nenhum fator é analisado como moderador."}
+  }
+}

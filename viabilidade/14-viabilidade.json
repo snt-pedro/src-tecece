@@ -1,0 +1,171 @@
+{
+  "artigo": "14",
+  "arquivo": "14-ChatGPT in Programming Education An Empirical Study on Its Impact onStudent Performance, Creativity, and Teamwork.pdf",
+  "titulo": "ChatGPT in Programming Education: An Empirical Study on Its Impact on Student Performance, Creativity, and Teamwork",
+  "leitura": {
+    "paginas": 21,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo; p. 8, Seção 3.2.2",
+      "trecho": "All students were provided with equal access to the freely available version of ChatGPT on university computers.",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 8, Seções 3.2.1 e 3.2.2; p. 17, Seção 6",
+      "trecho": "it was not possible to determine whether the free or paid version of ChatGPT was used, nor to identify the specific language model",
+      "obs": "Study 2: apenas versão gratuita, sem modelo; Study 1: desconhecida."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 11, Seção 4.1; p. 14, Seção 4.2.2",
+      "trecho": "How often do you use ChatGPT to detect and debug errors in a piece of code, written by you?",
+      "obs": "Explicar conceitos, entender código, escrever, depurar, otimizar, ideias; desenvolvimento de projetos de GUI."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 3.2",
+      "trecho": "Bachelor's degree full-time third-year students, majoring in \"Information and Computer Engineering\"",
+      "obs": "Educação Superior – graduação (Study 2: primeiro ano)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 3.1",
+      "trecho": "\"Software Development Practicum 2\", focused on object-oriented C++ programming",
+      "obs": "Study 2: \"Developing a Graphical User Interface—C#\"."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12, 4.2.1; p. 14, Seção 4.2.2",
+      "trecho": "Finally, in terms of execution time, ChatGPT in both groups considerably shortened the process by approximately 55 min in Group 1 and 45 min in Group 2.",
+      "obs": "Também maior completude/eficiência do código e confiança."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12-13, Seção 4.2; p. 17, Seção 7",
+      "trecho": "the most significant drop in the score is observed when using ChatGPT—by 2 points in Group 1 (from 5.0 to 3.0)",
+      "obs": "Menor criatividade, legibilidade, colaboração; limitações do ChatGPT quanto à compreensão."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 9-10, Seção 3.3; p. 12, Tabela 3",
+      "trecho": "Each completed project was scored jointly by the two lecturers",
+      "obs": "Sim: Study 1 (correlação uso x nota) e Study 2 (medidas repetidas com/sem ChatGPT)."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.2.2; p. 9, Figura 1; p. 10",
+      "trecho": "A counterbalanced repeated-measures design was applied during the experiment",
+      "obs": "Study 1: questionário Likert, correlação de Spearman, K-means, ANOVA; Study 2: notas de docentes (1-5) e grupo focal. n=9."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 10-12, Tabelas 1-3, Figura 2",
+      "trecho": "The calculated p-value is 0.093, which is greater than the accepted significance level of α = 0.05.",
+      "obs": "Study 2 apenas médias descritivas, sem testes (n=9)."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 14, Seção 4.2.2",
+      "trecho": "\"for generating ready-made code\", \"for explanations\", \"for debugging\", \"for ideas on how to get started\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 2, Introdução; p. 18, Seção 7",
+      "trecho": "the role of the chatbot is expected to be more supportive than entirely substitutive",
+      "obs": "Papéis aparecem de forma dispersa (gerador de código, explicador, consultor recomendado) sem caracterização explícita do papel no estudo."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 7, Seção 3.2.1; p. 8, Seção 3.2.2",
+      "trecho": "students were free to use ChatGPT during the completion of their assignments and the development of their course projects, without any restrictions",
+      "obs": "Study 1 livre, com instrução inicial sobre uso; Study 2 condição com/sem ChatGPT, versão gratuita apenas."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Resumo; p. 7, Seção 3.1",
+      "trecho": "its impact on students' academic performance, creativity, confidence, and work efficiency",
+      "obs": "Criatividade, confiança, trabalho em equipe, eficiência."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 18, Seção 7",
+      "trecho": "including tasks, structured according to the Reverse Bloom's Taxonomy model, starting from higher cognitive levels",
+      "obs": "É recomendação, não mudança implementada no curso."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 1-2; p. 7, Seção 3.2.1",
+      "trecho": "The main goal of this examination format is to objectively assess the skills acquired by the student in programming, even if the student has used external assistance",
+      "obs": "Exame prático individual descrito, mas não declarado como mudança causada pela LLM; introdução menciona exames orais como recomendação geral."
+    },
+    "Dependência investigada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 2, Introdução; p. 13, Seção 4.2.2",
+      "trecho": "\"we trusted the suggestions, even if we didn't fully understand what the code was doing\"",
+      "obs": "Study 1 motivado por risco de over-trust; Study 2 discute aceitação acrítica."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 8-9, Seção 3.2.2; p. 12, Tabela 3",
+      "trecho": "each group developed two WinForms applications in the Visual Studio environment, using two different approaches: With ChatGPT; Without ChatGPT",
+      "obs": "Condição sem ChatGPT em Study 2 (n=9) mede desempenho sem LLM, mas não é avaliação final de habilidade retida; Study 1 não informa se o exame final foi sem LLM."
+    },
+    "Retenção": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "Busquei 'follow-up', 'retention', pós-teste tardio nos Métodos, Resultados e Limitações; o estudo teve apenas medidas imediatas (dois dias consecutivos).",
+      "obs": ""
+    },
+    "Fatores do estudante analisados": {
+      "estado": "AMBIGUO",
+      "localizacao": "p. 10-12, Seção 4.1; p. 15, Seção 5",
+      "trecho": "high-achieving students tended to use the tool less frequently, whereas lower-performing students relied on it more",
+      "obs": "Fator é nota final (desfecho), não proficiência prévia; nenhum outro fator (gênero, idade, experiência) analisado."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "INCOMPLETO",
+      "localizacao": "p. 11-12, Seção 4.1",
+      "trecho": "there are no statistically significant differences between the average grades of the students from the two clusters",
+      "obs": "Diferença não significativa; sem análise de moderação do ganho."
+    }
+  },
+  "qps": {
+    "QP1": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "ChatGPT claramente identificado; versão incompleta mas é item complementar."
+    },
+    "QP2": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Tarefas, nível (graduação) e disciplina claros."
+    },
+    "QP3": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Benefícios e limitações reportados de forma específica."
+    },
+    "QP4": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Avaliação de impacto feita, com método e resultados (Study 2 só descritivo, n=9)."
+    },
+    "QP5": {
+      "veredito": "PARCIAL",
+      "justificativa": "Atividades e grau de restrição claros; papel da LLM ambíguo."
+    },
+    "QP6": {
+      "veredito": "RESPONDIVEL",
+      "justificativa": "Competências-alvo (criatividade, confiança, trabalho em equipe) explícitas; mudanças só como recomendação."
+    },
+    "QP7": {
+      "veredito": "PARCIAL",
+      "justificativa": "Dependência investigada; desempenho sem LLM só como condição experimental ambígua; sem retenção."
+    },
+    "QP8": {
+      "veredito": "NAO_RESPONDIVEL",
+      "justificativa": "Fator analisado é a nota final, não característica prévia; sem efeito diferencial significativo."
+    }
+  }
+}

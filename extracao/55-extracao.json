@@ -1,0 +1,226 @@
+{
+  "artigo": "55",
+  "arquivo": "55-Leveraging Generative AI for Cognitive Skill Enhancement in Low-Performing Programming Learners.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Leveraging Generative AI for Cognitive Skill Enhancement in Low-Performing Programming Learners",
+      "estado": "OK",
+      "evidencia": "p. 1 (1367), título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Kumaran, R.; Mohan, A.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Kumaran R\" ... \"Mohan.A\"",
+      "obs": "Nomes indianos apresentados como \"Kumaran R\" e \"Mohan.A\"; tratou-se a letra isolada como inicial."
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 1, rodapé: \"979-8-3315-9654-5/26/$31.00 ©2026 IEEE\"; cabeçalho: \"IDCIoT-2026\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "Proceedings of the 4th International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT-2026), IEEE",
+      "estado": "OK",
+      "evidencia": "p. 1, cabeçalho: \"Proceedings of the 4th International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT-2026)\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "experimento",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 4.1: \"A controlled experiment was conducted with 120 first-year computer science students\"; p. 1, Abstract: \"divided into an experimental group (n=60) ... and a control group (n=60)\"",
+      "obs": "Autores declaram experimento controlado com grupo experimental e controle, mas não descrevem como foi feita a atribuição aos grupos (aleatória ou não); pode ser quase-experimento. Também é um estudo de desenvolvimento de framework (GAIDCS) com avaliação.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "experimento"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "ChatGPT (condição “Freeform”, Tabela 2); modelo do GAIDCS: NÃO INFORMADO (GPT-4 citado só como exemplo)",
+      "estado": "OK",
+      "evidencia": "p. 3, Layer 3: \"We utilize a state-of-the-art LLM (e.g., GPT-4 via API)\"; p. 5, Tabela 2: \"Control (ChatGPT - Freeform)\"",
+      "obs": "O GPT-4 é citado com \"e.g.\", sem afirmar de forma categórica que foi o modelo usado. O ChatGPT aparece só na Tabela 2 como condição de controle, o que contradiz o Abstract (controle com \"traditional teaching aids\").",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "GPT-4 (via API, no framework GAIDCS); ChatGPT (uso livre, grupo controle/observacional)"
+      }
+    },
+    "Versão ou variante": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Nenhum snapshot/versão específica do GPT-4; o próprio GPT-4 é dado como exemplo (\"e.g.\"). ChatGPT sem versão. Modelo não fine-tuned: \"It is not fine-tuned on new data\".",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "GPT-4 (via API); ChatGPT sem versão"
+      }
+    },
+    "Tarefa pedagógica": {
+      "valor": "tutoria socrática (perguntas guiadas); decomposição de problemas em subproblemas; apoio à depuração; geração incremental de código (código oculto, revelado progressivamente); feedback direcionado a concepções equivocadas; exemplos análogos",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"guide the AI in providing Socratic questioning, incremental code generation, and misconception-targeted feedback, rather than direct solutions\"; p. 2: \"generates sub-problem prompts, offers analogous examples, and provides feedback on a learner's own logic\"",
+      "obs": ""
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 4.1: \"120 first-year computer science students identified as low-performing\"",
+      "obs": "Termo original: \"first-year computer science students\" em \"introductory Python course\"; o artigo não diz explicitamente undergraduate/university, embora os autores sejam de universidade.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Mapeamento do nível de ensino",
+        "regra": "Mapeamento pela série/idade (LDB); “university” → graduação; sem série nem idade: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Educação Superior – graduação"
+      }
+    },
+    "Disciplina ou contexto": {
+      "valor": "Curso introdutório de Python; estudantes de baixo desempenho (abaixo de 50% em teste diagnóstico); N=120 (60 experimental, 60 controle); 12 semanas",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"integrates a Large Language Model (LLM) tutor into a 12-week introductory Python course\"; p. 4: \"scoring below 50% in a diagnostic test\"",
+      "obs": ""
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] maiores ganhos pré-pós em decomposição de problemas (41.8→82.3 vs 42.3→58.7 no controle); [medido] maiores ganhos em lógica algorítmica (39.4→78.9 vs 38.9→55.1); [medido] maiores ganhos em eficiência de depuração (34.9→76.5 vs 35.6→51.2); [medido] tamanho de efeito grande (d = 1.45 no Abstract; d = 2.1/1.9/2.3 na Tabela 3); [medido] redução de pedidos de solução (4.2→1.1 por sessão) e aumento de prompts metacognitivos/de processo; [medido] correlação entre prompts 'explain' e ganho em lógica algorítmica (r = 0.71); [interpretado pelos autores] mitigação da dependência excessiva e internalização do processo de resolução de problemas",
+      "estado": "OK",
+      "evidencia": "p. 4, Tabela 1; p. 5, Tabela 2 e Tabela 3; p. 1, Abstract: \"A paired samples t-test revealed a large effect size (Cohen's d = 1.45, p < 0.001)\"; p. 5: \"strongly correlated with post-test gains in algorithmic logic (r = 0.71, p < .01)\"",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] uso não estruturado leva a dependência excessiva e copiar-colar de código, contornando o esforço cognitivo; [LLM] uso livre de IA teve efeito negativo/quase nulo na depuração (d = -0.1); [LLM] riscos de plágio e 'ilusão de profundidade explicativa' (literatura); [estudo] efeitos longitudinais sobre retenção e autoeficácia não explorados (trabalho futuro)",
+      "estado": "OK",
+      "evidencia": "p. 2: \"Unstructured use often leads to solution over-reliance, where learners simply copy-paste AI-generated code\"; p. 6: \"The negative/near-zero effect for unstructured AI use on debugging underscores the peril of unguided use\"; p. 7: \"Future work should explore longitudinal effects on retention and self-efficacy\"",
+      "obs": "Não há seção de limitações do estudo; as limitações do próprio estudo só aparecem indiretamente como trabalhos futuros.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "[LLM] uso não estruturado leva a dependência excessiva e copiar-colar de código, contornando o esforço cognitivo; [LLM] uso livre de IA teve efeito negativo/quase nulo na depuração (d = -0.1); [LLM] riscos de plágio e 'ilusão de profundidade explicativa' (literatura); [estudo] efeitos longitudinais sobre retenção e autoeficácia não explorados (trabalho futuro)"
+      }
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"Cognitive skill proficiency was measured via a validated pre-test and post-test instrument\"",
+      "obs": ""
+    },
+    "Método de avaliação": {
+      "valor": "Pré e pós-teste (instrumento validado) em três habilidades cognitivas; grupo experimental (GAIDCS) × grupo controle; teste t pareado; ANOVA de medidas repetidas de dois fatores (grupo × tempo); tamanhos de efeito (Cohen's d); quizzes semanais (curvas de aprendizagem); análise de logs de interação (histórico de prompts, versões de código) e correlação com ganhos",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"learning traces (prompt history, code versions) were analyzed for metacognitive engagement\"; p. 4: \"A two-way repeated measures ANOVA showed a significant interaction effect between group (control/experimental) and time (pre/post)\"",
+      "obs": ""
+    },
+    "Resultados reportados": {
+      "valor": "positivo — Pós-teste (de 100): experimental 82.3 (decomposição), 78.9 (lógica algorítmica), 76.5 (depuração) vs controle 58.7, 55.1, 51.2; pré-testes: experimental 41.8/39.4/34.9, controle 42.3/38.9/35.6. Teste t pareado: Cohen's d = 1.45, p < 0.001. ANOVA: interação grupo × tempo significativa para as três habilidades (p < .001). Tabela 3 (d pré-pós): GAIDCS 2.1/1.9/2.3; ensino tradicional 0.8/0.9/0.7; uso não estruturado de IA (observacional) 0.3/0.2/-0.1. Aumento de 65% em prompts metacognitivos; correlação r = 0.71 (p < .01) entre prompts 'explain' e ganho em lógica algorítmica. N=120 (60/60).",
+      "estado": "OK",
+      "evidencia": "p. 4, Tabela 1; p. 5, Tabela 3; p. 1, Abstract: \"a 65% increase in metacognitive prompts\"",
+      "obs": "Inconsistências no artigo: o Abstract dá d = 1.45, a Tabela 3 dá d entre 1.9 e 2.3 e a conclusão diz \"d > 1.9\"; o Abstract fala em \"accuracy rate\" (82.3%) para o que a Tabela 1 apresenta como média de 0 a 100. A condição \"Unstructured AI Use\" aparece como observacional sem descrição da amostra. A legenda da Figura 4 (\"Debugging Efficiency Over Time\") não corresponde ao gráfico (tamanhos de efeito).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Inconsistências internas e dados parciais (resultados, benefícios, limitações, retenção)",
+        "regra": "Valem os números das tabelas/seção de resultados; divergências do artigo ficam em obs. Direção ou intervalo não declarados: NÃO INFORMADO.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "positivo — Pós-teste (de 100): experimental 82.3 (decomposição), 78.9 (lógica algorítmica), 76.5 (depuração) vs controle 58.7, 55.1, 51.2; pré-testes: experimental 41.8/39.4/34.9, controle 42.3/38.9/35.6. Teste t pareado: Cohen's d = 1.45, p < 0.001. ANOVA: interação grupo × tempo significativa para as três habilidades (p < .001). Tabela 3 (d pré-pós): GAIDCS 2.1/1.9/2.3; ensino tradicional 0.8/0.9/0.7; uso não estruturado de IA (observacional) 0.3/0.2/-0.1. Aumento de 65% em prompts metacognitivos; correlação r = 0.71 (p < .01) entre prompts 'explain' e ganho em lógica algorítmica. N=120 (60/60)."
+      }
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "compreensão do problema; planejamento/decomposição; escrita de código; depuração; reflexão/metacognição",
+      "estado": "OK",
+      "evidencia": "p. 3, Layer 1: \"predefined buttons like \\\"[Clarify Problem]\\\" or \\\"[Debug My Code]\\\"\"; p. 6: \"GAIDCS bakes metacognitive acts ([Explain], [Plan]) into the primary interface\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "tutor socrático / coach (parceiro reflexivo)",
+      "estado": "OK",
+      "evidencia": "p. 3: \"You are a Socratic programming tutor ... DO NOT write the full sorting code\"; p. 2: \"the AI is positioned as a coach that asks clarifying questions\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 3, Layer 1: \"Instead of a free-form chat box, learners interact via predefined buttons\"; p. 3: \"The Response Filter then processes the LLM's output, removing any blocks of full, runnable code\"",
+      "obs": "O aluno decompõe, planeja e escreve o próprio código; a LLM só responde com perguntas guiadas e dicas via botões predefinidos (Clarify, Decompose, Debug, Explain, Plan), e código gerado fica oculto, revelado progressivamente só após o aluno engajar com as perguntas. Vale para o grupo experimental; a Tabela 2 menciona controle com ChatGPT de uso livre."
+    },
+    "Competência-alvo": {
+      "valor": "decomposição de problemas; pensamento algorítmico (lógica algorítmica); depuração; metacognição",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"enhancing cognitive programming skills specifically problem decomposition, algorithmic thinking, and debugging\"; p. 1: \"analyzed for metacognitive engagement\"",
+      "obs": ""
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores recomendam que instrutores projetem interações de IA pedagogicamente estruturadas (p. 7), mas não declaram mudança no conteúdo ensinado."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há declaração sobre alterar a forma de avaliar os estudantes por causa da LLM."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [analisada] — análise de logs da frequência de pedidos de solução e de prompts de processo/metacognitivos",
+      "estado": "OK",
+      "evidencia": "p. 5, Tabela 2: \"Solution Requests\" 4.2 (early) → 1.1 (late) vs \"6.8 (consistent)\" no \"Control (ChatGPT - Freeform)\"; p. 1: \"mitigating over-reliance\"",
+      "obs": "Dependência não aparece como hipótese ou medida nomeada, mas os autores contam pedidos de solução direta nos logs e interpretam a queda (4.2→1.1 por sessão, vs 6.8 constante no uso livre de ChatGPT) como mudança de 'solution-seeking' para interação orientada a processo e mitigação de dependência. Também comparam com uso não estruturado de IA (d = -0.1 em depuração).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — análise de logs da frequência de pedidos de solução e de prompts de processo/metacognitivos",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O Abstract descreve o controle como sem IA, mas a Tabela 2 rotula o controle como \"ChatGPT - Freeform\". Não se informa se o pós-teste do grupo experimental foi feito sem acesso à LLM.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — grupo controle com ensino tradicional avaliado pelo mesmo pré/pós-teste (pós: 58.7/55.1/51.2 vs 82.3/78.9/76.5 no experimental)"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 7, Conclusão: \"Future work should explore longitudinal effects on retention and self-efficacy\"",
+      "obs": "Apenas pré e pós-teste ao fim das 12 semanas; retenção é indicada como trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "",
+      "obs": "O baixo desempenho prévio (abaixo de 50% em teste diagnóstico) foi critério de inclusão, e não variável de comparação; a correlação r = 0.71 é com o comportamento de uso (prompts 'explain'), e não com característica prévia."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator prévio do estudante foi analisado."
+    }
+  },
+  "leitura": {
+    "paginas": 8,
+    "tabelas_ou_figuras_ilegiveis": [
+      "p. 5, Figura 3: rótulos do eixo x parcialmente inconsistentes (0,1,2,3,2,3); valores lidos apenas aproximadamente",
+      "p. 6, Figura 4: legenda ('Debugging Efficiency Over Time') não corresponde ao conteúdo (tamanhos de efeito por habilidade); barra 'Unstructured AI Use' só visível para depuração"
+    ]
+  }
+}

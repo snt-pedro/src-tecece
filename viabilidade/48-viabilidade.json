@@ -1,0 +1,147 @@
+{
+  "artigo": "48",
+  "arquivo": "48-Integrating Game-Based Learning and Generative AI in Programming Education A Study on Automated Question Generation and Learning Outcomes Enhancement.pdf",
+  "titulo": "Integrating Game-Based Learning and Generative AI in Programming Education: A Study on Automated Question Generation and Learning Outcomes Enhancement",
+  "leitura": {
+    "paginas": 24,
+    "tabelas_ou_figuras_ilegiveis": []
+  },
+  "itens": {
+    "LLM utilizada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.3",
+      "trecho": "\"The generative AI component of the GBPLS was implemented using GPT-4o.\"",
+      "obs": ""
+    },
+    "Versão ou variante": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.3",
+      "trecho": "\"implemented using GPT-4o\"",
+      "obs": "Variante informada (GPT-4o); não há data/snapshot da API, o que não impede o item."
+    },
+    "Tarefa pedagógica": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.3; p. 5, Seção 2.4",
+      "trecho": "\"AI was used to support the production of course-aligned programming practice items under teacher-defined constraints.\"",
+      "obs": "Geração automática de questões de múltipla escolha (com respostas e explicações) para prática gamificada."
+    },
+    "Nível de ensino": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.1; p. 20, Seção 6.2",
+      "trecho": "\"students enrolled in an 'Introduction to Computers' course at a private university in Taiwan\"; \"enrolled in a required first-year course\"",
+      "obs": "Educação Superior – graduação (primeiro ano)."
+    },
+    "Disciplina ou contexto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.1; p. 21, Apêndice A.1",
+      "trecho": "\"Generate one C programming multiple-choice question for students in an Introduction to Computers course.\"",
+      "obs": "Disciplina introdutória, linguagem C, 68 alunos, 8 semanas."
+    },
+    "Benefícios reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13–14, Seção 4.1; p. 10; p. 18, Seção 5.5",
+      "trecho": "\"the GBPLS-supported practice environment produced conditional benefits, with stronger advantages observed among learners with higher baseline programming competence.\"",
+      "obs": "Benefícios atribuídos ao sistema integrado (jogo + IA + feedback + professor), não à LLM isoladamente; também cita redução da carga docente na criação de questões (p. 10)."
+    },
+    "Limitações reportadas": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 20–21, Seção 6.2",
+      "trecho": "\"the present design cannot separately estimate the independent effects of gamification, generative AI, feedback, and teacher mediation.\"",
+      "obs": "Também: qualidade/alinhamento das questões geradas não avaliada por especialistas (p. 21); riscos de alucinação discutidos (p. 5, p. 8); efeito menor para alunos com baixo conhecimento prévio (p. 16)."
+    },
+    "Avaliação de impacto": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 1, Abstract; p. 6–7, Seção 3.2",
+      "trecho": "\"A quasi-experimental design was employed... Pre-tests and post-tests were administered to assess learning performance.\"",
+      "obs": "Sim."
+    },
+    "Método de avaliação": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12–13, Seção 3.4",
+      "trecho": "\"pre-test–post-test nonequivalent control group framework\"; \"results were interpreted using conditional effects and Johnson–Neyman analysis\"",
+      "obs": "Experimental n=33 vs. controle n=35; ANCOVA com interação, gain scores, subgrupos por conhecimento prévio; questionários de percepção (11 itens) e flow (35 itens) só no grupo experimental."
+    },
+    "Resultados reportados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 13–14, Seção 4.1",
+      "trecho": "\"The Group × Pre-test interaction was significant, F(1, 64) = 14.24, p < 0.001\"; \"experimental group showed a substantially smaller decrease from pre-test to post-test (M = −0.48...)\"",
+      "obs": "Atenção: os gain scores indicam queda do pré para o pós-teste em ambos os grupos (menor no experimental), enquanto o resumo fala em 'higher post-test performance' — vale revisão humana na leitura do resultado. Efeito não isolável da LLM."
+    },
+    "Atividade do aprendiz mediada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.3",
+      "trecho": "\"required the question to focus on concept application, code tracing, output prediction, error identification, or interpretation of program behavior\"",
+      "obs": "Mediação indireta: o aluno não interage com a LLM; responde, no jogo, questões geradas por ela (compreender/rastrear código) e lê explicações geradas."
+    },
+    "Papel da LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 2.4",
+      "trecho": "\"The system did not use AI as an autonomous tutor or independent evaluator. Instead, AI was used to support the production of course-aligned programming practice items\"",
+      "obs": "Gerador de questões e explicações sob supervisão docente."
+    },
+    "Grau de restrição": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 8, Seção 3.3; p. 21–22, Apêndice A",
+      "trecho": "\"Each prompt included five components: the target programming concept, the learner level, the expected cognitive operation, the difficulty constraint, and the required output format.\"",
+      "obs": "Uso altamente restrito: prompts definidos pelo professor, ancorados em banco de questões; alunos sem acesso direto à LLM."
+    },
+    "Competência-alvo": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.1; p. 10",
+      "trecho": "\"improve students' programming abilities through repeated practice\"; \"strengthening their mastery of programming concepts and enhancing problem-solving and application skills\"",
+      "obs": "Domínio de conceitos básicos de programação (variáveis, condicionais, laços, arrays, estruturas), rastreio e predição de saída."
+    },
+    "Mudança de conteúdo declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.1; p. 6, Seção 3.2",
+      "trecho": "\"both groups received identical lectures and instructional materials from the same instructor. The difference between the groups was limited to the practice method\"",
+      "obs": "Valor negativo: não houve mudança de conteúdo; muda apenas a forma de prática."
+    },
+    "Mudança de avaliação declarada": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 20, Seção 6.1",
+      "trecho": "\"Both groups received the same course content, teaching materials, instructor explanations, and assessment structure\"",
+      "obs": "Valor negativo: não há mudança declarada no método de avaliar os alunos por causa da LLM."
+    },
+    "Dependência investigada": {
+      "estado": "AUSENTE",
+      "localizacao": "",
+      "trecho": "",
+      "obs": "Busquei 'overreliance', 'dependence', 'reliance', 'shortcut', 'skill loss' em Introdução, Revisão, Métodos, Resultados, Discussão e Limitações; o tema não aparece (alunos não interagem diretamente com a LLM)."
+    },
+    "Desempenho medido sem LLM": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 5, Seção 3.1; p. 7, Seção 3.2 (Week 8)",
+      "trecho": "\"students in the control group completed traditional programming assignments covering the same concepts and difficulty levels but without game-based elements.\"",
+      "obs": "Pós-teste aplicado a ambos os grupos, com grupo controle sem IA. O artigo não descreve explicitamente se o pós-teste foi feito sem acesso ao sistema, mas é um teste separado da prática."
+    },
+    "Retenção": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 21, Seção 6.2",
+      "trecho": "\"this study focused on short-term learning outcomes after an eight-week intervention\"",
+      "obs": "Valor negativo: sem pós-teste tardio; estudos longitudinais indicados como trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 12, Seção 3.4; p. 14, Seção 4.1; p. 20, Seção 6.2",
+      "trecho": "\"students were divided into low-, medium-, and high-prior-knowledge groups based on their pre-test performance.\"",
+      "obs": "Só conhecimento prévio; o artigo declara não ter analisado variáveis psicológicas e socioeconômicas (p. 20)."
+    },
+    "Efeito diferencial reportado": {
+      "estado": "SUFICIENTE",
+      "localizacao": "p. 14, Seção 4.1",
+      "trecho": "\"the difference between the experimental and control groups became statistically significant when students' pre-test score was above 20.65.\"",
+      "obs": "Interação Grupo × Pré-teste e análise por subgrupos reportadas."
+    }
+  },
+  "qps": {
+    "QP1": {"veredito": "RESPONDIVEL", "justificativa": "O artigo informa GPT-4o como modelo usado no sistema."},
+    "QP2": {"veredito": "RESPONDIVEL", "justificativa": "Tarefa (geração de questões de prática), nível (graduação, primeiro ano) e disciplina (Introduction to Computers, C) estão claros."},
+    "QP3": {"veredito": "RESPONDIVEL", "justificativa": "Benefícios e limitações são reportados, embora se refiram ao sistema integrado e não à LLM isolada."},
+    "QP4": {"veredito": "RESPONDIVEL", "justificativa": "Quase-experimento com pré/pós-teste, ANCOVA com interação e Johnson–Neyman, resultados numéricos reportados; leitura dos gain scores merece revisão."},
+    "QP5": {"veredito": "RESPONDIVEL", "justificativa": "Atividade (rastrear/prever código), papel (gerador de questões) e restrição (prompts docentes, sem acesso direto do aluno) são explícitos."},
+    "QP6": {"veredito": "RESPONDIVEL", "justificativa": "Competência-alvo descrita; o artigo deixa claro que conteúdo e estrutura de avaliação foram mantidos iguais."},
+    "QP7": {"veredito": "PARCIAL", "justificativa": "Há grupo controle sem IA e pós-teste, e a ausência de retenção é declarada, mas dependência excessiva não é examinada nem mencionada."},
+    "QP8": {"veredito": "RESPONDIVEL", "justificativa": "Conhecimento prévio é analisado como moderador, com interação significativa e efeito por subgrupo."}
+  }
+}

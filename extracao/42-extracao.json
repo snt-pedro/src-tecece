@@ -1,0 +1,215 @@
+{
+  "artigo": "42",
+  "arquivo": "42-Impact of Constructive and Blended Video-Based Learning for Programming Using Generative AI.pdf",
+  "campos": {
+    "Título": {
+      "valor": "Impact of Constructive and Blended Video-Based Learning for Programming Using Generative AI",
+      "estado": "OK",
+      "evidencia": "p. 1, título",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Peralta-Peñuñuri, G. E.; Barrón-Estrada, M. L.; Zatarain-Cabada, R.; Palazuelos-Alvarado, S. A.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Gloria Ekaterine Peralta-Peñuñuri, María Lucía Barrón-Estrada *, Ramón Zatarain-Cabada and Saúl Alonso Palazuelos-Alvarado\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2026",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Published: 13 May 2026\"; \"Appl. Sci. 2026, 16, 4836\"",
+      "obs": "Recebido em 27/03/2026, aceito em 08/05/2026."
+    },
+    "Veículo": {
+      "valor": "Applied Sciences (MDPI), v. 16, art. 4836",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Appl. Sci. 2026, 16, 4836\"; https://doi.org/10.3390/app16104836",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "quase-experimento",
+      "estado": "OK",
+      "evidencia": "p. 1, Abstract: \"This study employs a longitudinal, quasi-experimental quantitative design, complemented by a quantitative acceptance assessment based on the Technology Acceptance Model (TAM)\"; p. 10: \"randomly assigning three to the experimental group and two to the control group\"",
+      "obs": "Os autores declaram quase-experimento. Porém o desenho descreve alunos alocados aleatoriamente às turmas na admissão (p. 9-10) e sorteio das 5 turmas entre condições experimental/controle, o que se aproxima de experimento com atribuição aleatória por conglomerado. Na seção de limitações (p. 17) chamam as turmas de \"pre-existing groups\". Há também um survey TAM complementar. Além disso, o estudo apresenta uma plataforma (COVIA) avaliada, podendo ser lido como desenvolvimento de ferramenta com avaliação.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "quase-experimento"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "GPT-4.1; GPT-5; Gemini-2.5-Pro",
+      "estado": "OK",
+      "evidencia": "p. 8: \"The LLMs used to create content in COVIA were GPT-4.1, GPT-5, and Gemini-2.5-Pro.\"",
+      "obs": "As LLMs foram usadas pela equipe/professores para gerar o conteúdo (markdown, exercícios, roteiros de vídeo); os alunos não interagem diretamente com LLM. Os vídeos com tutor virtual foram gerados com HeyGen (ferramenta de IA generativa de vídeo, não descrita como LLM): p. 7 \"Videos were developed with HeyGen (June, 2025)\"."
+    },
+    "Versão ou variante": {
+      "valor": "GPT-4.1; GPT-5; Gemini-2.5-Pro",
+      "estado": "OK",
+      "evidencia": "p. 8: \"The LLMs used to create content in COVIA were GPT-4.1, GPT-5, and Gemini-2.5-Pro.\"",
+      "obs": "Não se informa qual modelo gerou qual material. HeyGen é citado com a data \"June, 2025\", sem versão."
+    },
+    "Tarefa pedagógica": {
+      "valor": "geração de conteúdo instrucional (textos/markdown das lições); geração de exercícios de programação; apoio à produção de vídeos (roteiros/outlines e tutor virtual gerado por IA)",
+      "estado": "OK",
+      "evidencia": "p. 7: \"Markdown content was generated with the support of GenAI systems\"; p. 8: \"A prompt was designed to create the exercises\"; p. 18: \"accelerated the development of curricular materials, including instructional markdown files, video outlines, and video content\"",
+      "obs": "Uso da GenAI como ferramenta de autoria docente, com fluxo human-in-the-loop de validação por especialistas (Figura 4, p. 8)."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 11: \"involved undergraduate students enrolled in the Computer Systems Engineering program\"",
+      "obs": "Termo original: \"undergraduate students\"; idade entre 17 e 20 anos (p. 10)."
+    },
+    "Disciplina ou contexto": {
+      "valor": "Introdução à Programação (Java, primeira disciplina do curso de Engenharia de Sistemas Computacionais), ensino híbrido (blended) com VBL como complemento domiciliar; TecNM-Culiacán, México; N=147 (3 grupos experimentais e 2 de controle); 1 semestre (agosto–dezembro de 2025), em 3 fases: elementos da linguagem, estruturas seletivas e estruturas iterativas",
+      "estado": "OK",
+      "evidencia": "p. 11: \"The study involved 147 students from TecNM-Culiacán enrolled in five introductory programming courses\"; p. 10: \"During the August–December 2025 semester\"",
+      "obs": "Ns pareados por fase variam: fase 1 CG=53/EG=94; fase 2 CG=35/EG=82; fase 3 CG=49/EG=83 (Tabela 4)."
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] grupo experimental (COVIA) teve ganho significativo nas três fases (Δx̄ = 15,52; 15,42; 14,91; p < 0,001; r = 0,41–0,47); [medido] ganho do grupo experimental maior que o do controle nas fases 1 (p = 0,008) e 3 (p = 0,001); [medido] interação Avaliação × Modalidade significativa na ANOVA mista (p < 0,001); [percebido] plataforma vista como útil, fácil de usar e com atitude positiva (PU 4,04; PEU 4,16; ATU 4,09); [percebido] COVIA percebido como motivador (PE 3,83); [relatado pelos autores, não medido] GenAI acelerou significativamente a criação de materiais curriculares",
+      "estado": "OK",
+      "evidencia": "p. 12-13, Tabela 4: \"EG ... p < 0.001 ... Significant\"; p. 13, Tabela 5: \"Exp > Control\"; p. 15: \"Perceived Ease of Use (PEU) attained the highest mean score (x̄ = 4.16)\"; p. 18: \"the use of GenAI within a human-in-the-loop content authoring workflow significantly accelerated the development of curricular materials\"",
+      "obs": "Os benefícios medidos são do ambiente COVIA como um todo (vídeo + markdown + notebook + conteúdo gerado por GenAI), não isolam o efeito da LLM."
+    },
+    "Limitações reportadas": {
+      "valor": "[LLM] risco de desinformação/alucinações, saídas sintaticamente corretas com erros lógicos ou técnicos sutis; [LLM] viés algorítmico afetando a neutralidade do conteúdo; [LLM] dependência da geração automática pode reduzir a naturalidade e a ressonância emocional do conteúdo; [LLM] conteúdo gerado tende a carecer de reflexão crítica e profundidade pedagógica, exigindo supervisão humana; [estudantes] potencial dependência excessiva e prejuízo ao desenvolvimento de competências de ordem superior; [estudo] turmas pré-existentes com conhecimentos prévios variados; [estudo] avaliação por múltipla escolha pode não refletir competências de programação (sem escrita de código); [estudo] um só semestre e uma só instituição; [estudo] possível efeito do professor (\"teaching-effect advantage\"); [estudo] intenção de uso mais baixa (ITU = 3,60) indica que nem todos pretendem continuar usando",
+      "estado": "OK",
+      "evidencia": "p. 8: \"potential for AI-generated misinformation or hallucinations\"; p. 17: \"the experiments were conducted with pre-existing groups\"; p. 17: \"conducted within a single semester and at only one institution\"; p. 17-18: \"it tends to lack critical reflection and pedagogical depth ... the potential for excessive dependence\"",
+      "obs": ""
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim — pré e pós-testes de conhecimento conceitual de sintaxe e lógica em cada uma das três fases, comparando grupos experimental e de controle",
+      "estado": "OK",
+      "evidencia": "p. 11: \"For each intervention, a 10-item multiple-choice pre-test and post-test were designed to establish baseline knowledge and quantify learning gains.\"",
+      "obs": "O impacto avaliado é o da plataforma COVIA (cujo conteúdo foi produzido com apoio de GenAI), não o do uso direto de LLM pelos alunos. Também houve questionário TAM de percepção."
+    },
+    "Método de avaliação": {
+      "valor": "Grupo controle × experimental com pré e pós-teste (10 questões de múltipla escolha) em 3 fases; Wilcoxon Signed-Rank (intragrupo); Mann–Whitney U (ganhos entre grupos e equivalência inicial); ANOVA mista 3×2×2; questionário TAM (Likert) ao final",
+      "estado": "OK",
+      "evidencia": "p. 12, Seção 4.2: \"the Wilcoxon Signed-Rank Test was used. To evaluate differences in learning gains between the two independent groups, the Mann–Whitney U Test was employed\"; \"a Mixed ANOVA was conducted\"",
+      "obs": "Escala de notas 0–100. Casos sem par pré/pós foram excluídos."
+    },
+    "Resultados reportados": {
+      "valor": "positivo — Equivalência inicial (W = 5331,00; p = 0,473). Intragrupo: EG significativo nas 3 fases (F1: 40,44→55,96, Z = −5,64, p < 0,001, r = 0,41; F2: 56,52→71,94, Z = −5,32, p < 0,001, r = 0,41; F3: 59,33→74,24, Z = −6,00, p < 0,001, r = 0,47); CG só significativo na F2 (F1: 40,59→45,09, p = 0,119; F2: 51,50→61,37, p = 0,022, r = 0,27; F3: 57,93→60,18, p = 0,448). Entre grupos (ganhos): F1 U = 1837,50, Z = −2,64, p = 0,008, r = 0,22 (Exp > Controle); F2 U = 1211,50, Z = −1,34, p = 0,181, r = 0,12 (sem diferença); F3 U = 1354,00, Z = −3,21, p = 0,001, r = 0,28 (Exp > Controle). ANOVA mista: efeitos de Tempo, Avaliação e Modalidade (p < 0,001) e interação Avaliação × Modalidade (p < 0,001); sem interação Tempo × Modalidade nem Tempo × Avaliação × Modalidade (p > 0,05). TAM: PU 4,04; PEU 4,16; PE 3,83; ATU 4,09; ITU 3,60",
+      "estado": "OK",
+      "evidencia": "p. 12-13, Tabelas 4 e 5; p. 14, Seção 4.5: \"a significant Assessment × Modality interaction (p < 0.001) was identified\"; p. 16, Tabela 7",
+      "obs": "Direção global positiva conforme os autores, mas sem diferença entre grupos na fase 2. Ganhos médios: EG 15,52/15,42/14,91; CG 4,50/9,87/2,25 (p. 14)."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "outra — a LLM não interage com o aluno; atua na autoria de materiais (textos explicativos e enunciados de exercícios) usados pelos alunos para compreender conceitos e escrever código",
+      "estado": "OK",
+      "evidencia": "p. 8: \"The LLMs used to create content in COVIA were GPT-4.1, GPT-5, and Gemini-2.5-Pro\"; p. 9: \"Do not include code; only provide the exercise statement.\"",
+      "obs": "Mediação indireta: os alunos assistem a vídeos/leem markdown gerados com apoio de GenAI e escrevem o código no notebook, validado por testes automatizados. Agentes conversacionais LLM para os alunos aparecem só como trabalho futuro (p. 18).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "outra — a LLM não interage com o aluno; atua na autoria de materiais (textos explicativos e enunciados de exercícios) usados pelos alunos para compreender conceitos e escrever código"
+      }
+    },
+    "Papel da LLM": {
+      "valor": "gerador de exercícios e de conteúdo instrucional (ferramenta de autoria docente, com revisão humana)",
+      "estado": "OK",
+      "evidencia": "p. 9, Figura 5: \"You are an educational assistant. Based on the following lesson content, generate a programming exercise\"; p. 8: \"subject-matter experts ... serve as the final judges of content quality and accuracy\"",
+      "obs": "Tutor virtual nos vídeos foi gerado por IA (HeyGen), mas é um avatar em vídeo gravado, não um tutor interativo."
+    },
+    "Grau de restrição": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "As categorias pressupõem uso da LLM pelo aluno, o que não ocorre: a LLM foi usada só por professores/equipe, com prompt estruturado e validação humana. Ao aluno resta todo o trabalho: assistir aos vídeos, ler o material e escrever, executar e depurar o código Java no notebook até passar nos testes automatizados. O artigo não informa se os alunos tinham acesso a LLMs por conta própria.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Uso da LLM pouco descrito (atividade, papel, tarefa, grau de restrição)",
+        "regra": "O que o artigo descreve fica (OK); o que foi inferido pelo extrator vira NÃO INFORMADO. LLM não usada pelo aluno: NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "restrito",
+        "nota": "A LLM foi usada só pela equipe docente na autoria do material; os alunos não a usaram."
+      }
+    },
+    "Competência-alvo": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Não há competência específica (ex.: pensamento computacional, depuração) avaliada; os testes medem conhecimento de sintaxe e lógica.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Competência-alvo genérica ou não especificada",
+        "regra": "Competência genérica (“aprendizagem geral de programação”) vira NÃO INFORMADO; competência declarada pelos autores fica, mesmo sem medida própria.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "aprendizagem geral de programação (conhecimento conceitual de sintaxe e lógica em Java introdutório)"
+      }
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O currículo de 33 lições veio de síntese de currículos de três instituições (p. 6), sem relação declarada com a LLM. A GenAI mudou a forma de produzir o material, não o que é ensinado."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores recomendam incluir avaliações com escrita de código em estudos futuros (p. 17), mas como limitação do instrumento de pesquisa, não por causa da LLM."
+    },
+    "Dependência investigada": {
+      "valor": "Sim [citada] — mencionada no texto, sem medida própria (ver obs)",
+      "estado": "OK",
+      "evidencia": "p. 18: \"concerns regarding the accuracy of information, the development of higher-order competencies, and the potential for excessive dependence\"",
+      "obs": "A dependência só é citada como risco genérico nas limitações (p. 17-18) e, na p. 8, como \"over-reliance on automated generation\" na produção de conteúdo. Não foi medida nem analisada.",
+      "revisao": {
+        "data": "2026-11-05",
+        "estado_anterior": "OK",
+        "valor_anterior": "Não",
+        "regra_dependencia": "Dependência: Sim quando o artigo cita dependência excessiva, atalhos cognitivos ou perda de habilidade, mesmo só como risco ou motivação; Não só quando o tema nem é mencionado. O valor marca [analisada] (há análise nos resultados) ou [citada] (só menção)."
+      }
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Sim — os alunos não usaram LLM diretamente; pré e pós-testes de múltipla escolha aplicados a todos, e grupo de controle sem COVIA (sem conteúdo gerado por GenAI) com a mesma avaliação",
+      "estado": "OK",
+      "evidencia": "p. 10: \"control groups (CG1–CG2) followed a traditional instructional approach. Each curricular unit included a pre-test and a post-test to assess student performance\"",
+      "obs": "O artigo não descreve as condições de aplicação dos testes (ex.: proibição de ferramentas). Como a LLM atuou só na autoria do material, todas as medidas são, na prática, sem LLM. Resultado: EG superou o CG nos ganhos das fases 1 e 3; sem diferença na fase 2.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Silêncio sobre as condições da medida (acesso à LLM no pós-teste)",
+        "regra": "Se o artigo não diz se o aluno tinha acesso à LLM na medida: NÃO INFORMADO. Fica Sim/Não só quando as condições são claras (aluno sem LLM no desenho, prova declarada sem ferramenta, ou nenhuma medida sem LLM).",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim — os alunos não usaram LLM diretamente; pré e pós-testes de múltipla escolha aplicados a todos, e grupo de controle sem COVIA (sem conteúdo gerado por GenAI) com a mesma avaliação"
+      }
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 11: \"multiple-choice assessments were performed before and after each intervention\"",
+      "obs": "Só há pós-testes ao fim de cada fase; não há pós-teste tardio sobre o conteúdo de fases anteriores nem follow-up."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 12, Seção 4.1: \"a Mann–Whitney U test was performed on the initial pre-test scores ... confirming equivalent foundational knowledge\"; p. 17: \"future interventions should consider the possibility of identifying groups with prior knowledge in programming\"",
+      "obs": "O pré-teste foi usado apenas para verificar equivalência inicial entre grupos, não para segmentar ou analisar efeitos. Conhecimento prévio heterogêneo aparece só como limitação. Idade (17–20) só descreve a amostra.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fatores prévios usados só como controle; efeito diferencial sem resposta",
+        "regra": "Covariável na análise conta como fator analisado; uso só para equilibrar grupos ou checar linha de base = “Nenhum”. Efeito diferencial: fatores analisados sem relato de diferença = NÃO INFORMADO; sem fatores = NÃO SE APLICA.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Nenhum"
+      }
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator do estudante foi usado na análise."
+    }
+  },
+  "leitura": {
+    "paginas": 22,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}

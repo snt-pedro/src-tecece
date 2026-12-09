@@ -1,0 +1,194 @@
+{
+  "artigo": "66",
+  "arquivo": "66-UnrealMentor GPT A System for Teaching Programming Based on a Large Language Model.pdf",
+  "campos": {
+    "Título": {
+      "valor": "UnrealMentor GPT: A System for Teaching Programming Based on a Large Language Model",
+      "estado": "OK",
+      "evidencia": "p. 1",
+      "obs": ""
+    },
+    "Autores": {
+      "valor": "Zhu, H.; Xiang, J.; Yang, Z.",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Hongli Zhu | Jian Xiang | Zhichuang Yang\"",
+      "obs": ""
+    },
+    "Ano": {
+      "valor": "2025",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Computer Applications in Engineering Education, 2025; 33:e70023\"; \"Accepted: 13 March 2025\"",
+      "obs": ""
+    },
+    "Veículo": {
+      "valor": "Computer Applications in Engineering Education (Wiley)",
+      "estado": "OK",
+      "evidencia": "p. 1: \"Computer Applications in Engineering Education, 2025; 33:e70023\"",
+      "obs": ""
+    },
+    "Tipo de estudo": {
+      "valor": "estudo de desenvolvimento de ferramenta com avaliação",
+      "estado": "OK",
+      "evidencia": "p. 1 (Abstract): \"This paper introduces UnrealMentor GPT, a multiagent debugging framework\"; p. 12, Seção 3.3: \"randomly divided into two groups of 20 each\"",
+      "obs": "O artigo é centrado no desenvolvimento do sistema, mas a avaliação inclui um experimento com atribuição aleatória (Seção 3.3, N=40, controle = LLM simples × experimental = multiagente), uma comparação de grupos sem descrição da atribuição (Seção 3.4, N=60, RAG estático × dinâmico), survey (N=24) e entrevistas com 3 especialistas. Poderia também ser lido como 'métodos mistos' ou 'experimento'.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Rótulo dos autores diferente do desenho (tipo de estudo)",
+        "regra": "Vale a autodeclaração dos autores. Sem autodeclaração: NÃO INFORMADO. Se declaram desenho e abordagem (ex.: “mixed-methods quasi-experimental”), usa-se o desenho. “Pilot study” vira “outro (estudo piloto)”. Artigos que se apresentam como sistema/ferramenta mantêm “estudo de desenvolvimento de ferramenta com avaliação”.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "estudo de desenvolvimento de ferramenta com avaliação"
+      }
+    },
+    "LLM utilizada": {
+      "valor": "GPT-3.5 Turbo; GPT-4; ChatGPT (grupo controle)",
+      "estado": "OK",
+      "evidencia": "p. 4, Seção 2.1: \"this project chooses the API interface of 'GPT3.5 Turbo' and 'GPT 4,' the official service of Open Ai\"; p. 12, Seção 3.3: \"Control Group (Single-LLM Group): only uses regular LLM interfaces (e.g., ChatGPT or Basic Programming Assistant)\"",
+      "obs": "Llama, MiniGPT, GPT3.5Turbo e GPT4 foram comparados na seleção do modelo base (Tabela 1); o sistema usa principalmente GPT-3.5 Turbo (\"UnrealMentor mainly uses GPT3.5 Turbo for tuning\", p. 4). O grupo controle da Seção 3.3 usou 'interfaces LLM regulares (ex.: ChatGPT ou Basic Programming Assistant)'."
+    },
+    "Versão ou variante": {
+      "valor": "GPT-3.5 Turbo (com fine-tuning); GPT-4; LLM do grupo controle: NÃO INFORMADO",
+      "estado": "OK",
+      "evidencia": "p. 4: \"UnrealMentor mainly uses GPT3.5 Turbo for tuning, optimization, and structured knowledge base\"; p. 7: \"this fine-tuning uses the fine-tuning tool provided by openAi\"",
+      "obs": "Não há snapshot/versão datada do GPT-3.5 Turbo nem do GPT-4; a LLM do grupo controle (\"ChatGPT or Basic Programming Assistant\") não tem versão informada. Também não fica claro em que medida o GPT-4 foi usado em produção além do teste da Tabela 1.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Ferramenta ou versão não identificada, ou citada só como exemplo",
+        "regra": "Ferramenta ou versão não nomeada, ou citada só como exemplo: NÃO INFORMADO. Versão parcial: registrada por ferramenta, com NÃO INFORMADO onde falta.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "GPT-3.5 Turbo (com fine-tuning pela ferramenta da OpenAI); GPT-4"
+      }
+    },
+    "Tarefa pedagógica": {
+      "valor": "apoio à depuração (multiagente: verificação de sintaxe, análise de algoritmo, sugestões de otimização); feedback automático sobre código submetido (integrado a juiz online); explicação de código e de causas de erros com visualizações (fluxogramas, rastreamento de fluxo de controle); perguntas e respostas (Q&A) sobre problemas de programação com RAG",
+      "estado": "OK",
+      "evidencia": "p. 9, Seção 2.7: \"automatically dispatch debugging agents with different functions according to different error types\"; p. 2: \"solve questions posed by users through intelligent Q&A, assist users in code analysis\"; p. 9: \"uses visualizations such as flowcharts, control flow traces\"",
+      "obs": "O artigo também menciona 'planos de aprendizagem personalizados' (p. 2), mas isso não é avaliado."
+    },
+    "Nível de ensino": {
+      "valor": "Educação Superior – graduação",
+      "estado": "OK",
+      "evidencia": "p. 1 (Abstract): \"Experimental results based on the effectiveness of undergraduate courses\"; p. 12: \"40 sophomore students\"",
+      "obs": "Termos originais: 'undergraduate courses', 'sophomore students', 'university computer-related majors'."
+    },
+    "Disciplina ou contexto": {
+      "valor": "cursos de programação de cursos universitários da área de computação (Departamento de Ciência da Computação); Exp. 1 (Seção 3.3): N=40 alunos do 2º ano, 4 problemas de dificuldade média, 30 min cada; Exp. 2 (Seção 3.4): N=60 alunos do 2º ano de Ciência da Computação e IA, 4 semanas; survey: N=24; entrevistas: 3 especialistas",
+      "estado": "OK",
+      "evidencia": "p. 12: \"40 sophomore students (who had learned basic programming)\"; p. 13: \"Each problem must be completed within 30 min\"; p. 14: \"60 sophomore students majoring in Computer Science and Artificial Intelligence\"; \"over 4 weeks\"",
+      "obs": "Não é nomeada a disciplina específica (ex.: CS1, estruturas de dados). Problemas da base de conhecimento vêm de competição de programação da universidade (estilo ICPC/OJ).",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Contexto incompleto (duração, N por fase) ou com números divergentes",
+        "regra": "Partes ausentes ficam como NÃO INFORMADO no próprio valor; divergências do artigo ficam em obs.",
+        "estado_anterior": "INCOMPLETO",
+        "valor_anterior": "cursos de programação de cursos universitários da área de computação (Departamento de Ciência da Computação); Exp. 1 (Seção 3.3): N=40 alunos do 2º ano, 4 problemas de dificuldade média, 30 min cada; Exp. 2 (Seção 3.4): N=60 alunos do 2º ano de Ciência da Computação e IA, 4 semanas; survey: N=24; entrevistas: 3 especialistas"
+      }
+    },
+    "Benefícios reportados": {
+      "valor": "[medido] menor tempo de depuração (17,2 vs. 25,8 min); [medido] maior taxa de acerto (85% vs. 65%, p<0,05); [medido] menos submissões erradas (2,3 vs. 4,1); [medido] RAG dinâmico: maior taxa de conclusão (86,7% vs. 72,3%), menor tempo de depuração (20,3 vs. 28,5 min), menos erros (2,4 vs. 3,8) e maior acurácia de recuperação (89,2% vs. 76,0%); [percebido] maior profundidade de compreensão do processo de depuração (4,1 vs. 3,2, p<0,01); [percebido] visualizações úteis e maior satisfação; [percebido] maior confiança para enfrentar erros complexos (4,0) e melhoria nas habilidades de programação (4,1); [percebido pelos especialistas] reduz a carga docente em depuração rotineira, 'semelhante a uma equipe de monitores'; [técnico] RAG reduz o problema de 'ilusões' (alucinações) do modelo",
+      "estado": "OK",
+      "evidencia": "p. 13: \"The correctness rate of the experimental group was 85% compared to the control group's 65%, p < 0.05\"; p. 14: \"the completion rate of the experimental group (86.7%) is significantly higher\"; p. 15: \"'resembles a teaching assistant team,' reducing their workload\"",
+      "obs": ""
+    },
+    "Limitações reportadas": {
+      "valor": "[estudo] amostra pequena; [estudo] curta duração da intervenção, limitando cenários de aplicação; [LLM] limitação de conhecimento em domínios especializados e 'ilusões'/respostas sem sentido; [LLM] sem RAG/reforço, o modelo não dá sugestões corretas para problemas complexos (nível ICPC); [LLM] falhou em resolver o problema de caminho mínimo em árvore; [LLM] GPT não é open source, impedindo pré-treino com corpus próprio; [ferramenta] interface poderia ser mais intuitiva (alguns alunos); [ferramenta] necessidade de recursos de servidor e cache para turmas grandes (especialistas); [ferramenta] necessidade de curadoria da base para evitar dicas excessivas ou contraditórias (especialistas)",
+      "estado": "OK",
+      "evidencia": "p. 1 (Abstract): \"some limitations to the current research, including the small sample size and short intervention time\"; p. 8: \"it may sometimes produce nonsensical outputs\"; p. 15: \"careful knowledge curation to avoid overwhelming or contradictory hints\"",
+      "obs": "O rótulo [ferramenta] foi usado para limitações do sistema proposto apontadas por alunos/especialistas, que não se encaixam bem em [LLM]/[estudantes]/[estudo]. Não há limitações sobre os estudantes (dependência, plágio)."
+    },
+    "Avaliação de impacto": {
+      "valor": "Sim",
+      "estado": "OK",
+      "evidencia": "p. 13, Tabela 3: \"Average debugging time(min) 25.8 / 17.2; Correct rate(%) 65.0 / 85.0\"; p. 13: \"The depth of understanding for the experimental group averaged 4.1 vs. 3.2\"",
+      "obs": "As medidas objetivas (tempo de depuração, taxa de acerto, submissões erradas, taxa de conclusão) são de desempenho na tarefa com a ferramenta disponível, não de aquisição de habilidade; a 'profundidade de compreensão' é autorrelatada (Likert). Os autores interpretam como melhora na eficiência de aprendizagem, mas não há pré/pós-teste de aprendizagem.",
+      "revisao": {
+        "data": "2026-11-05",
+        "categoria": "Fronteira das definições de Sim/Não (impacto, dependência)",
+        "regra": "Avaliação de impacto: mantido o enquadramento dos autores; a natureza da medida (correlacional, com LLM disponível, autorrelato) fica em obs. Dependência: Sim só quando é analisada explicitamente nos resultados; risco citado ou interpretação na discussão = Não.",
+        "estado_anterior": "AMBÍGUO",
+        "valor_anterior": "Sim"
+      }
+    },
+    "Método de avaliação": {
+      "valor": "grupo controle × experimental (Exp. 1: LLM simples × multiagente, atribuição aleatória, N=20+20; Exp. 2: RAG estático × RAG dinâmico, N=30+30, 4 semanas); métricas de desempenho na tarefa (tempo de depuração, taxa de acerto, nº de submissões erradas, taxa de conclusão, acurácia de recuperação); questionário Likert 1–5; survey pós-experimento de 10 itens (N=24); entrevistas semiestruturadas com 3 especialistas",
+      "estado": "OK",
+      "evidencia": "p. 12: \"randomly divided into two groups of 20 each\"; p. 14: \"The control group (Static RAG Group, n = 30)\"; p. 15: \"We administered a 10-item questionnaire to 24 student participants\"",
+      "obs": "Não é descrita a forma de atribuição dos grupos no Exp. 2, nem o teste estatístico usado para os p-valores."
+    },
+    "Resultados reportados": {
+      "valor": "positivo — Exp. 1 (Tabela 3): tempo médio de depuração 17,2 vs. 25,8 min; taxa de acerto 85,0% vs. 65,0% (p<0,05); submissões erradas 2,3 vs. 4,1; Tabela 4 (tempo por tipo de erro, controle vs. exp.): sintaxe 13,4 vs. 9,2; lógica 27,1 vs. 19,6; desempenho 33,0 vs. 21,5; combinado 40,2 vs. 29,3 min; Tabela 5: profundidade de compreensão 3,2 vs. 4,1 (p<0,01), utilidade da visualização 2,9 vs. 4,3, satisfação 3,5 vs. 4,2. Exp. 2 (Tabela 6, estático vs. dinâmico): conclusão 72,3% vs. 86,7%; tempo de depuração 28,5 vs. 20,3 min; erros per capita 3,8 vs. 2,4; acurácia RAG 76,0% vs. 89,2%; Tabela 7: aderência ao curso 3,3 vs. 4,2; facilidade de correção 3,5 vs. 4,1; satisfação 3,6 vs. 4,3. Survey (Tabela 8, N=24): médias de 3,9 a 4,4 (ex.: preferência ao chatbot único 4,4; habilidades melhoraram 4,1)",
+      "estado": "OK",
+      "evidencia": "p. 14, Tabela 3 e Tabela 6; p. 13: \"The depth of understanding for the experimental group averaged 4.1 vs. 3.2 for the control group, p < 0.01\"",
+      "obs": "Também há testes técnicos de parâmetros (temperatura/penalidades) com taxa de ACCEPTED (Figuras 6 e 7), que não são medidas com estudantes."
+    },
+    "Atividade do aprendiz mediada": {
+      "valor": "depuração; explicação/compreensão de código; revisão/refatoração (sugestões de otimização); perguntas e respostas sobre problemas (outra)",
+      "estado": "OK",
+      "evidencia": "p. 9: \"the syntax checking agent is responsible for quickly locating compilation-level errors\"; \"the Optimization Recommendation Agent detects performance bottlenecks\"; p. 11: \"helping students recgnize where to make changes, understand why they are wrong\"",
+      "obs": ""
+    },
+    "Papel da LLM": {
+      "valor": "tutor de depuração / avaliador-feedback (sistema multiagente: agente de sintaxe, de análise de algoritmo e de otimização); assistente de Q&A",
+      "estado": "OK",
+      "evidencia": "p. 9: \"provide students with visual and step-by-step debugging guidance\"; p. 15: \"Experts noted that the multiagent feedback system 'resembles a teaching assistant team'\"",
+      "obs": ""
+    },
+    "Grau de restrição": {
+      "valor": "restrito",
+      "estado": "OK",
+      "evidencia": "p. 12–13: \"automatically triggers multi-role intelligence after submitting an error\"; p. 13: \"Students modify the code according to the feedback and resubmit it until the test passes or timeout exits\"",
+      "obs": "Ferramenta própria (GPT-3.5 Turbo com fine-tuning, prompt de sistema, RAG e agentes acionados automaticamente após submissão com erro). O aluno escreve/corrige o código e ressubmete; a LLM dá diagnóstico, dicas hierárquicas e visualizações — embora alguns exemplos (Fig. 10) indiquem correções concretas de linhas de código. No grupo controle da Seção 3.3, uso de LLM comum sob demanda, em Q&A de uma só resposta."
+    },
+    "Competência-alvo": {
+      "valor": "depuração; compreensão de conceitos de programação/causas de erros",
+      "estado": "OK",
+      "evidencia": "p. 2: \"help effectively improve debugging accuracy, shorten code debugging time, and deepen students' understanding of programming concepts\"",
+      "obs": "Os especialistas mencionam também 'hábitos iterativos de resolução de problemas e estratégias sistemáticas de depuração' (p. 15)."
+    },
+    "Mudança de conteúdo declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "Os autores não declaram mudança no que é ensinado por causa da LLM; só criticam o ensino tradicional focado em sintaxe (p. 1) como motivação."
+    },
+    "Mudança de avaliação declarada": {
+      "valor": "NÃO INFORMADO",
+      "estado": "NÃO INFORMADO",
+      "evidencia": "",
+      "obs": "O sistema integra-se a um juiz online, mas não se declara alteração no modo de avaliar os estudantes por causa da LLM."
+    },
+    "Dependência investigada": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 1–16 (nenhuma menção)",
+      "obs": "Dependência excessiva não é investigada nem mencionada como risco; apenas a recomendação dos especialistas de evitar dicas excessivas/contraditórias (p. 15)."
+    },
+    "Desempenho medido sem LLM": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 12: \"Control Group (Single-LLM Group): only uses regular LLM interfaces\"; p. 14: \"The control group (Static RAG Group, n = 30)\"",
+      "obs": "Em ambos os experimentos os dois grupos tinham acesso a alguma LLM; não há prova ou pós-teste sem ferramenta."
+    },
+    "Retenção": {
+      "valor": "Não",
+      "estado": "OK",
+      "evidencia": "p. 1 (Abstract): \"Future research will focus on ... conducting longitudinal experiments\"",
+      "obs": "Não há medida após intervalo; estudos longitudinais são apontados como trabalho futuro."
+    },
+    "Fatores do estudante analisados": {
+      "valor": "Nenhum",
+      "estado": "OK",
+      "evidencia": "p. 12: \"40 sophomore students (who had learned basic programming)\"",
+      "obs": "Experiência prévia (programação básica) aparece só como critério de amostra, sem uso na análise."
+    },
+    "Efeito diferencial reportado": {
+      "valor": "NÃO SE APLICA",
+      "estado": "NÃO SE APLICA",
+      "evidencia": "",
+      "obs": "Nenhum fator do estudante foi analisado."
+    }
+  },
+  "leitura": {
+    "paginas": 16,
+    "tabelas_ou_figuras_ilegiveis": []
+  }
+}
